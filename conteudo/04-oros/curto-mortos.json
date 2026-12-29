@@ -1,0 +1,14 @@
+{"id": "oros-curto-mortos", "canal": "caso-soterrado", "titulo": "Orós, 1960", "voz": "pm_alex", "velocidade": 0.9, "blocos": [
+{"fala": "Mil mortos, ou nenhum? É a mesma tragédia. E ninguém sabe a resposta.", "cena": "numeros", "o": {"lista": [["1.000", "ou", -1], ["0", "mortos em Orós", 0, 0.9]]}, "som": ["agua", "tambor"], "trilha": "luto", "pausa": 0.4},
+{"fala": "Em mil novecentos e sessenta, a barragem de Orós, no Ceará, se rompeu de madrugada.", "cena": "rompimento", "o": {"depois": 1}, "som": ["chuva", "agua"], "letreiro": ["ORÓS, CEARÁ", "26 DE MARÇO DE 1960"]},
+{"fala": "Uma tabela mundial de acidentes com barragens fala em mil vítimas.", "cena": "numeros", "o": {"lista": [["1.000", "tabela citada em estudo da UFF", 0, 0.6]]}, "som": ["agua"]},
+{"fala": "Os memorialistas da região acreditam que não morreu ninguém.", "cena": "numeros", "o": {"lista": [["1.000", "tabela mundial", -1], ["0", "memorialistas da região", 0, 1.0]]}, "som": ["agua"]},
+{"fala": "E os jornais da época citaram três corpos, vistos no rio.", "cena": "numeros", "o": {"lista": [["1.000", "tabela mundial", -1], ["3", "jornais da época", 0, 1.4], ["0", "memorialistas da região", -1]]}, "som": ["agua"], "pausa": 0.4},
+{"fala": "Número oficial? Não existe.", "cena": "lista", "o": {"titulo": "LISTA OFICIAL"}, "som": ["tambor"], "pausa": 0.7},
+{"fala": "Mil mortos deixariam mil famílias de luto. Seria difícil não ficar rastro.", "cena": "velas", "som": ["vento"]},
+{"fala": "Mas um vale inteiro ficou debaixo d'água, com gente pobre em sítios isolados. Também é difícil acreditar em zero.", "cena": "vila", "o": {"agua": [0.6, 0.62], "ceu": "noite", "vel": 0.4}, "som": ["agua", "grilos"], "pausa": 0.4},
+{"fala": "O que se sabe é que cerca de cem mil pessoas tiveram que sair de casa.", "cena": "mapa", "som": ["agua"]},
+{"fala": "Muita gente foi avisada por um papel, jogado do avião.", "cena": "panfletos", "som": ["aviao", "vento"]},
+{"fala": "Da parede, anotaram altura, largura e volume. As pessoas, ninguém contou.", "cena": "corte", "o": {"alt": [54], "lago": [40], "mostra": [["altura", 0, 0.8], ["miolo", 0, 1.6]]}, "som": ["vento"], "pausa": 0.6},
+{"fala": "Alguém da sua família viveu Orós? Escreva aqui. A história inteira está no canal.", "cena": "lista", "o": {"titulo": "ORÓS, 1960", "escreve": 0}, "som": ["vento"], "pausa": 1.4}
+]}

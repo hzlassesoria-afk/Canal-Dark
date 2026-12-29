@@ -1,0 +1,15 @@
+{"id": "oros-curto-figo", "canal": "caso-soterrado", "titulo": "Orós, 1960", "voz": "pm_alex", "velocidade": 0.9, "blocos": [
+{"fala": "Não cabia todo mundo na canoa.", "cena": "barco", "o": {"quem": "familia", "ceu": "chuva", "casa": 1}, "som": ["chuva", "agua"], "trilha": "agua", "letreiro": ["LIMOEIRO DO NORTE", "MARÇO DE 1960"], "pausa": 0.5},
+{"fala": "Então três irmãos ficaram para trás, em cima de um pé de figo, no meio da enchente.", "cena": "figo", "som": ["chuva", "agua"], "pausa": 0.4},
+{"fala": "Março de mil novecentos e sessenta. A barragem de Orós, ainda em obras, tinha acabado de romper.", "cena": "rompimento", "o": {"depois": 1}, "som": ["chuva", "agua"]},
+{"fala": "A água desceu o Vale do Jaguaribe, no Ceará, e chegou a Limoeiro do Norte.", "cena": "mapa", "o": {"modo": "perdas"}, "som": ["agua"]},
+{"fala": "O pai estava no rio, resgatando gente. Quando voltou, a água já cercava a casa dele.", "cena": "barco", "o": {"quem": "travessia", "ceu": "chuva-noite"}, "som": ["chuva", "agua"]},
+{"fala": "Colocou na canoa a mulher e os filhos menores. A correnteza quase virou o barco.", "cena": "barco", "o": {"quem": "familia", "ceu": "chuva", "onda": 30, "vel": 3}, "som": ["chuva", "agua"]},
+{"fala": "Na terra firme, o único abrigo que sobrava era um chiqueiro. Ele deixou a família ali.", "cena": "terra", "som": ["chuva", "agua"]},
+{"fala": "E voltou, para buscar os três.", "cena": "figo", "o": {"canoa": 1, "chuva": 0.5}, "som": ["agua"], "pausa": 1.2},
+{"fala": "Mais de uma semana depois, uma lancha do Exército resgatou a família.", "cena": "barco", "o": {"quem": "lancha", "ceu": "claro"}, "som": ["motor", "agua"]},
+{"fala": "Quando chegaram em casa, não existia mais casa.", "cena": "ruina", "som": ["vento"], "pausa": 0.5},
+{"fala": "Quem conta é Sebastião Alves de Santiago. Ele tinha oito anos. Contou tudo ao jornal O Povo, aos setenta e três.", "cena": "retrato", "o": {"tipo": "menino", "nome": "Sebastião Alves de Santiago", "nota": "8 anos em 1960"}, "som": ["vento"]},
+{"fala": "Um mês antes, naquele mesmo vale, o povo tinha saído em procissão, para pedir chuva.", "cena": "procissao", "som": ["multidao", "sino"], "pausa": 0.4},
+{"fala": "A história inteira de Orós está no canal.", "cena": "titulo", "som": ["vento"], "pausa": 1.4}
+]}

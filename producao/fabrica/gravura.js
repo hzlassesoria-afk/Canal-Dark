@@ -49,7 +49,7 @@ class Gravura {
     return t;
   }
   // o tremor da gravura muda 6 vezes por segundo
-  comeca(t) { this.t = t; this.f = Math.floor(t * 6); this.r = sorte(this.f % 3 + 1); }
+  comeca(t) { this.contorno = null; this.t = t; this.f = Math.floor(t * 6); this.r = sorte(this.f % 3 + 1); }
   fundo(cor = COR.papel) { this.c.fillStyle = cor; this.c.fillRect(0, 0, this.W, this.H); }
   termina() {
     this.c.drawImage(this.veios[this.f % 3], 0, 0);
@@ -125,7 +125,15 @@ class Gravura {
     });
   }
   // gente em silhueta. pose: anda | corre | ergue | cava | reza
-  pessoa(x, y, e, pose, fase, o = {}) {
+  // fio claro em volta da figura, para ela não sumir no fundo escuro. Ligue com g.contorno = [cor, espessura]
+  fio(fn) {
+    if (!this.contorno || this._fio) return fn(); const c = this.c, [cor, k] = this.contorno, P = Object.getPrototypeOf(c), nomes = ['fillStyle', 'strokeStyle'];
+    this._fio = 1; for (const n of nomes) { const d = Object.getOwnPropertyDescriptor(P, n); Object.defineProperty(c, n, { configurable: true, get() { return d.get.call(c); }, set() { d.set.call(c, cor); } }); c[n] = cor; }
+    for (const [x, y] of [[-k, 0], [k, 0], [0, -k], [0, k]]) this.com(() => { c.translate(x, y); for (const n of nomes) c[n] = cor; fn(); });
+    for (const n of nomes) delete c[n]; fn(); this._fio = 0;
+  }
+  pessoa(...a) { this.fio(() => this._pessoa(...a)); }
+  _pessoa(x, y, e, pose, fase, o = {}) {
     const c = this.c, cor = o.cor || COR.tinta, corte = o.corte || COR.papel, lado = o.lado || 1;
     const osso = (a, b, w) => { c.strokeStyle = cor; c.lineWidth = w; c.lineCap = 'round'; c.beginPath(); c.moveTo(...a); c.lineTo(...b); c.stroke(); };
     const membro = (de, l1, a1, l2, a2, w) => { const j = [de[0] + Math.sin(a1) * l1, de[1] + Math.cos(a1) * l1], f = [j[0] + Math.sin(a2) * l2, j[1] + Math.cos(a2) * l2]; osso(de, j, w); osso(j, f, w * .85); return f; };

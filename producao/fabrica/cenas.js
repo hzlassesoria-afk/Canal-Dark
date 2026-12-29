@@ -54,21 +54,22 @@ const cenas = {
     for (let i = 0; i < n; i++) { const x = ((i + .5) / n) * W * 1.12 - W * .1 + t * 16 * u; if (i === n - 2) { g.com(c => { c.strokeStyle = tinta; c.lineWidth = 12 * u; c.beginPath(); c.moveTo(x + 56 * u, H * .76); c.lineTo(x + 56 * u, H * .36); c.moveTo(x - 4 * u, H * .43); c.lineTo(x + 116 * u, H * .43); c.stroke(); }); }
       g.pessoa(x, H * .858 + (i % 2) * 18 * u, e, 'reza', t * 3 + i, { saia: i % 2, lenco: i % 2, chapeu: i % 4 === 0 && i !== n - 2, vela: i !== n - 2, corte: papel, roupa: '#fbf1d6' }); }
   },
-  chuva(g, t, d) {
+  chuva(g, t, d, { o = {} }) {
     const { W, H, u } = g, fecha = suave(t / 1.3), forca = passo(t, .5, 1.6) + passo(t, d * .5, d * .75) * .9, raio = (t > d * .52 && t < d * .52 + .16) || (t > d * .52 + .26 && t < d * .52 + .36);
     const f = raio ? '#fff6dc' : t > .9 ? agua : ouro; g.fundo(f); g.ceu(raio ? sombra : t > .9 ? '#34605f' : papel, 0, H * .7, 50, t * 60);
     if (!raio) g.sol(W * .5, H * .3, 150 * u, barro);
     g.serra(H * .82, 120 * u, 21); g.chao(H * .84, tinta, papel, 40);
     g.mandacaru(W * .16, H * .9, 1.7 * u); g.casa(W * .74, H * .9, 1.6 * u, papel, ouro);
     const nn = g.pe ? 4 : 6; for (let i = 0; i < nn; i++) { const x = lerp(i % 2 ? 1.4 : -.4, (i + .5) / nn, fecha) * W; g.nuvem(x + Math.sin(t + i) * 8 * u, H * (.13 + (i % 2) * .1), 1.45 * u); }
+    g.contorno = ['#fbf1d6', 4 * u]; if (o.gente) for (let i = 0; i < (g.pe ? 4 : 6); i++) g.pessoa(W * (.2 + i * .12), H * (.93 + (i % 2) * .04), 1.7 * u, 'ergue', t * 5 + i * 1.6, { saia: i % 2, lenco: i % 2, chapeu: i % 3 === 0, roupa: i % 3 === 1 ? barro : '#fbf1d6' });
     if (raio) { const x = W * .6; g.forma([[x, H * .25], [x - 60 * u, H * .48], [x - 10 * u, H * .47], [x - 80 * u, H * .74], [x + 60 * u, H * .42], [x + 10 * u, H * .43], [x + 70 * u, H * .25]], barro, 3); }
     g.chuva(t, forca); const po = passo(t, d * .45, d); if (po > 0) g.agua(H * lerp(1.02, .9, po), t, agua, papel, 1);
   },
-  barragem(g, t, d) {
-    const { W, H, u } = g, k = lim(t / d), topoX0 = W * (g.pe ? .5 : .56), topoX1 = topoX0 + (g.pe ? 230 : 330) * u, chao = H * .93;
-    const alt = H * lerp(.46, .425, k), nivel = H * lerp(.72, .455, Math.pow(k, .8));
-    g.fundo(sombra); g.ceu(papel, 0, H * .6, 60, t * 50); for (let i = 0; i < (g.pe ? 3 : 5); i++) g.nuvem(W * (i + .4) / (g.pe ? 3 : 5) + Math.sin(t * .7 + i) * 10 * u, H * .09, 1.25 * u);
-    g.serra(H * .62, 170 * u, 33, barro, sombra); g.chao(chao, tinta, papel, 26);
+  barragem(g, t, d, { o = {} }) {
+    const { W, H, u } = g, esc = o.noite, F = o.seco ? papel : sombra, k = lim(t / d), topoX0 = W * (g.pe ? .5 : .56), topoX1 = topoX0 + (g.pe ? 230 : 330) * u, chao = H * .93;
+    const alt = H * lerp(...(o.alt || [.46, .425]), k), nivel = H * lerp(...(o.nivel || [.72, .455]), Math.pow(k, .8));
+    g.fundo(esc ? '#2a1a12' : F); g.ceu(esc ? '#4a2d1b' : o.seco ? sombra : papel, 0, H * .6, 60, t * (o.seco ? 10 : 50)); if (o.seco) g.sol(W * .24, H * .22, 100 * u, barro, t * .04); else for (let i = 0; i < (g.pe ? 3 : 5); i++) g.nuvem(W * (i + .4) / (g.pe ? 3 : 5) + Math.sin(t * .7 + i) * 10 * u, H * .09, 1.25 * u);
+    g.serra(H * .62, 170 * u, 33, esc ? '#38231a' : barro, esc ? '#4a2d1b' : sombra); g.chao(chao, tinta, papel, 26);
     // parede: rampa de pedra, miolo de barro
     const e0 = topoX0 - 330 * u, e1 = Math.min(topoX1 + 470 * u, W * 1.12);
     g.forma([[e0, chao + 10], [topoX0, alt], [topoX1, alt], [e1, chao + 10]], tinta, 2); g.forma([[topoX0 + 40 * u, chao], [topoX0 + 80 * u, alt + 26 * u], [topoX1 - 80 * u, alt + 26 * u], [topoX1 - 30 * u, chao]], barro, 1.5);
@@ -76,9 +77,10 @@ const cenas = {
     for (let i = 0; i < 9; i++) { const y = lerp(alt + 50 * u, chao - 20 * u, i / 8); g.goiva(topoX0 + 92 * u, y, topoX1 - 78 * u, y + 5, 5 * u, sombra); }
     // o rio encosta na parede
     g.com(c => { c.beginPath(); c.moveTo(-10, 0); c.lineTo(topoX0, 0); c.lineTo(topoX0, alt); c.lineTo(e0, chao + 10); c.lineTo(e0, H + 10); c.lineTo(-10, H + 10); c.clip(); g.agua(nivel, t, agua, papel, 1.2, -10, topoX0 + 10, H); });
+    if (o.gente === 0) { if (!o.seco) g.chuva(t, .75, papel); return; }
     const nT = g.pe ? 2 : 3; for (let i = 0; i < nT; i++) g.pessoa(lerp(topoX0 + 45 * u, topoX1 - 75 * u, i / (nT - 1)), alt + 3, 1.1 * u, 'cava', t * 7 + i * 1.7, { chapeu: i % 2 === 0, corte: '#fbf1d6' });
     for (let i = 0; i < (g.pe ? 3 : 5); i++) { const q = ((i / (g.pe ? 3 : 5) + t * .045) % 1), x = lerp(e1, topoX1 + 30 * u, q), y = lerp(chao, alt, q); g.pessoa(x - 16 * u, y + 4, 1.05 * u, 'anda', t * 6 + i, { chapeu: 1, trouxa: 1, lado: -1, corte: '#fbf1d6' }); }
-    g.chuva(t, .75, papel);
+    if (!o.seco) g.chuva(t, .75, esc ? '#8d7a5c' : papel); if (o.regua === 0) return;
     // régua: o que falta para transbordar
     const x = W * (g.pe ? .1 : .3), falta = nivel - alt; g.com(() => { g.forma([[x - 5 * u, alt], [x + 5 * u, alt], [x + 5 * u, nivel], [x - 5 * u, nivel]], barro); g.forma([[x - 40 * u, alt - 4 * u], [topoX0, alt - 4 * u], [topoX0, alt + 4 * u], [x - 40 * u, alt + 4 * u]], barro, 1); if (falta > 60 * u) { g.forma([[x - 20 * u, nivel - 28 * u], [x + 20 * u, nivel - 28 * u], [x, nivel]], barro); } });
   },
@@ -105,8 +107,8 @@ const cenas = {
     });
     if (t > q && t < q + .13) g.fundo('#fff6dc');
   },
-  mapa(g, t, d) {
-    const { W, H, u } = g; g.fundo(papel);
+  mapa(g, t, d, b) {
+    const { W, H, u } = g, modo = (b.o || {}).modo; g.fundo(papel);
     // coordenadas reais aproximadas (longitude, latitude)
     const LO = [-39.35, -37.45], LA = [-6.6, -4.15], esc = g.pe ? Math.min(W / 1.9, H * .62 / 2.45) : H * .92 / 2.45, X = lo => W * (g.pe ? .5 : .36) + (lo + 38.4) * esc, Y = la => H * (g.pe ? .47 : .5) - (la + 5.38) * esc;
     const costa = [[-40.6, -2.85], [-38.6, -3.62], [-38.1, -4.2], [-37.75, -4.42], [-37.25, -4.75], [-36.6, -5.05], [-35.4, -5.15]];
@@ -115,12 +117,14 @@ const cenas = {
     const r = sorte(14); for (let i = 0; i < 46; i++) { const x = r(0, W), y = r(H * .3, H * .97); g.goiva(x, y, x + 20 * u, y - 24 * u, 5 * u, sombra); g.goiva(x + 20 * u, y - 24 * u, x + 42 * u, y, 5 * u, sombra); }
     const rio = [[-39.3, -6.36], [-38.91, -6.24], [-38.74, -6.05], [-38.62, -5.89], [-38.55, -5.74], [-38.46, -5.65], [-38.27, -5.4], [-38.1, -5.15], [-37.97, -4.94], [-37.85, -4.72], [-37.77, -4.56], [-37.76, -4.43]].map(([a, b]) => [X(a), Y(b)]);
     const traco = (n, w, cor) => g.com(c => { c.strokeStyle = cor; c.lineWidth = w; c.lineJoin = c.lineCap = 'round'; c.beginPath(); const q = n * (rio.length - 1); c.moveTo(...rio[1]); for (let i = 2; i <= Math.min(rio.length - 1, Math.floor(q)); i++) c.lineTo(...rio[i]); const i = Math.floor(q), f = q - i; if (i >= 1 && i < rio.length - 1) c.lineTo(lerp(rio[i][0], rio[i + 1][0], f), lerp(rio[i][1], rio[i + 1][1], f)); c.stroke(); });
-    g.com(c => { c.strokeStyle = tinta; c.lineWidth = 7 * u; c.lineJoin = 'round'; c.beginPath(); rio.forEach((p, i) => i ? c.lineTo(...p) : c.moveTo(...p)); c.stroke(); });
-    const k = lerp(.1, 1, passo(t, .3, d * .55)), pulso = 1 + Math.sin(t * 6) * .06; if (t > .3) { traco(k, 84 * u * pulso, tinta); traco(k, 72 * u * pulso, agua); traco(k, 26 * u, papel); traco(k, 14 * u, agua); }
-    const cid = [['ORÓS', 1, 1], ['JAGUARIBE', 3, 0], ['JAGUARIBARA', 5, 1], ['LIMOEIRO DO NORTE', 7, 0]];
-    for (const [n, i, dir] of cid) { const [x, y] = rio[i], on = k * (rio.length - 1) >= i - .3; g.disco(x, y, 19 * u, tinta, 18, 1); g.disco(x, y, 11 * u, on ? barro : papel, 14, 1); const lado = g.pe && i === 7 ? 0 : dir; g.escreve(n, x + (lado ? 64 : -64) * u, y + 14 * u, (i === 1 ? 46 : 36) * u, { alinha: lado ? 'left' : 'right', cor: i === 1 || on ? barro : tinta, contorno: papel, largura: 12 * u }); }
+    g.com(c => { c.strokeStyle = tinta; c.lineWidth = (modo === 'vale' ? 13 : 7) * u; c.lineJoin = 'round'; c.beginPath(); if (modo === 'vale') { c.rect(0, Y(lerp(-6.6, -4.2, passo(t, .2, d * .6))), W, H * 2); c.clip(); c.beginPath(); } rio.forEach((p, i) => i ? c.lineTo(...p) : c.moveTo(...p)); c.stroke(); });
+    const k = lerp(.1, 1, passo(t, .3, d * .55)), pulso = 1 + Math.sin(t * 6) * .06; if (t > .3 && (!modo || modo === 'perdas')) { traco(k, 84 * u * pulso, tinta); traco(k, 72 * u * pulso, agua); traco(k, 26 * u, papel); traco(k, 14 * u, agua); }
+    const cid = [['ORÓS', 1, 1], ['JAGUARIBE', 3, 0], ['JAGUARIBARA', 5, 1], ['LIMOEIRO DO NORTE', 7, 0], ...(modo === 'vale' || modo === 'jaguaruana' || modo === 'distancia' ? [['JAGUARUANA', 8.5, 0]] : [])].filter(c => modo !== 'distancia' || c[1] === 1 || c[1] === 8.5);
+    for (const [n, i, dir] of cid) { const [x, y] = i === 8.5 ? [X(-37.8), Y(-4.83)] : rio[i], on = modo === 'jaguaruana' ? i === 8.5 : modo === 'distancia' ? 1 : modo === 'vale' ? 0 : k * (rio.length - 1) >= i - .3; g.disco(x, y, 19 * u, tinta, 18, 1); g.disco(x, y, 11 * u, on ? barro : papel, 14, 1); const lado = g.pe && i === 7 ? 0 : dir; g.escreve(n, x + (lado ? 64 : -64) * u, y + 14 * u, (i === 1 ? 46 : 36) * u, { alinha: lado ? 'left' : 'right', cor: i === 1 || on ? barro : tinta, contorno: papel, largura: 12 * u }); }
     g.sol(...rio[1], 0.1, papel); g.escreve('OCEANO ATLÂNTICO', W * (g.pe ? .72 : .56), H * (g.pe ? .115 : .1), 32 * u, { cor: papel, fonte: 'Texto' });
-    const n = passo(t, d * .5, d * .72); if (n > 0) { const x = W * (g.pe ? .36 : .79), y = H * (g.pe ? .29 : .53), s = lerp(1.25, 1, sai(n)); g.em(x, y, s, -.03, () => { g.forma([[-330 * u, -150 * u], [330 * u, -156 * u], [326 * u, 118 * u], [-326 * u, 122 * u]], tinta, 2); g.escreve('100 MIL', 0, 8 * u, 142 * u, { cor: ouro }); g.escreve('pessoas retiradas do vale', 0, 78 * u, 46 * u, { cor: papel, fonte: 'Texto' }); }); }
+    if (modo === 'iguatu') { const q = 1 + (t * .8 % 1) * 2.2; g.com(c => { c.globalAlpha = 1 - (q - 1) / 2.2; c.strokeStyle = barro; c.lineWidth = 9 * u; c.beginPath(); c.arc(...rio[0], 24 * u * q, 0, 7); c.stroke(); }); g.disco(...rio[0], 22 * u, barro, 18, 1); g.escreve('IGUATU', rio[0][0], rio[0][1] - 44 * u, 60 * u, { cor: barro, contorno: papel, largura: 14 * u }); }
+    if (modo === 'distancia') { const q = passo(t, .3, d * .5), [a, c1] = rio[1], [e, f] = [X(-37.8), Y(-4.83)], P = i => [lerp(a, e, i) + Math.sin(i * Math.PI) * 150 * u, lerp(c1, f, i) + Math.sin(i * Math.PI) * 70 * u]; for (let i = 0; i < 26 * q; i++) { const [x, y] = P(i / 26), [x2, y2] = P((i + .6) / 26); g.goiva(x, y, x2, y2, 15 * u, barro); } }
+    if (modo) return; const n = passo(t, d * .5, d * .72); if (n > 0) { const x = W * (g.pe ? .36 : .79), y = H * (g.pe ? .29 : .53), s = lerp(1.25, 1, sai(n)); g.em(x, y, s, -.03, () => { g.forma([[-330 * u, -150 * u], [330 * u, -156 * u], [326 * u, 118 * u], [-326 * u, 122 * u]], tinta, 2); g.escreve('100 MIL', 0, 8 * u, 142 * u, { cor: ouro }); g.escreve('pessoas retiradas do vale', 0, 78 * u, 46 * u, { cor: papel, fonte: 'Texto' }); }); }
   },
   pergunta(g, t, d, b) {
     const { W, H, u } = g; g.fundo(tinta); g.ceu('#38231a', 0, H * .5, 60, t * 12); 
@@ -146,4 +150,5 @@ const cenas = {
     const k = passo(t, .2, 3); g.folha(W * lerp(.3, g.pe ? .8 : .765, k), lerp(-60 * u, H * (g.pe ? .47 : .42), k) , 1.7 * u, lerp(3, .35, k), lerp(.2, 1, k));
   },
 };
-module.exports = cenas;
+module.exports = Object.assign(cenas, require('./cenas-historia'));
+Object.defineProperty(cenas, 'pecas', { value: require('fs').readFileSync(require('path').join(__dirname, 'pecas.js'), 'utf8') + papeis, enumerable: false });
