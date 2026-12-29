@@ -6,6 +6,7 @@ from kokoro_onnx import Kokoro
 
 AQUI = Path(__file__).parent
 SR = 24000
+SOLTAS = set("a o as os um uma e é em de do da dos das no na nos nas ao à com por para pelo pela que se não mais um seu sua ou".split())
 
 
 def vozes():
@@ -34,6 +35,9 @@ def pedacos(texto, limite=42):
         if cheia and linhas[-1]:
             linhas.append("")
         linhas[-1] = (linhas[-1] + " " + p).strip()
+    for i in range(len(linhas) - 1):  # artigo ou preposição não fica pendurado no fim da linha
+        while len(linhas[i].split()) > 2 and linhas[i].split()[-1].lower() in SOLTAS:
+            linhas[i], solta = linhas[i].rsplit(" ", 1); linhas[i + 1] = solta + " " + linhas[i + 1]
     return linhas
 
 

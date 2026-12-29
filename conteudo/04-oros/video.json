@@ -1,4 +1,4 @@
-{"id": "oros-1960", "canal": "caso-soterrado", "titulo": "Orós, 1960", "voz": "pm_alex", "velocidade": 0.9, "blocos": [
+{"id": "oros-1960", "canal": "caso-soterrado", "titulo": "Orós, 1960", "voz": "pm_alex", "velocidade": 0.9, "pronuncia": {"Kubitschek": "Kubitcheque"}, "blocos": [
 {"capitulo": "Abertura", "fala": "Março de mil novecentos e sessenta. No sertão do Ceará, está chovendo papel.", "cena": "panfletos", "letreiro": ["VALE DO JAGUARIBE, CEARÁ", "MARÇO DE 1960"], "som": ["vento", "aviao"], "trilha": "tensao"},
 {"fala": "Aviões passam baixo, e o povo corre para pegar as folhas, como se fosse dinheiro.", "cena": "corrida", "som": ["vento", "aviao"]},
 {"fala": "Mas o papel é um aviso. Fujam para o alto. A barragem vai romper.", "cena": "aviso", "som": ["vento", "tambor"], "pausa": 0.7},

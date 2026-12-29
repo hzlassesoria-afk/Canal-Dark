@@ -29,7 +29,7 @@ if (modo === '--quadros') {
   for (const [i, t, nome] of lista) { quadro(i, t); fs.writeFileSync(`${saida}-${nome}.png`, g.tela.toBuffer('image/png')); }
 } else (async () => {
   const i = +modo, n = Math.round((T.blocos[i].fim - T.blocos[i].ini) * FPS);
-  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', FPS, '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', process.env.CRF || '24', '-pix_fmt', 'yuv420p', '-threads', '1', saida], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', FPS, '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', process.env.CRF || '26', '-pix_fmt', 'yuv420p', '-threads', '1', saida], { stdio: ['pipe', 'inherit', 'inherit'] });
   const fim = new Promise(r => ff.on('close', r));
   for (let f = 0; f < n; f++) { quadro(i, f / FPS); if (!ff.stdin.write(Buffer.from(g.tela.data()))) await new Promise(r => ff.stdin.once('drain', r)); }
   ff.stdin.end(); process.exit(await fim);
