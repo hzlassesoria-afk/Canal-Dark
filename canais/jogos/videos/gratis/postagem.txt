@@ -1,0 +1,49 @@
+TÍTULO
+Como um jogo grátis ganha bilhões?
+
+DESCRIÇÃO
+Nove em cada dez jogadores não pagam nada. Mesmo assim, a dona do Free Fire vendeu cerca de US$ 890 milhões em três meses. Neste vídeo você vira dono de um jogo grátis e descobre, fase por fase, para onde foi o preço: loja, passe de batalha, caixas de recompensa, o que diz o ECA Digital e por que tantos jogos grátis fecham.
+
+CAPÍTULOS
+0:00 Nove em cada dez não pagam
+0:40 Fase 1: a entrada
+1:38 Fase 2: a loja
+2:42 Fase 3: o passe de batalha
+3:42 Fase 4: a caixa de recompensa
+4:57 Fase 5: as regras e o ECA Digital
+6:30 Fase 6: por que tantos fracassam
+7:29 O preço só mudou de lugar
+
+Conteúdo educativo, sem incentivo a compras em jogos. Situação das regras em 29 de dezembro de 2026. Narração feita com voz sintética. Animações próprias, sem imagens dos jogos citados. Sem vínculo com as empresas mencionadas.
+
+FONTES
+Garena, 3º tri 2026: 671,7 mi de jogadores ativos, 68,6 mi pagantes, 10,2%, US$ 1,33 por usuário | finviz.com/news/419799/sea-limited-reports-third-quarter-2026-results
+Vendas ("bookings") de cerca de US$ 890 mi | quartr.com/events/sea-limited-se-q3-2026_3eUtip0X
+0,19% dos jogadores geravam 48% da receita (2016) | businesswire.com/news/home/20160323005214/en/Mobile-Games-Dominated-VIPs-Report-Finds-48
+Fortnite: cerca de US$ 5,48 bi (2018) e US$ 3,71 bi (2019) | techspot.com/news/89540-epic-court-documents-reveal-billions-fortnite-makes-how.html
+Itens de aparência não dão vantagem, segundo a Epic | epicgames.com/help/c-202300000001636/c-202300000001721/do-fortnite-outfits-provide-a-gameplay-advantage-a202300000085778
+Autoridades da UE: mostrar o valor em dinheiro real (mar/2025, sem força de lei) | forbrukertilsynet.no/eng-articles/national-consumer-authorities-and-commission-take-action-on-harmful-practices-in-the-gaming-industry
+Origem do passe: Dota 2, 2013; Fortnite, dez/2017 | pcgamer.com/its-been-10-years-since-valve-invented-the-battle-pass-and-changed-gaming-forever
+Passe do Fortnite: 800, devolve 800 (desde mar/2026) | epicgames.com/help/nl/fortnite-battle-royale-c-202300000001636/billing-and-payment-c-202300000001723/how-many-v-bucks-the-battle-royale-pass-cost-a202300000016631?lang=sv
+Valve, 2023: a maioria dos jogadores de Dota nunca compra o passe | kotaku.com/dota-2-csgo-moba-pc-gaming-battle-pass-frontiers-valve-1850556830
+FTC x Genshin Impact: US$ 20 mi, menores de 16 só com aval dos pais; empresa contesta alegações | ftc.gov/node/87282
+FTC x Epic: alegação dos botões; US$ 245 mi | ftc.gov/node/80648
+Quase US$ 200 mi devolvidos até jun/2025 | ftc.gov/node/88516
+Bélgica, 2018, e 82 de 100 jogos com caixas em 2022 | rr.peercommunityin.org/articles/rec?id=264
+PEGI: mínimo 16 para sorteio pago, novos jogos desde jun/2026 | pocketgamer.biz/pegi-expands-age-ratings-to-cover-loot-boxes-and-in-game-spending
+ECA Digital: proibição (art. 20), vigor em 17/3/2026, multa de até 10% do faturamento no Brasil, com teto de R$ 50 mi por infração | www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html
+Decreto 12.880/2026: barrar o acesso com checagem de idade | planalto.gov.br/ccivil_03/_Ato2023-2026/2026/decreto/D12880.htm
+Opção de versão sem caixas | machadomeyer.com.br/images/ebooks/Factsheet_ECA_Digital.pdf
+Autodeclaração de idade não basta | agenciagov.ebc.com.br/noticias/202608/eca-digital-conheca-as-regras-de-protecao-de-criancas-e-adolescentes-no-ambiente-online
+Riot: League of Legends 18+ no Brasil, temporário | riotgames.com/pt-br/not%C3%ADcias/eca-digital-brasil
+Ministério da Justiça pede atenção a seis jogos (out/2026) | gov.br/mj/pt-br/assuntos/noticias-1/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/NotaTcnican55.pdf
+ANPD: ações prioritárias a partir de jan/2027 | teletime.com.br/20/03/2026/anpd-eca-digital-foco/
+Ação no STF contra a proibição | noticias.stf.jus.br/?p=164980
+XDefiant: mais de 15 mi de jogadores, fechado; explicação do produtor | news.ubisoft.com/en-us/article/2wPUTEuXKpVoCvINTcxvGR/xdefiant-a-message-to-our-community
+Highguard: pico de 97.249 no Steam (SteamDB) | beebom.com/highguard-player-count
+Highguard: 743 no fim de fevereiro | techpowerup.com/346750/highguard-player-counts-continue-to-dwindle-despite-positive-reception-to-recent-updates/
+Highguard: fim em 12/3/2026, 45 dias, justificativa | gematsu.com/2026/03/highguard-to-end-service-on-march-12
+Epic: mais de mil demissões, gasto maior que receita (24/3/2026) | epicgames.com/site/en-us/news/todays-layoffs
+
+TAGS
+jogos grátis, free to play, passe de batalha, caixas de recompensa, loot box, ECA Digital, Free Fire, Fortnite, indústria de games, negócios de jogos

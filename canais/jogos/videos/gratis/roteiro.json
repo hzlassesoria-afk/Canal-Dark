@@ -1,0 +1,760 @@
+{
+ "titulo": "Como um jogo grátis ganha bilhões?",
+ "cenas": [
+  {
+   "chapeu": "Início",
+   "titulo": "9 em cada 10 não pagaram",
+   "apoio": "Garena, jogadores ativos no 3º trimestre de 2026",
+   "narracao": "Três meses. Quase seiscentos e setenta e dois milhões de pessoas jogando. De cada dez, nove não gastaram nada. Nem um centavo.",
+   "cena": {
+    "tipo": "multidao",
+    "total": 10,
+    "acesos": 1,
+    "inverte": true,
+    "legA": "não pagaram",
+    "legB": "pagou",
+    "quando": [
+     "nove não gastaram"
+    ]
+   }
+  },
+  {
+   "chapeu": "Início",
+   "titulo": "Cerca de US$ 890 milhões",
+   "apoio": "em vendas, em três meses",
+   "narracao": "Mesmo assim, a empresa vendeu cerca de oitocentos e noventa milhões de dólares nesses três meses. Ela se chama Garena, e é a dona do Fri Fáier.",
+   "cena": {
+    "tipo": "cofre",
+    "valor": "US$ 890 mi",
+    "rotulo": "dinheiro de quem pagou",
+    "quando": [
+     "cerca de oitocentos"
+    ]
+   }
+  },
+  {
+   "chapeu": "A pergunta",
+   "titulo": "Se a entrada é grátis, cadê o preço?",
+   "apoio": "",
+   "narracao": "Então, se a porta está aberta, onde foi parar o preço? Para descobrir, hoje você troca de lado. Você não é o jogador. Você é o dono do jogo.",
+   "cena": {
+    "tipo": "porta",
+    "placa": "GRÁTIS",
+    "quando": [
+     "onde foi parar",
+     "Você é o dono"
+    ]
+   }
+  },
+  {
+   "chapeu": "As regras",
+   "titulo": "O jogo é inventado. Os números, não.",
+   "apoio": "",
+   "narracao": "Vamos montar um jogo imaginário, fase por fase. O jogo é inventado. Mas cada decisão que você vai tomar, empresas de verdade já tomaram. Algumas ganharam bilhões. Outras fecharam em semanas.",
+   "cena": {
+    "tipo": "mapa",
+    "pontos": [
+     "entrada",
+     "loja",
+     "passe",
+     "caixa",
+     "regras",
+     "fim?"
+    ],
+    "quando": [
+     "fase por fase",
+     "ganharam bilhões",
+     "fecharam em semanas"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 1 · A entrada",
+   "titulo": "Cobrar ou abrir a porta?",
+   "apoio": "",
+   "narracao": "Primeira decisão. Você pode cobrar na entrada, uma vez só. Ou pode abrir a porta e tentar vender alguma coisa lá dentro. Esse segundo modelo tem nome: grátis para jogar.",
+   "cena": {
+    "tipo": "escolha",
+    "a": [
+     "Pago",
+     "cobra uma vez, na porta",
+     "moeda"
+    ],
+    "b": [
+     "Grátis para jogar",
+     "vende lá dentro, sempre",
+     "porta"
+    ],
+    "quando": [
+     "cobrar na entrada",
+     "abrir a porta",
+     "grátis para jogar"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 1 · A entrada",
+   "titulo": "Entram cem jogadores",
+   "apoio": "cada boneco vale 1% dos jogadores ativos",
+   "narracao": "Você abre a porta, e entram cem pessoas. Na conta da Garena, no terceiro trimestre de dois mil e vinte e seis, cerca de dez pagaram alguma coisa. As outras noventa jogaram de graça.",
+   "cena": {
+    "tipo": "multidao",
+    "total": 100,
+    "acesos": 10,
+    "legA": "jogam de graça",
+    "legB": "pagam algo",
+    "quando": [
+     "cerca de dez"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 1 · A entrada",
+   "titulo": "US$ 13 por pagante, em média",
+   "apoio": "conta nossa, com os dados da empresa",
+   "narracao": "Dividindo as vendas por quem pagou, dá uns treze dólares por pessoa, no trimestre inteiro. Parece pouco. O truque é o tamanho da multidão. Dez por cento de uma multidão gigante ainda é uma multidão.",
+   "cena": {
+    "tipo": "blocos",
+    "itens": [
+     [
+      "média de quem paga",
+      13,
+      "US$ 13"
+     ],
+     [
+      "média de todos os jogadores",
+      1.33,
+      "US$ 1,33"
+     ]
+    ],
+    "quando": [
+     "uns treze",
+     "O truque é"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 1 · A entrada",
+   "titulo": "A média engana",
+   "apoio": "estudo da Swrve, 2016: dado antigo, só de celular",
+   "narracao": "E a média esconde outra coisa. Num estudo antigo, de dois mil e dezesseis, cerca de dois jogadores em cada mil geravam quase metade do dinheiro dos jogos de celular analisados.",
+   "cena": {
+    "tipo": "vida",
+    "itens": [
+     [
+      "parcela dos jogadores",
+      0.19,
+      "0,19%"
+     ],
+     [
+      "parcela do dinheiro",
+      48,
+      "48%"
+     ]
+    ],
+    "max": 100,
+    "quando": [
+     "cerca de dois",
+     "quase metade"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 1 · A entrada",
+   "titulo": "Quem não paga é a plateia",
+   "apoio": "",
+   "narracao": "Então os outros são penetras? Não. Quem joga de graça enche as partidas, chama os amigos e faz o jogo parecer vivo. Sem essa gente, quem paga não tem com quem jogar. Nem para quem se mostrar.",
+   "cena": {
+    "tipo": "palco",
+    "quando": [
+     "enche as partidas",
+     "para quem se mostrar"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 2 · A loja",
+   "titulo": "O que você vai vender?",
+   "apoio": "",
+   "narracao": "Segunda fase: a loja. Você pode vender força, uma espada que bate mais. Só que aí quem não paga perde sempre, e vai embora. E leva a sua plateia junto.",
+   "cena": {
+    "tipo": "loja",
+    "itens": [
+     [
+      "espada",
+      "força",
+      "?"
+     ],
+     [
+      "chapeu",
+      "aparência",
+      "?"
+     ],
+     [
+      "nota",
+      "dança",
+      "?"
+     ]
+    ],
+    "alvo": 0,
+    "nega": true,
+    "quando": [
+     "uma espada",
+     "vai embora"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 2 · A loja",
+   "titulo": "A saída: vender aparência",
+   "apoio": "",
+   "narracao": "A saída mais famosa foi vender aparência. Uma roupa, uma dança, um enfeite. A promessa é não mudar o resultado da partida. Só muda como os outros enxergam você. E, para a empresa, a cópia de um chapéu digital custa quase nada.",
+   "cena": {
+    "tipo": "inventario",
+    "itens": [
+     [
+      "roupa",
+      "roupa"
+     ],
+     [
+      "nota",
+      "dança"
+     ],
+     [
+      "bandeira",
+      "enfeite"
+     ]
+    ],
+    "copia": "chapeu",
+    "quando": [
+     "Uma roupa",
+     "uma dança",
+     "um enfeite",
+     "a cópia de um chapéu"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 2 · A loja",
+   "titulo": "US$ 9 bilhões em dois anos",
+   "apoio": "Fortnite, 2018 e 2019, segundo documentos do processo contra a Apple",
+   "narracao": "Dá para viver disso? Documentos apresentados num processo contra a Épou mostraram que o Fórt Náite, que é grátis, faturou mais de nove bilhões de dólares em dois mil e dezoito e dois mil e dezenove.",
+   "cena": {
+    "tipo": "colunas",
+    "itens": [
+     [
+      "2018",
+      5.48,
+      "US$ 5,5 bi"
+     ],
+     [
+      "2019",
+      3.71,
+      "US$ 3,7 bi"
+     ]
+    ],
+    "max": 6,
+    "quando": [
+     "o Fórt Náite"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 2 · A loja",
+   "titulo": "A moeda inventada",
+   "apoio": "exemplo fictício, só para mostrar a conta",
+   "narracao": "Agora um detalhe da vitrine. Em vez de reais, você cria uma moeda: a gema. O pacote vem com quinhentas. O chapéu custa setecentas. Para comprar um chapéu, a pessoa leva dois pacotes, e sobram trezentas gemas.",
+   "cena": {
+    "tipo": "gemas",
+    "quando": [
+     "O pacote vem",
+     "O chapéu custa",
+     "leva dois pacotes",
+     "sobram trezentas"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 2 · A loja",
+   "titulo": "Quanto custa em dinheiro?",
+   "apoio": "princípios publicados em março de 2025, sem força de lei",
+   "narracao": "Essa sobra pede uma nova compra. E o preço de verdade fica embaçado. Em dois mil e vinte e cinco, autoridades de defesa do consumidor da União Europeia pediram o óbvio: mostrar, ao lado da moeda do jogo, o valor em dinheiro real.",
+   "cena": {
+    "tipo": "etiqueta",
+    "antes": "700 gemas",
+    "depois": "= R$ 35,00",
+    "quando": [
+     "fica embaçado",
+     "o valor em dinheiro real"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 3 · O passe",
+   "titulo": "Pague agora, ganhe jogando",
+   "apoio": "",
+   "narracao": "Terceira fase. A loja vende uma vez. Você quer que a pessoa volte amanhã. Aí entra o passe de batalha: a pessoa paga no começo da temporada, e vai liberando os prêmios conforme joga.",
+   "cena": {
+    "tipo": "passe",
+    "niveis": 8,
+    "quando": [
+     "paga no começo",
+     "vai liberando"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 3 · O passe",
+   "titulo": "A ideia tem mais de dez anos",
+   "apoio": "",
+   "narracao": "A origem costuma ser atribuída ao Dóta Dois, em dois mil e treze. Em dezembro de dois mil e dezessete, o Fórt Náite adotou o formato. E ele se espalhou por jogos de todo tipo.",
+   "cena": {
+    "tipo": "caminho",
+    "pontos": [
+     [
+      "2013",
+      "Dota 2"
+     ],
+     [
+      "2017",
+      "Fortnite"
+     ],
+     [
+      "depois",
+      "muitos outros"
+     ]
+    ],
+    "quando": [
+     "em dois mil e treze",
+     "Em dezembro",
+     "se espalhou"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 3 · O passe",
+   "titulo": "Terminou? Ganha o próximo",
+   "apoio": "preço do passe do Fortnite desde março de 2026",
+   "narracao": "Em dois mil e vinte e seis, o passe do Fórt Náite custa oitocentas moedas do jogo. Quem completa tudo recebe oitocentas de volta. Dá para pagar o próximo. Desde que você jogue bastante, e até o fim.",
+   "cena": {
+    "tipo": "ciclo",
+    "nos": [
+     "paga 800",
+     "joga a temporada",
+     "recebe 800"
+    ],
+    "quando": [
+     "custa oitocentas",
+     "recebe oitocentas",
+     "Desde que"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 3 · O passe",
+   "titulo": "O que ele vende é hábito",
+   "apoio": "",
+   "narracao": "Repare no que mudou. O passe não vende só o prêmio. Ele vende um motivo para voltar. E tem um relógio: a temporada acaba. O que você já pagou, e ainda não liberou, vira pressão para jogar mais.",
+   "cena": {
+    "tipo": "relogio",
+    "texto": "a temporada acaba",
+    "quando": [
+     "um motivo para voltar",
+     "a temporada acaba"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 3 · O passe",
+   "titulo": "Nem o passe é para todos",
+   "apoio": "",
+   "narracao": "E, mesmo assim, a maioria não compra. Quem disse isso foi a própria Válve, dona do Dóta Dois. Em dois mil e vinte e três, ela avisou que deixaria esse modelo de lado, e que a maior parte dos jogadores nunca compra um passe.",
+   "cena": {
+    "tipo": "fala",
+    "quem": "Valve, 2023",
+    "linhas": [
+     "A maioria dos",
+     "jogadores nunca",
+     "compra um passe."
+    ],
+    "nota": "resumo da explicação da empresa, não é citação literal",
+    "quando": [
+     "a própria Válve"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 4 · A caixa",
+   "titulo": "A fase mais perigosa",
+   "apoio": "",
+   "narracao": "Quarta fase, e aqui a música muda. Em vez de vender o chapéu, você vende uma caixa. Pode ter o chapéu. Pode ter uma coisa qualquer. A pessoa só descobre depois de pagar.",
+   "cena": {
+    "tipo": "bau",
+    "quando": [
+     "Pode ter o chapéu",
+     "só descobre"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 4 · A caixa",
+   "titulo": "1% de chance, 100 tentativas",
+   "apoio": "conta de probabilidade, sem nenhuma garantia de prêmio",
+   "narracao": "Vamos à conta. Imagine um prêmio com um por cento de chance. Cem pessoas compram cem caixas cada uma. Todo mundo ganha? Não. Em média, trinta e sete pessoas saem sem o prêmio, mesmo depois de cem tentativas.",
+   "cena": {
+    "tipo": "sorte",
+    "sem": 37,
+    "quando": [
+     "trinta e sete pessoas"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 4 · A caixa",
+   "titulo": "US$ 20 milhões",
+   "apoio": "acordo de janeiro de 2025 nos Estados Unidos",
+   "narracao": "Em janeiro de dois mil e vinte e cinco, a autoridade de comércio dos Estados Unidos acusou a empresa do Guênchin Ímpact de confundir jogadores, inclusive crianças, sobre o custo e a chance dos prêmios raros. O acordo foi de vinte milhões de dólares.",
+   "cena": {
+    "tipo": "processo",
+    "orgao": "FTC, Estados Unidos",
+    "alvo": "Genshin Impact",
+    "valor": "US$ 20 milhões",
+    "nota": "caixas para menores de 16 só com aval dos pais",
+    "quando": [
+     "acusou a empresa",
+     "vinte milhões"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 4 · A caixa",
+   "titulo": "A empresa discordou",
+   "apoio": "",
+   "narracao": "A empresa disse que muitas das alegações eram imprecisas, mas aceitou o acordo. Entre os termos: nada de vender caixas para menores de dezesseis anos sem o consentimento dos pais.",
+   "cena": {
+    "tipo": "fala",
+    "quem": "Cognosphere, dona do jogo",
+    "linhas": [
+     "Muitas das alegações",
+     "são imprecisas,",
+     "mas aceitamos o acordo."
+    ],
+    "nota": "versão resumida da nota da empresa",
+    "quando": [
+     "muitas das alegações",
+     "nada de vender"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 4 · A caixa",
+   "titulo": "O botão também conta",
+   "apoio": "o que a FTC alegou sobre o Fortnite",
+   "narracao": "Não é só a caixa. No caso do Fórt Náite, a mesma autoridade alegou que a disposição dos botões era confusa. Uma única apertada podia virar compra, até com o jogo saindo do modo de descanso.",
+   "cena": {
+    "tipo": "botoes",
+    "quando": [
+     "era confusa",
+     "Uma única apertada"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 4 · A caixa",
+   "titulo": "US$ 245 milhões",
+   "apoio": "para devolver a consumidores",
+   "narracao": "A Épic, dona do jogo, aceitou pagar duzentos e quarenta e cinco milhões de dólares, sem admitir culpa. Até junho de dois mil e vinte e cinco, quase duzentos milhões já tinham sido devolvidos aos consumidores.",
+   "cena": {
+    "tipo": "vida",
+    "itens": [
+     [
+      "valor do acordo",
+      245,
+      "US$ 245 mi"
+     ],
+     [
+      "devolvido até junho de 2025",
+      200,
+      "quase 200 mi"
+     ]
+    ],
+    "max": 245,
+    "quando": [
+     "duzentos e quarenta",
+     "quase duzentos"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 5 · As regras",
+   "titulo": "Cada país, uma resposta",
+   "apoio": "",
+   "narracao": "Quinta fase: o juiz entra em campo. A Bélgica, em dois mil e dezoito, considerou ilegais certas caixas pagas. E, desde junho de dois mil e vinte e seis, novos jogos com esse tipo de sorteio recebem, no mínimo, selo de dezesseis anos em boa parte da Europa.",
+   "cena": {
+    "tipo": "placas",
+    "itens": [
+     [
+      "Bélgica, 2018",
+      "certas caixas pagas",
+      "são ilegais"
+     ],
+     [
+      "Selo PEGI, 2026",
+      "sorteio pago:",
+      "16 anos ou mais"
+     ]
+    ],
+    "quando": [
+     "A Bélgica",
+     "desde junho"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 5 · As regras",
+   "titulo": "Proibir não é o mesmo que sumir",
+   "apoio": "os 100 jogos de iPhone que mais faturavam na Bélgica, 2022",
+   "narracao": "Só que escrever a regra é a parte fácil. Em dois mil e vinte e dois, um pesquisador olhou os cem jogos de aifône que mais faturavam na Bélgica. Oitenta e dois ainda tinham caixas.",
+   "cena": {
+    "tipo": "grade",
+    "total": 100,
+    "acesos": 82,
+    "legA": "ainda tinham caixas",
+    "legB": "não tinham",
+    "quando": [
+     "Oitenta e dois"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 5 · As regras",
+   "titulo": "E no Brasil?",
+   "apoio": "ECA Digital, Lei 15.211 de 2025",
+   "narracao": "E no Brasil? Desde dezessete de março de dois mil e vinte e seis, vale o Éca Digital. Ele proíbe caixas de recompensa pagas em jogos feitos para crianças e adolescentes, ou que eles provavelmente vão acessar.",
+   "cena": {
+    "tipo": "barreira",
+    "texto": "caixa paga",
+    "quando": [
+     "Ele proíbe"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 5 · As regras",
+   "titulo": "“Tenho 18 anos” não basta",
+   "apoio": "",
+   "narracao": "O jogo que mantém a caixa precisa barrar os menores de verdade. Clicar em tenho dezoito anos não basta. Outra saída é oferecer uma versão sem as caixas. A multa pode chegar a cinquenta milhões de reais por infração.",
+   "cena": {
+    "tipo": "missao",
+    "itens": [
+     [
+      "ok",
+      "verificar a idade de verdade"
+     ],
+     [
+      "nao",
+      "só clicar em “tenho 18 anos”"
+     ],
+     [
+      "ok",
+      "ou oferecer versão sem caixas"
+     ],
+     [
+      "alerta",
+      "multa de até R$ 50 milhões por infração"
+     ]
+    ],
+    "quando": [
+     "barrar os menores",
+     "Clicar em",
+     "uma versão sem",
+     "A multa"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 5 · As regras",
+   "titulo": "O jogo que fechou para menores",
+   "apoio": "League of Legends, no Brasil, desde março de 2026",
+   "narracao": "A Ráiot, por exemplo, subiu para dezoito anos a idade mínima do Lígui óf Lédjends no Brasil, e passou a checar a idade. Segundo a empresa, é temporário: a ideia é adaptar o jogo e voltar atrás em dois mil e vinte e sete.",
+   "cena": {
+    "tipo": "catraca",
+    "quando": [
+     "subiu para dezoito",
+     "é temporário"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 5 · As regras",
+   "titulo": "Seis jogos para examinar",
+   "apoio": "pedido do Ministério da Justiça, outubro de 2026",
+   "narracao": "Em outubro, o Ministério da Justiça pediu que a agência responsável, a ANPD, olhasse seis jogos com prioridade. Entre eles, Cáunter Istraique Dois e Guênchin Ímpact. Pedido de fiscalização não é condenação.",
+   "cena": {
+    "tipo": "radar",
+    "total": 6,
+    "selo": "pedido, não condenação",
+    "quando": [
+     "seis jogos",
+     "Pedido de fiscalização"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 5 · As regras",
+   "titulo": "O próximo capítulo é em 2027",
+   "apoio": "situação em 29 de dezembro de 2026",
+   "narracao": "Pelo cronograma da agência, a fiscalização prioritária começa em janeiro de dois mil e vinte e sete. Há também uma ação no Supremo questionando a proibição. Até o fechamento deste vídeo, não encontramos decisão final, nem multa a um jogo por causa das caixas.",
+   "cena": {
+    "tipo": "caminho",
+    "pontos": [
+     [
+      "mar 2026",
+      "lei em vigor"
+     ],
+     [
+      "out 2026",
+      "seis jogos citados"
+     ],
+     [
+      "jan 2027",
+      "fiscalização prioritária"
+     ]
+    ],
+    "quando": [
+     "Pelo cronograma",
+     "uma ação no Supremo",
+     "não encontramos"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 6 · O chefão",
+   "titulo": "O maior inimigo é o vazio",
+   "apoio": "",
+   "narracao": "Até aqui, parece uma máquina de dinheiro. Então por que tanto jogo grátis quebra? Porque a mesma porta aberta que deixa entrar, deixa sair. Quem não pagou nada não perde nada indo embora.",
+   "cena": {
+    "tipo": "esvazia",
+    "quando": [
+     "a mesma porta",
+     "deixa sair"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 6 · O chefão",
+   "titulo": "15 milhões não bastaram",
+   "apoio": "XDefiant, da Ubisoft",
+   "narracao": "O Éks Defáient, da Ubissófti, passou de quinze milhões de jogadores. E fechou. O próprio produtor explicou: o caminho do jogo grátis é longo, e muitos demoram para começar a dar lucro. Eles não conseguiram chegar lá.",
+   "cena": {
+    "tipo": "cofre",
+    "valor": "15 milhões",
+    "rotulo": "de jogadores",
+    "vazio": true,
+    "quando": [
+     "quinze milhões",
+     "E fechou"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 6 · O chefão",
+   "titulo": "De 97 mil para 743",
+   "apoio": "pico de jogadores ao mesmo tempo, só no Steam",
+   "narracao": "Em janeiro de dois mil e vinte e seis, o Rái Gard estreou com pico de noventa e sete mil pessoas ao mesmo tempo, só no Istím. Um mês depois, no fim de fevereiro, o pico do dia era de setecentas e quarenta e três.",
+   "cena": {
+    "tipo": "colunas",
+    "itens": [
+     [
+      "estreia",
+      97249,
+      "97.249"
+     ],
+     [
+      "fim de fevereiro",
+      743,
+      "743"
+     ]
+    ],
+    "max": 100000,
+    "quando": [
+     "noventa e sete",
+     "setecentas e"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 6 · O chefão",
+   "titulo": "45 dias",
+   "apoio": "da estreia ao desligamento de Highguard",
+   "narracao": "Em doze de março, os servidores saíram do ar. Quarenta e cinco dias depois da estreia. A justificativa do estúdio: não conseguiu formar um público que sustentasse o jogo.",
+   "cena": {
+    "tipo": "fim",
+    "valor": 45,
+    "rotulo": "dias no ar",
+    "quando": [
+     "Quarenta e cinco"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase 6 · O chefão",
+   "titulo": "Até os gigantes sentem",
+   "apoio": "Epic Games, março de 2026",
+   "narracao": "E nem quem venceu está a salvo. Em março, a Épic cortou mais de mil empregos. O motivo, segundo o presidente da empresa: o Fórt Náite perdeu fôlego, e ela estava gastando bem mais do que ganhava.",
+   "cena": {
+    "tipo": "energia",
+    "a": "o que entra",
+    "b": "o que sai",
+    "quando": [
+     "perdeu fôlego",
+     "gastando bem mais"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase final",
+   "titulo": "Agora volte a ser jogador",
+   "apoio": "",
+   "narracao": "Hora de devolver a coroa. Você volta a ser o jogador, e agora conhece os bastidores. A roupa vende imagem. O passe vende hábito. A caixa vende esperança. Nenhum deles vende o jogo.",
+   "cena": {
+    "tipo": "inventario",
+    "itens": [
+     [
+      "roupa",
+      "imagem"
+     ],
+     [
+      "relogio",
+      "hábito"
+     ],
+     [
+      "bau",
+      "esperança"
+     ]
+    ],
+    "quando": [
+     "A roupa vende",
+     "O passe vende",
+     "A caixa vende",
+     "Nenhum deles"
+    ]
+   }
+  },
+  {
+   "chapeu": "Fase final",
+   "titulo": "O preço só mudou de lugar",
+   "apoio": "",
+   "narracao": "No jogo pago, o preço fica na porta, e você decide uma vez. No jogo grátis, ele fica lá dentro. E você decide de novo, todos os dias. O preço nunca sumiu. Só mudou de lugar.",
+   "cena": {
+    "tipo": "porta",
+    "placa": "GRÁTIS",
+    "final": true,
+    "quando": [
+     "fica lá dentro",
+     "todos os dias"
+    ]
+   }
+  }
+ ]
+}

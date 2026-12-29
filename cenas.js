@@ -31,6 +31,16 @@ function quebra(s, larg) {
 
 const quebra2 = (s) => s.split('|');
 
+// Aviao generico de lado, sem marca. O nariz aponta para a direita.
+function aviao(px, py, e, cor, rot = 0, a = 1) {
+  x.save(); x.globalAlpha *= a; x.translate(px, py); x.rotate(rot); x.scale(e, e); x.fillStyle = cor;
+  x.beginPath(); x.moveTo(-235, -22); x.lineTo(-285, -130); x.lineTo(-232, -130); x.lineTo(-150, -34); x.fill();
+  x.beginPath(); x.moveTo(-262, -22); x.quadraticCurveTo(-255, -36, -225, -36); x.lineTo(170, -36); x.quadraticCurveTo(245, -34, 262, -4); x.quadraticCurveTo(250, 30, 180, 32); x.lineTo(-120, 32); x.quadraticCurveTo(-215, 20, -262, -22); x.fill();
+  x.fillStyle = '#0d1017'; for (let i = 0; i < 13; i++) { x.beginPath(); x.roundRect(-150 + i * 25, -19, 11, 15, 4); x.fill(); } x.beginPath(); x.moveTo(203, -24); x.lineTo(228, -14); x.lineTo(196, -12); x.fill();
+  x.fillStyle = '#8a90a0'; x.beginPath(); x.moveTo(50, 12); x.lineTo(-20, 12); x.lineTo(-130, 92); x.lineTo(-88, 92); x.fill(); x.beginPath(); x.roundRect(-42, 40, 74, 30, 14); x.fill();
+  x.restore();
+}
+
 const TIPOS = {
   // Comunicado: o papel sobe, as linhas aparecem e o trecho importante e grifado.
   documento(c, t, m) {
@@ -348,6 +358,58 @@ const TIPOS = {
     for (let i = 0; i < 24; i++) { const px = 130 + ((i * 71 + t * 60) % 1660); risco(px, 436, px + 18, 470, '#0d1017', 5); }
     c.etapas.forEach((q, i) => { const a = vai(t, m[i], 0.6), px = 110 + w * (i + 0.5), ult = i === n - 1; caixa(px - w * 0.42, 190 - 50 * (1 - a), w * 0.84, 236, { cor: ult ? VERM : PAINEL, borda: ult ? null : CREME, a, r: 10 }); texto(q, px, 325 - 50 * (1 - a), { tam: 46, al: 'center', a }); });
     if (c.nota) texto(c.nota, 960, 580, { tam: 40, peso: 500, cor: CREME, al: 'center', a: vai(t, m[n - 1], 0.6) });
+  },
+  // Leilao: a plateia espera, uma unica placa sobe e o martelo bate.
+  leilao(c, t, m) {
+    const b = m[1] === undefined ? 0 : lim((t - m[1]) / 0.35), g = 0.5 * (1 - b * b), on = vai(t, m[0], 0.7);
+    x.save(); x.globalAlpha *= vai(t, 0.1); caixa(150, 400, 300, 30, { cor: '#3a4152', r: 6 }); x.translate(570, 322); x.rotate(g); caixa(-330, -14, 330, 28, { cor: '#c9803f', r: 12 }); caixa(-330, -78, 120, 156, { cor: '#c9803f', r: 14 }); caixa(-338, -52, 136, 14, { cor: '#e0a030', r: 4 }); x.restore();
+    if (b >= 1) { const o = lim((t - m[1] - 0.35) / 0.6); for (let i = 0; i < 5; i++) { const an = Math.PI * (1.12 + i * 0.19), r = 160 + 60 * o; risco(300 + Math.cos(an) * r, 400 + Math.sin(an) * r * 0.9, 300 + Math.cos(an) * (r + 36), 400 + Math.sin(an) * (r + 36) * 0.9, VERM, 8, 1, 1 - o); } }
+    for (let i = 0; i < 9; i++) {
+      const alvo = i === 4, px = 200 + i * 190, a = vai(t, 0.1 + i * 0.07, 0.4), cor = alvo && on > 0.5 ? VERM : '#3a4152', bal = Math.sin(t * 1.1 + i * 2) * 4;
+      if (alvo && on) { const py = mix(620, 455, on); risco(px + 62, 640, px + 62, py, cor, 16); caixa(px + 2, py - 78, 120, 84, { cor: '#e6e2d8', r: 8, a: on }); texto('1', px + 62, py - 14, { tam: 60, al: 'center', cor: VERM, a: on }); }
+      x.save(); x.globalAlpha *= a; x.fillStyle = cor; x.beginPath(); x.arc(px, 555 + bal, 38, 0, 7); x.fill(); x.beginPath(); x.roundRect(px - 66, 602 + bal, 132, 70 - bal, [50, 50, 0, 0]); x.fill(); x.restore();
+    }
+    caixa(1000, 110, 810, 250, { borda: on > 0.5 ? VERM : LINHA, a: vai(t, 0.2) });
+    texto(c.espera, 1405, 250, { tam: 46, peso: 500, al: 'center', cor: APAG, a: vai(t, 0.3) * (1 - on) }); texto(c.valor, 1405, 235, { tam: 82, al: 'center', a: on }); texto(c.rotulo, 1405, 305, { tam: 38, peso: 500, al: 'center', cor: CREME, a: on });
+  },
+  // Quem elege quem, de baixo para cima. Com "votos", mostra a votacao do colegio, um ponto por pessoa.
+  colegio(c, t, m) {
+    const ponto = (px, py, r, cor, a) => { x.save(); x.globalAlpha *= a; x.fillStyle = cor; x.beginPath(); x.arc(px, py, r, 0, 7); x.fill(); x.restore(); };
+    if (c.votos) {
+      for (let i = 0; i < c.total; i++) { const sim = i < c.votos ? vai(t, m[0] + i * 0.006, 0.4) : 0; ponto(135 + (i % 20) * 48, 115 + Math.floor(i / 20) * 49, 17, sim > 0.5 ? VERDE : '#4a5162', vai(t, 0.1 + i * 0.004, 0.4)); }
+      const a = vai(t, m[0], 0.6); texto(c.valor, 1180, 330, { tam: 150, cor: VERDE, a }); texto(c.rotulo, 1180, 410, { tam: 44, a }); texto(c.nota, 1180, 480, { tam: 34, peso: 500, cor: APAG, a: vai(t, 0.8) }); return;
+    }
+    const a = [0, 1, 2, 3].map((i) => vai(t, m[i], 0.6)), cx = 1165;
+    for (let i = 0; i < 240; i++) ponto(535 + (i % 60) * 21.4, 545 + Math.floor(i / 60) * 24, 7, CREME, vai(t, m[0] + (i % 60) * 0.012, 0.4));
+    for (let i = 0; i < 220; i++) ponto(538 + (i % 44) * 29.2, 345 + Math.floor(i / 44) * 28, 10, '#8fa6bd', vai(t, m[1] + (i % 44) * 0.015, 0.4));
+    for (let i = 0; i < 7; i++) ponto(cx - 330 + i * 110, 245, 30, VERM, vai(t, m[2] + i * 0.08, 0.4));
+    caixa(cx - 250, 90, 500, 84, { cor: '#e6e2d8', a: a[3] }); texto(c.niveis[3], cx, 148, { tam: 48, al: 'center', cor: '#1b1f29', a: a[3] });
+    [[600, 0], [418, 1], [260, 2]].forEach(([y, i]) => texto(c.niveis[i], 110, y, { tam: 40, a: a[i] }));
+    [[525, 480, 1], [325, 290, 2], [205, 184, 3]].forEach(([y0, y1, i]) => { risco(cx, y0, cx, y1 + 8, CREME, 6, a[i]); if (a[i] > 0.9) { x.fillStyle = CREME; x.beginPath(); x.moveTo(cx, y1 - 6); x.lineTo(cx - 14, y1 + 14); x.lineTo(cx + 14, y1 + 14); x.fill(); } });
+  },
+  // Rotas que saem de um ponto e cruzam o mundo; um aviao percorre cada arco.
+  rotas(c, t, m) {
+    const ox = 420, oy = 560; x.save(); x.globalAlpha *= vai(t, 0); x.strokeStyle = '#232836'; x.lineWidth = 3;
+    x.beginPath(); x.rect(110, 90, 1700, 560); x.clip(); for (let i = -4; i <= 4; i++) { x.beginPath(); x.ellipse(960, 900, Math.abs(i) * 260, 810, 0, 0, 7); x.stroke(); } for (let i = 0; i < 5; i++) { x.beginPath(); x.ellipse(960, 900, 1300, 810 - i * 125, 0, 0, 7); x.stroke(); } x.restore();
+    c.destinos.forEach((d, i) => {
+      const ini = m[0] + i * 0.45, p = vai(t, ini, 1.5), [n, dx, dy] = d, qx = (ox + dx) / 2, qy = Math.min(oy, dy) - 170; if (p <= 0) return;
+      const B = (u) => [(1 - u) * (1 - u) * ox + 2 * u * (1 - u) * qx + u * u * dx, (1 - u) * (1 - u) * oy + 2 * u * (1 - u) * qy + u * u * dy];
+      x.save(); x.strokeStyle = VERM; x.lineWidth = 5; x.beginPath(); x.moveTo(ox, oy); for (let k = 1; k <= 60 * p; k++) x.lineTo(...B(k / 60)); x.stroke(); x.restore();
+      const f = vai(t, ini + 1.3, 0.4); x.save(); x.globalAlpha *= f; x.fillStyle = BRANCO; x.beginPath(); x.arc(dx, dy, 13, 0, 7); x.fill(); x.restore(); texto(n, dx + 28, dy + 14, { tam: 40, a: f });
+      const u = p < 1 ? p : 0.5 + 0.42 * Math.sin((t - ini) * 0.5 + i), A = B(u), C = B(Math.min(1, u + 0.02)), volta = p >= 1 && Math.cos((t - ini) * 0.5 + i) < 0;
+      x.save(); x.translate(A[0], A[1]); x.rotate(Math.atan2(C[1] - A[1], C[0] - A[0])); if (volta) x.scale(-1, 1); aviao(0, 0, 0.17, CREME); x.restore();
+    });
+    x.fillStyle = VERM; x.beginPath(); x.arc(ox, oy, 20, 0, 7); x.fill(); texto(c.origem, ox - 40, oy + 16, { tam: 46, al: 'right', a: vai(t, 0.2) });
+    texto('ilustração, fora de escala', 1810, 640, { tam: 28, peso: 500, cor: APAG, al: 'right' });
+  },
+  // A empresa partida em duas: o aviao sobe leve, o bloco de dividas fica no chao.
+  cisao(c, t, m) {
+    const s = vai(t, m[0], 2.2), d = vai(t, m[1], 0.6), bx = 110, by = 370, px = mix(880, 1330, s), py = mix(520, 265, s) + Math.sin(t * 1.4) * 6 * s;
+    risco(110, 632, 1810, 632, LINHA, 6); x.save(); for (let i = 0; i < 12; i++) { const qx = 1810 - ((i * 150 + t * 90 * s) % 1700); risco(qx, 632, qx - 50 * lim((qx - 110) / 50), 632, APAG, 6); } x.restore();
+    if (s < 0.25) risco(bx + 520, by + 180, px - 300, py - 10, CREME, 12, 1, 1 - s * 4);
+    caixa(bx, by, 560, 258, { cor: d > 0.5 ? VERM : '#3a4152', r: 8, a: vai(t, 0.1) });
+    texto(c.divida, bx + 280, by + 130, { tam: 88, al: 'center', a: d }); texto(c.rotuloDivida, bx + 280, by + 195, { tam: 38, peso: 500, al: 'center', a: d });
+    aviao(px, py, mix(1.05, 1.3, s), CREME, -0.13 * s, vai(t, 0.2)); texto(c.leva, 1330, 490, { tam: 48, al: 'center', a: vai(t, m[0] + 0.9, 0.6) }); texto(c.rotuloLeva, 1330, 545, { tam: 38, peso: 500, cor: CREME, al: 'center', a: vai(t, m[0] + 0.9, 0.6) });
   },
 };
 

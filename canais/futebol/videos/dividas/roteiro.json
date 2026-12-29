@@ -1,0 +1,818 @@
+{
+  "titulo": "Por que clubes grandes devem tanto?",
+  "cenas": [
+    {
+      "chapeu": "O placar de 2025",
+      "titulo": "15 a 16",
+      "apoio": "em bilhões de reais, os 20 maiores clubes do Brasil",
+      "narracao": "Quinze a dezesseis. Esse foi o placar do futebol brasileiro em dois mil e vinte e cinco. Quinze bilhões de reais de receita, um recorde. Dezesseis bilhões de reais de dívida, outro recorde.",
+      "cena": {
+        "tipo": "placar",
+        "a": {
+          "nome": "RECEITA",
+          "v": 15,
+          "rotulo": "recorde"
+        },
+        "b": {
+          "nome": "DÍVIDA",
+          "v": 16,
+          "rotulo": "recorde"
+        },
+        "nota": "valores aproximados, estudo da Sports Value",
+        "quando": [
+          "Quinze bilhões",
+          "Dezesseis bilhões"
+        ]
+      }
+    },
+    {
+      "chapeu": "O mistério",
+      "titulo": "Falta dinheiro?",
+      "apoio": "receita e dívida subiram juntas, em bilhões de reais",
+      "narracao": "Repare como isso é estranho. Os clubes nunca faturaram tanto. E nunca deveram tanto. Então a explicação mais comum, a de que falta dinheiro, não fecha a conta.",
+      "cena": {
+        "tipo": "antesdepois",
+        "pares": [
+          {
+            "nome": "receita",
+            "de": 11,
+            "para": 15,
+            "tDe": "11",
+            "tPara": "15",
+            "rDe": "2024",
+            "rPara": "2025",
+            "bom": true
+          },
+          {
+            "nome": "dívida",
+            "de": 13.8,
+            "para": 16,
+            "tDe": "13,8",
+            "tPara": "16",
+            "rDe": "2024",
+            "rPara": "2025"
+          }
+        ],
+        "nota": "Sports Value, 20 maiores clubes",
+        "quando": [
+          "nunca faturaram",
+          "nunca deveram"
+        ]
+      }
+    },
+    {
+      "chapeu": "A ideia",
+      "titulo": "E se a dívida for uma tática?",
+      "apoio": "",
+      "narracao": "A ideia deste vídeo é outra. No futebol, dívida muitas vezes não é acidente. É jogada. Ela costuma aparecer em quatro versões, e a gente vai desenhar uma por uma na prancheta.",
+      "cena": {
+        "tipo": "jogada",
+        "n": 0,
+        "quando": [
+          "quatro versões"
+        ]
+      }
+    },
+    {
+      "chapeu": "Os exemplos",
+      "titulo": "Três camisas pesadas",
+      "apoio": "cada uma mostra um pedaço do problema",
+      "narracao": "Os exemplos são três: Corinthians, Atlético Mineiro e Flamengo. Não é para dizer qual torcida pode rir da outra. É que cada clube mostra um pedaço diferente do problema.",
+      "cena": {
+        "tipo": "camisas",
+        "nomes": [
+          "Corinthians",
+          "Atlético-MG",
+          "Flamengo"
+        ],
+        "quando": [
+          "Corinthians",
+          "Atlético Mineiro",
+          "Flamengo"
+        ]
+      }
+    },
+    {
+      "chapeu": "Checagem do VAR",
+      "titulo": "Quanto o Corinthians deve?",
+      "apoio": "fim de 2025, em bilhões de reais",
+      "narracao": "Só que antes precisamos chamar o VAR. Quanto o Corinthians devia no fim de dois mil e vinte e cinco? A Spórts Véliu diz dois vírgula quarenta e cinco bilhões. O balanço do clube, dois vírgula setenta e dois. A agência de fér plei financeiro disse dois vírgula setenta e seis. Depois de uma revisão de critério, segundo o Times Brasil, passou a dois vírgula zero oito.",
+      "cena": {
+        "tipo": "corrida",
+        "max": 3,
+        "itens": [
+          {
+            "nome": "Sports Value",
+            "v": 2.447,
+            "texto": "2,45"
+          },
+          {
+            "nome": "Balanço do clube",
+            "sub": "dívida bruta",
+            "v": 2.723,
+            "texto": "2,72"
+          },
+          {
+            "nome": "Anresf",
+            "sub": "painel de outubro de 2026",
+            "v": 2.76,
+            "texto": "2,76"
+          },
+          {
+            "nome": "Anresf",
+            "sub": "critério revisto",
+            "v": 2.08,
+            "texto": "2,08"
+          }
+        ],
+        "quando": [
+          "A Spórts",
+          "O balanço",
+          "A agência",
+          "Depois de uma revisão"
+        ]
+      }
+    },
+    {
+      "chapeu": "Checagem do VAR",
+      "titulo": "Dívida bruta e dívida líquida",
+      "apoio": "",
+      "narracao": "Isso não quer dizer que alguém está mentindo. Cada um conta uma coisa. Dívida bruta é tudo o que você deve. Você deve dez reais: a bruta é dez. Mas tem três na carteira. A líquida é sete.",
+      "cena": {
+        "tipo": "carteira",
+        "quando": [
+          "a bruta é dez",
+          "tem três",
+          "A líquida é sete"
+        ]
+      }
+    },
+    {
+      "chapeu": "Checagem do VAR",
+      "titulo": "O que entra na conta",
+      "apoio": "cada estudo usa um critério",
+      "narracao": "Nos clubes, o desconto muda de estudo para estudo. A consultoria Érnst Iâng pega tudo o que o clube deve e tira, basicamente, o dinheiro em caixa e o que ele ainda vai receber. Já o endividamento total, no painel da agência, soma até a conta que ainda nem venceu.",
+      "cena": {
+        "tipo": "conta",
+        "quando": [
+          "pega tudo",
+          "tira, basicamente",
+          "Já o endividamento total"
+        ]
+      }
+    },
+    {
+      "chapeu": "Checagem do VAR",
+      "titulo": "O mesmo Flamengo, duas réguas",
+      "apoio": "fim de 2025, em reais",
+      "narracao": "Com o Flamengo, a distância é ainda maior. Cento e setenta e quatro milhões de dívida operacional líquida, na conta do próprio clube. Um bilhão, duzentos e sessenta milhões de endividamento total, no painel da agência. Mesmo clube, mesma data. Mudou a régua.",
+      "cena": {
+        "tipo": "corrida",
+        "max": 1.35,
+        "itens": [
+          {
+            "nome": "Conta do clube",
+            "sub": "operacional líquida",
+            "v": 0.174,
+            "texto": "174 mi",
+            "cor": "bom"
+          },
+          {
+            "nome": "Painel da Anresf",
+            "sub": "endividamento total",
+            "v": 1.26,
+            "texto": "1,26 bi"
+          }
+        ],
+        "quando": [
+          "Cento e setenta",
+          "Um bilhão, duzentos"
+        ]
+      }
+    },
+    {
+      "chapeu": "Regra do vídeo",
+      "titulo": "Sem critério, não vale",
+      "apoio": "",
+      "narracao": "Então fica combinado: número de dívida sem o critério do lado não vale. E clube com clube, a gente só compara dentro do mesmo estudo.",
+      "cena": {
+        "tipo": "cartao",
+        "linhas": [
+          "Diga o critério",
+          "Compare no mesmo estudo"
+        ],
+        "quando": [
+          "número de dívida",
+          "só compara"
+        ]
+      }
+    },
+    {
+      "chapeu": "Mesma régua",
+      "titulo": "Quantos anos de receita?",
+      "apoio": "dívida líquida dividida pela receita de 2025, segundo a EY",
+      "narracao": "Com a mesma régua, dá para comparar. Pela Érnst Iâng, a dívida líquida do Atlético Mineiro equivalia a três vírgula quarenta e quatro vezes a receita de um ano. A do Corinthians, a dois vírgula oitenta e uma. A do Flamengo, a zero vírgula quarenta e duas. Menos da metade de um ano.",
+      "cena": {
+        "tipo": "corrida",
+        "max": 3.6,
+        "itens": [
+          {
+            "nome": "Atlético-MG",
+            "v": 3.44,
+            "texto": "3,44 x"
+          },
+          {
+            "nome": "Corinthians",
+            "v": 2.81,
+            "texto": "2,81 x"
+          },
+          {
+            "nome": "Flamengo",
+            "v": 0.42,
+            "texto": "0,42 x",
+            "cor": "bom"
+          }
+        ],
+        "quando": [
+          "a dívida líquida do Atlético",
+          "A do Corinthians",
+          "A do Flamengo"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 1",
+      "titulo": "Contratar agora, pagar depois",
+      "apoio": "",
+      "narracao": "Agora, a prancheta. Primeira jogada: contratar agora e pagar depois. O reforço estreia no domingo. As parcelas ficam para as próximas temporadas.",
+      "cena": {
+        "tipo": "jogada",
+        "n": 1,
+        "quando": [
+          "O reforço estreia",
+          "As parcelas"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 1",
+      "titulo": "A conta troca de mãos",
+      "apoio": "",
+      "narracao": "O gol ajuda o time deste ano. A conta cai no colo do time do ano que vem, e do outro. Às vezes, no colo de outra diretoria. Quem assina nem sempre é quem paga.",
+      "cena": {
+        "tipo": "parcelas",
+        "anos": [
+          "ano 1",
+          "ano 2",
+          "ano 3",
+          "ano 4"
+        ],
+        "quando": [
+          "A conta cai",
+          "Quem assina"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 1",
+      "titulo": "A conta das contratações cresce",
+      "apoio": "séries A e B, em bilhões de reais",
+      "narracao": "Dá para ver nos números. No relatório Convocados, as dívidas da operação, puxadas por contratações, subiram de seis vírgula nove para oito e meio bilhões de reais em um ano. As dívidas com juros, como as de banco, ficaram quase paradas.",
+      "cena": {
+        "tipo": "antesdepois",
+        "pares": [
+          {
+            "nome": "operação, inclui contratações",
+            "de": 6.9,
+            "para": 8.5,
+            "tDe": "6,9",
+            "tPara": "8,5",
+            "rDe": "2024",
+            "rPara": "2025"
+          },
+          {
+            "nome": "com juros, inclui bancos",
+            "de": 3.6,
+            "para": 3.5,
+            "tDe": "3,6",
+            "tPara": "3,5",
+            "rDe": "2024",
+            "rPara": "2025",
+            "bom": true
+          }
+        ],
+        "nota": "Relatório Convocados 2026",
+        "quando": [
+          "subiram de",
+          "As dívidas com juros"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 1",
+      "titulo": "Clube que deve para clube",
+      "apoio": "decisões de 23 de dezembro de 2026",
+      "narracao": "E o credor, muitas vezes, é outro clube. Em vinte e três de dezembro, a agência decretou o bloqueio de contratações de cinco clubes com contas atrasadas, entre eles Grêmio e Santos. Eles têm dez dias úteis para pagar ou fazer acordo e escapar da punição. O Vitória aparece dos dois lados: cobra de um e é cobrado por outro.",
+      "cena": {
+        "tipo": "passes",
+        "nos": [
+          "Santos",
+          "Grêmio",
+          "Criciúma",
+          "Cuiabá",
+          "Vitória"
+        ],
+        "liga": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "quando": [
+          "outro clube",
+          "O Vitória aparece"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 2",
+      "titulo": "Comemorar antes do chute",
+      "apoio": "",
+      "narracao": "Segunda jogada: comemorar o gol antes do chute. O clube monta o orçamento contando com um dinheiro que ainda não existe. A venda de um jogador. Uma vaga. Uma taça.",
+      "cena": {
+        "tipo": "jogada",
+        "n": 2,
+        "quando": [
+          "contando com um dinheiro"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 2",
+      "titulo": "A venda que não veio",
+      "apoio": "Corinthians, venda de atletas até outubro de 2026",
+      "narracao": "O orçamento do Corinthians previa cento e cinquenta vírgula nove milhões de reais líquidos com venda de atletas até outubro deste ano. Entraram oito vírgula quatro. A diretoria disse que adiou as vendas para priorizar a Libertadores e valorizar o elenco.",
+      "cena": {
+        "tipo": "bolas",
+        "a": {
+          "v": 150.9,
+          "texto": "R$ 150,9 mi",
+          "rotulo": "previsto"
+        },
+        "b": {
+          "v": 8.4,
+          "texto": "R$ 8,4 mi",
+          "rotulo": "realizado"
+        },
+        "quando": [
+          "cento e cinquenta",
+          "Entraram"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 2",
+      "titulo": "Três vezes o previsto",
+      "apoio": "déficit do Corinthians, janeiro a outubro de 2026",
+      "narracao": "No fim de outubro, o rombo do ano estava em trezentos e noventa e dois milhões de reais, mais de três vezes o que o orçamento previa. São números do próprio clube, ainda sem auditoria.",
+      "cena": {
+        "tipo": "antesdepois",
+        "pares": [
+          {
+            "nome": "déficit, em milhões de reais",
+            "de": 118.5,
+            "para": 392.2,
+            "tDe": "118,5",
+            "tPara": "392,2",
+            "rDe": "orçamento",
+            "rPara": "realizado"
+          }
+        ],
+        "nota": "balancete do clube, não auditado",
+        "quando": [
+          "trezentos e noventa"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 2",
+      "titulo": "A receita que falha",
+      "apoio": "",
+      "narracao": "O economista César Grafiéti, do relatório Convocados, chama a venda de jogador de receita errática. Pode vir, pode não vir. Já o salário do elenco vem todo mês.",
+      "cena": {
+        "tipo": "pulso",
+        "quando": [
+          "chama a venda",
+          "Já o salário"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 3",
+      "titulo": "Jogar contra o relógio",
+      "apoio": "taxa básica de juros: 15% em janeiro, 13,75% em dezembro de 2026",
+      "narracao": "Terceira jogada: jogar contra o relógio. Dívida com banco rende juros todo dia, e a taxa básica do Brasil começou dois mil e vinte e seis em quinze por cento ao ano. Terminou em treze vírgula setenta e cinco.",
+      "cena": {
+        "tipo": "jogada",
+        "n": 3,
+        "quando": [
+          "rende juros"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 3",
+      "titulo": "O cronômetro não para",
+      "apoio": "Corinthians, janeiro a outubro de 2026",
+      "narracao": "No Corinthians, as despesas financeiras somaram quase duzentos e quarenta e oito milhões de reais nos dez primeiros meses do ano. Dá mais de oitocentos mil reais por dia. Com jogo ou sem jogo.",
+      "cena": {
+        "tipo": "cronometro",
+        "itens": [
+          [
+            "R$ 247,6 mi",
+            "em dez meses"
+          ],
+          [
+            "R$ 800 mil",
+            "ou mais, por dia (conta nossa)"
+          ]
+        ],
+        "nota": "balancete do clube, não auditado",
+        "quando": [
+          "duzentos e quarenta",
+          "mais de oitocentos"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 3",
+      "titulo": "Uma taça paga quanto?",
+      "apoio": "prêmio de 2025 comparado aos encargos de 2026",
+      "narracao": "Quer uma medida? A campanha inteira do título da Copa do Brasil de dois mil e vinte e cinco rendeu ao clube perto de noventa e oito milhões de reais. Uma taça nacional cobre uns quatro meses desses encargos.",
+      "cena": {
+        "tipo": "taca",
+        "premio": 97.8,
+        "juros": 247.6,
+        "meses": 10,
+        "tPremio": "R$ 97,8 mi",
+        "frase": "a taça cobre uns 4 meses",
+        "quando": [
+          "perto de noventa",
+          "Uma taça nacional"
+        ]
+      }
+    },
+    {
+      "chapeu": "Somando tudo",
+      "titulo": "Para onde vão 100 reais",
+      "apoio": "20 maiores clubes em 2025",
+      "narracao": "Agora junte tudo. Com os números da Spórts Véliu, de cada cem reais que entraram nos vinte maiores clubes, setenta e sete equivalem ao custo do futebol. Outros dezenove, a despesas financeiras. Sobra quase nada para o resto do clube.",
+      "cena": {
+        "tipo": "arquibancada",
+        "partes": [
+          {
+            "n": 77,
+            "valor": "R$ 77",
+            "nome": "custo do futebol"
+          },
+          {
+            "n": 19,
+            "valor": "R$ 19",
+            "nome": "despesas financeiras"
+          },
+          {
+            "n": 4,
+            "valor": "menos de R$ 4",
+            "nome": "todo o resto"
+          }
+        ],
+        "nota": "conta nossa, com dados da Sports Value",
+        "quando": [
+          "setenta e sete",
+          "Outros dezenove",
+          "Sobra quase nada"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 4",
+      "titulo": "O chutão para a frente",
+      "apoio": "",
+      "narracao": "Quarta jogada: o chutão para a frente. Durante anos, uma parte da conta que ficou para depois foi imposto.",
+      "cena": {
+        "tipo": "jogada",
+        "n": 4,
+        "quando": [
+          "chutão para a frente"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 4",
+      "titulo": "Uma dívida de 20 anos",
+      "apoio": "Profut, lei federal de 2015",
+      "narracao": "Em dois mil e quinze, uma lei chamada Profúti deixou os clubes parcelarem dívidas de impostos em até duzentos e quarenta meses, com desconto em multas e juros. Vinte anos. Quem usou o prazo todo só termina por volta de dois mil e trinta e cinco.",
+      "cena": {
+        "tipo": "chutao",
+        "de": 2015,
+        "ate": 2035,
+        "hoje": 2027,
+        "frase": "240 meses",
+        "quando": [
+          "deixou os clubes",
+          "Quem usou"
+        ]
+      }
+    },
+    {
+      "chapeu": "Jogada 4",
+      "titulo": "O imposto ainda pesa",
+      "apoio": "principais clubes, balanços de 2025",
+      "narracao": "O prazo deu fôlego. Mas a conta não sumiu: impostos e taxas ainda são uns vinte e dois por cento da dívida dos principais clubes. Três bilhões e meio de reais.",
+      "cena": {
+        "tipo": "fatia",
+        "v": 0.22,
+        "valor": "22%",
+        "rotulo": "da dívida são impostos e taxas",
+        "extra": "R$ 3,5 bilhões",
+        "quando": [
+          "uns vinte e dois",
+          "Três bilhões"
+        ]
+      }
+    },
+    {
+      "chapeu": "A pergunta da arquibancada",
+      "titulo": "E se trocar o dono?",
+      "apoio": "Atlético-MG, novembro de 2023",
+      "narracao": "Aí vem a pergunta da arquibancada: e a Safi, o clube que vira empresa, não resolve? Veja o Atlético Mineiro. Em novembro de dois mil e vinte e três, investidores ficaram com setenta e cinco por cento do futebol. E a empresa assumiu uma dívida estimada, na época, em um bilhão e oitocentos milhões de reais.",
+      "cena": {
+        "tipo": "substituicao",
+        "sai": "associação",
+        "entra": "SAF",
+        "frase": "dívida junto: cerca de R$ 1,8 bilhão",
+        "quando": [
+          "Em novembro",
+          "investidores ficaram",
+          "uma dívida estimada"
+        ]
+      }
+    },
+    {
+      "chapeu": "A SAF por dentro",
+      "titulo": "Nem tudo era dinheiro novo",
+      "apoio": "anúncio da SAF do Atlético-MG, em 2023",
+      "narracao": "O anúncio falava em novecentos e treze milhões de reais. Só que trezentos e treze eram dívida que o clube já tinha com os próprios investidores. Dinheiro novo, seiscentos.",
+      "cena": {
+        "tipo": "pilha",
+        "total": "R$ 913 mi",
+        "rTotal": "anunciados",
+        "partes": [
+          {
+            "v": 600,
+            "texto": "R$ 600 mi",
+            "nome": "dinheiro novo"
+          },
+          {
+            "v": 313,
+            "texto": "R$ 313 mi",
+            "nome": "dívida abatida",
+            "cor": "ruim"
+          }
+        ],
+        "quando": [
+          "Dinheiro novo",
+          "trezentos e treze"
+        ]
+      }
+    },
+    {
+      "chapeu": "A SAF por dentro",
+      "titulo": "O balde furado",
+      "apoio": "juros pagos pelo Atlético-MG em 2025",
+      "narracao": "E os juros seguiram vazando. O executivo que comanda o clube, Pedro Daniel, falou em quase trezentos milhões de reais de juros pagos em dois mil e vinte e cinco. Um dos donos, Rubens Menim, falou em duzentos e cinquenta.",
+      "cena": {
+        "tipo": "balde",
+        "itens": [
+          [
+            "quase R$ 300 mi",
+            "segundo o CEO, Pedro Daniel"
+          ],
+          [
+            "R$ 250 mi",
+            "segundo Rubens Menin"
+          ]
+        ],
+        "quando": [
+          "quase trezentos",
+          "Um dos donos"
+        ]
+      }
+    },
+    {
+      "chapeu": "A SAF por dentro",
+      "titulo": "Mais dinheiro para o banco",
+      "apoio": "aporte aprovado em maio de 2026",
+      "narracao": "Em maio de dois mil e vinte e seis, foi aprovado mais um aporte, de quinhentos e trinta milhões. Quase noventa por cento para pagar banco. Trocar o dono ajuda, quando o dono põe dinheiro. Mas o jogo lá fora continua igual.",
+      "cena": {
+        "tipo": "pilha",
+        "total": "R$ 530 mi",
+        "rTotal": "de aporte na SAF",
+        "partes": [
+          {
+            "v": 90,
+            "texto": "quase 90%",
+            "nome": "dívida com bancos",
+            "cor": "ruim"
+          },
+          {
+            "v": 10,
+            "texto": "o resto",
+            "nome": "outros usos"
+          }
+        ],
+        "quando": [
+          "Quase noventa",
+          "Trocar o dono"
+        ]
+      }
+    },
+    {
+      "chapeu": "O nó",
+      "titulo": "A conta que ninguém quer fazer",
+      "apoio": "declaração de Rafael Menin, um dos donos, em 2025",
+      "narracao": "E que jogo é esse? Rafael Menim, outro dono do Atlético, explicou em dois mil e vinte e cinco. O clube gastava uns trezentos milhões de reais por ano com folha e premiações. Se baixasse para cento e cinquenta, teria como pagar a dívida. Só que o time cairia muito de rendimento.",
+      "cena": {
+        "tipo": "gangorra",
+        "a": "R$ 300 mi",
+        "b": "R$ 150 mi",
+        "r": "folha e premiações por ano",
+        "quando": [
+          "uns trezentos",
+          "Se baixasse",
+          "Só que o time"
+        ]
+      }
+    },
+    {
+      "chapeu": "O nó",
+      "titulo": "Todo mundo sobe a aposta",
+      "apoio": "",
+      "narracao": "Está aí o nó. No futebol não basta gastar bem. É preciso gastar mais que o vizinho. Só que, quando todos aumentam a aposta, a tabela continua tendo um campeão e quatro rebaixados. O que mudou foi o tamanho da conta.",
+      "cena": {
+        "tipo": "corridaArmas",
+        "quando": [
+          "quando todos",
+          "um campeão"
+        ]
+      }
+    },
+    {
+      "chapeu": "O nó",
+      "titulo": "O limite que estica",
+      "apoio": "",
+      "narracao": "Economistas do esporte estudam isso há décadas. Muitos clubes buscam vitória, não lucro. E, se alguém sempre aparece para cobrir o buraco, o dono, o banco ou o governo, o limite do orçamento vira elástico.",
+      "cena": {
+        "tipo": "elastico",
+        "quem": [
+          "dono",
+          "banco",
+          "governo"
+        ],
+        "quando": [
+          "buscam vitória",
+          "cobrir o buraco"
+        ]
+      }
+    },
+    {
+      "chapeu": "Dá para sair?",
+      "titulo": "O remédio amargo",
+      "apoio": "Flamengo, 2013",
+      "narracao": "Dá para sair dessa? O Flamengo saiu, e doeu. Uma auditoria encontrou cerca de setecentos e cinquenta milhões de reais em dívidas no fim de dois mil e doze. O clube devolveu o atacante Vágner Lóve à Rússia, em troca do perdão de uma dívida, e renegociou o resto a longo prazo.",
+      "cena": {
+        "tipo": "saida",
+        "valor": "R$ 750 mi",
+        "sai": "Vagner Love volta ao CSKA",
+        "quando": [
+          "Uma auditoria",
+          "devolveu o atacante"
+        ]
+      }
+    },
+    {
+      "chapeu": "Dá para sair?",
+      "titulo": "A dívida caiu pela metade",
+      "apoio": "Flamengo, dívida operacional líquida, em milhões de reais",
+      "narracao": "Em dois mil e vinte e cinco, o clube passou de dois bilhões de reais em receita. E a dívida operacional líquida, aquela da régua do próprio clube, caiu de trezentos e quarenta e quatro para cento e setenta e quatro milhões.",
+      "cena": {
+        "tipo": "antesdepois",
+        "pares": [
+          {
+            "nome": "critério do próprio clube",
+            "de": 344,
+            "para": 174,
+            "tDe": "344",
+            "tPara": "174",
+            "rDe": "2024",
+            "rPara": "2025",
+            "bom": true
+          }
+        ],
+        "quando": [
+          "cento e setenta"
+        ]
+      }
+    },
+    {
+      "chapeu": "Só que",
+      "titulo": "Campeão no vermelho",
+      "apoio": "previsão do Flamengo para 2026, em reais",
+      "narracao": "Final feliz? Calma. Em outubro de dois mil e vinte e seis, o Flamengo trocou a previsão de um superávit de cento e oitenta milhões por um déficit de quarenta. Contava com mais vendas e gastou mais em contratações. Foi campeão brasileiro, com previsão de fechar o ano no vermelho.",
+      "cena": {
+        "tipo": "virada",
+        "de": {
+          "v": 180,
+          "texto": "+180 milhões",
+          "rotulo": "orçamento original"
+        },
+        "para": {
+          "v": -40,
+          "texto": "−40 milhões",
+          "rotulo": "previsão revista"
+        },
+        "quando": [
+          "um superávit",
+          "um déficit"
+        ]
+      }
+    },
+    {
+      "chapeu": "O árbitro",
+      "titulo": "O travessão vai descer",
+      "apoio": "limite da dívida líquida de curto prazo, sobre a receita",
+      "narracao": "Agora entrou um árbitro em campo. Pelas regras novas da Confederação, a dívida líquida de curto prazo terá um limite. Sessenta por cento da receita em dois mil e vinte e oito. Cinquenta em dois mil e vinte e nove. E quarenta e cinco, de dois mil e trinta em diante.",
+      "cena": {
+        "tipo": "travessao",
+        "itens": [
+          {
+            "v": 60,
+            "ano": "2028"
+          },
+          {
+            "v": 50,
+            "ano": "2029"
+          },
+          {
+            "v": 45,
+            "ano": "2030"
+          }
+        ],
+        "quando": [
+          "Sessenta",
+          "Cinquenta",
+          "E quarenta"
+        ]
+      }
+    },
+    {
+      "chapeu": "O árbitro",
+      "titulo": "Um teto para o elenco",
+      "apoio": "série A, a partir de 2029",
+      "narracao": "O gasto com elenco na série A também ganha teto: setenta por cento da receita, a partir de dois mil e vinte e nove. Se a regra pegar, muda o principal: ninguém precisa pisar no freio sozinho.",
+      "cena": {
+        "tipo": "cartao",
+        "valor": "70%",
+        "cor": "coral",
+        "linhas": [
+          "da receita, no máximo",
+          "Todos freiam juntos"
+        ],
+        "quando": [
+          "setenta por cento",
+          "ninguém precisa"
+        ]
+      }
+    },
+    {
+      "chapeu": "Apito final",
+      "titulo": "Em que ano ele termina de ser pago?",
+      "apoio": "",
+      "narracao": "Porque um clube não se endivida só pelo que ele gasta. Ele se endivida olhando para o lado. Então, quando anunciarem o próximo reforço do seu time, não pergunte só quantos gols ele faz. Pergunte em que ano ele termina de ser pago.",
+      "cena": {
+        "tipo": "fecho",
+        "quando": [
+          "quando anunciarem"
+        ]
+      }
+    }
+  ]
+}

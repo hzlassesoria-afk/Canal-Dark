@@ -1,0 +1,38 @@
+# Fontes: "Como um jogo grátis ganha bilhões?"
+Conferidas em 29/12/2026 pelos resultados da busca (trechos e resumos). As páginas não abriram daqui, inclusive gov.br e ftc.gov: nenhum documento foi lido na íntegra.
+Coluna final: 2 = duas ou mais fontes; 1 = uma fonte; conta = cálculo nosso.
+
+| Afirmação | Link | Confirmação |
+|---|---|---|
+| Garena, 3º tri 2026: 671,7 mi de jogadores ativos, 68,6 mi pagantes, 10,2%, US$ 1,33 por usuário | https://finviz.com/news/419799/sea-limited-reports-third-quarter-2026-results ; https://www.webull.com/news/15899275425148928 | 2 (cópias do comunicado da empresa) |
+| Vendas ("bookings") de cerca de US$ 890 mi | https://quartr.com/events/sea-limited-se-q3-2026_3eUtip0X | 1 + conta (671,7 mi x 1,33 = 893 mi) |
+| US$ 13 por pagante no trimestre | 893 / 68,6 | conta |
+| 0,19% dos jogadores geravam 48% da receita (2016) | https://www.businesswire.com/news/home/20160323005214/en/Mobile-Games-Dominated-VIPs-Report-Finds-48 ; https://www.businessinsider.in/just-0-19-of-gamers-drives-half-the-revenue-for-mobile-games-that-try-to-lure-you-into-in-app-purchases/articleshow/51589990.cms | 2 (mesmo estudo, Swrve) |
+| Fortnite: cerca de US$ 5,48 bi (2018) e US$ 3,71 bi (2019) | https://www.techspot.com/news/89540-epic-court-documents-reveal-billions-fortnite-makes-how.html ; https://www.gamespot.com/articles/epic-v-apple-case-reveals-fortnite-made-9-billion-in-two-years/1100-6490945/ | 2 |
+| Itens de aparência não dão vantagem, segundo a Epic | https://www.epicgames.com/help/c-202300000001636/c-202300000001721/do-fortnite-outfits-provide-a-gameplay-advantage-a202300000085778 | 1 (empresa) |
+| Autoridades da UE: mostrar o valor em dinheiro real (mar/2025, sem força de lei) | https://www.forbrukertilsynet.no/eng-articles/national-consumer-authorities-and-commission-take-action-on-harmful-practices-in-the-gaming-industry ; https://www.arthurcox.com/insights/eu-consumer-protection-new-principles-for-virtual-currencies-in-video-games/ | 2 |
+| Origem do passe: Dota 2, 2013; Fortnite, dez/2017 | https://www.pcgamer.com/its-been-10-years-since-valve-invented-the-battle-pass-and-changed-gaming-forever ; https://www.wikipedia.org/wiki/Battle_pass | 2 |
+| Passe do Fortnite: 800, devolve 800 (desde mar/2026) | https://www.epicgames.com/help/nl/fortnite-battle-royale-c-202300000001636/billing-and-payment-c-202300000001723/how-many-v-bucks-the-battle-royale-pass-cost-a202300000016631?lang=sv ; https://www.gamesradar.com/games/fortnite/epic-games-needs-fortnite-players-to-help-pay-the-bills-as-the-multi-billion-dollar-company-raises-v-bucks-prices-while-making-battle-passes-and-crew-way-worse-in-value/ | 2 |
+| Valve, 2023: a maioria dos jogadores de Dota nunca compra o passe | https://kotaku.com/dota-2-csgo-moba-pc-gaming-battle-pass-frontiers-valve-1850556830 ; https://gosugamers.net/dota2/news/68520-valve-drops-the-international-battle-pass-concept | 2 |
+| 37 em 100 sem prêmio após 100 tentativas a 1% | 0,99^100 = 36,6% | conta |
+| FTC x Genshin Impact: US$ 20 mi, menores de 16 só com aval dos pais; empresa contesta alegações | https://www.ftc.gov/node/87282 ; https://ftc.gov/business-guidance/blog/2025/01/level-tips-businesses-ftcs-settlement-genshin-impact-developer-hoyoverse ; https://www.pocketgamer.biz/hoyoverse-agrees-to-20-million-settlement-with-ftc-over-loot-boxes | 2 (oficial). Não achamos confirmação da homologação pelo juiz |
+| FTC x Epic: alegação dos botões; US$ 245 mi | https://www.ftc.gov/node/80648 ; https://www.ftc.gov/node/80135 ; https://gamedeveloper.com/business/ftc-finalizes-245-million-fine-against-epic-over-i-fortnite-i-sales-practices | 2 (oficial) |
+| Quase US$ 200 mi devolvidos até jun/2025 | https://www.ftc.gov/node/88516 | 1 (oficial) |
+| Bélgica, 2018, e 82 de 100 jogos com caixas em 2022 | https://rr.peercommunityin.org/articles/rec?id=264 ; https://www.pcgamesn.com/belgium-loot-box-laws-study | 2 (mesmo estudo) |
+| PEGI: mínimo 16 para sorteio pago, novos jogos desde jun/2026 | https://www.pocketgamer.biz/pegi-expands-age-ratings-to-cover-loot-boxes-and-in-game-spending ; https://www.gtlaw.com/en/insights/2026/3/pegi-updates-eu-video-game-age-rating-system | 2 |
+| ECA Digital: proibição (art. 20), vigor em 17/3/2026, multa de até 10% do faturamento no Brasil, com teto de R$ 50 mi por infração | https://www2.camara.leg.br/legin/fed/lei/2025/lei-15211-17-setembro-2025-797997-normaatualizada-pl.html ; https://www.migalhas.com.br/depeso/461777/verificacao-de-idade-obrigatoria-nos-games-e-agora ; https://www.machadomeyer.com.br/images/ebooks/Factsheet_ECA_Digital.pdf | 2 |
+| Decreto 12.880/2026: barrar o acesso com checagem de idade | https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/decreto/D12880.htm ; nota técnica abaixo | 2 |
+| Opção de versão sem caixas | https://www.machadomeyer.com.br/images/ebooks/Factsheet_ECA_Digital.pdf | 1 (resumo de escritório) |
+| Autodeclaração de idade não basta | https://agenciagov.ebc.com.br/noticias/202608/eca-digital-conheca-as-regras-de-protecao-de-criancas-e-adolescentes-no-ambiente-online ; https://www.migalhas.com.br/depeso/461777/verificacao-de-idade-obrigatoria-nos-games-e-agora | 2 |
+| Riot: League of Legends 18+ no Brasil, temporário | https://www.riotgames.com/pt-br/not%C3%ADcias/eca-digital-brasil ; https://olhardigital.com.br/2026/03/13/games-e-consoles/riot-games-bloqueia-league-of-legends-para-menores-no-brasil-entenda-a-nova-lei/ | 2 |
+| Ministério da Justiça pede atenção a seis jogos (out/2026) | https://www.gov.br/mj/pt-br/assuntos/noticias-1/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/NotaTcnican55.pdf ; https://acritica.net/tecnologia/governo-pede-fiscalizacao-de-call-of-duty-e-outros-jogos-por-uso-de-loot-boxes/ | 2 |
+| ANPD: ações prioritárias a partir de jan/2027 | https://teletime.com.br/20/03/2026/anpd-eca-digital-foco/ ; https://iclnoticias.com.br/fiscalizacao-efetiva-de-afericao-de-idade-eca/ | 2 (cronograma de março; atualização não achada) |
+| Ação no STF contra a proibição | https://noticias.stf.jus.br/?p=164980 ; https://www.gazetadopovo.com.br/republica/missao-pede-que-stf-autorize-recompensas-aleatorias-a-criancas-e-adolescentes-em-jogos/ | 2 (andamento atual não conferido) |
+| "Não encontramos decisão final nem multa" | ausência nas buscas de 29/12/2026 | não é prova de que não exista |
+| XDefiant: mais de 15 mi de jogadores, fechado; explicação do produtor | https://news.ubisoft.com/en-us/article/2wPUTEuXKpVoCvINTcxvGR/xdefiant-a-message-to-our-community ; https://www.gematsu.com/2024/12/xdefiant-to-end-service-on-june-3-2025 | 2 (oficial) |
+| Highguard: pico de 97.249 no Steam (SteamDB) | https://beebom.com/highguard-player-count ; https://steamcharts.com/app/4128260 | 2 veículos na busca |
+| Highguard: 743 no fim de fevereiro | https://www.techpowerup.com/346750/highguard-player-counts-continue-to-dwindle-despite-positive-reception-to-recent-updates/ | 1 |
+| Highguard: fim em 12/3/2026, 45 dias, justificativa | https://www.gematsu.com/2026/03/highguard-to-end-service-on-march-12 ; https://godisageek.com/2026/03/highguard-shutdown-45-days-after-launch/ | 2 |
+| Epic: mais de mil demissões, gasto maior que receita (24/3/2026) | https://www.epicgames.com/site/en-us/news/todays-layoffs ; https://www.gamesradar.com/games/fortnite/epic-games-lays-off-over-1-000-people-ceo-tim-sweeney-says-im-sorry-were-here-again-and-blames-the-downturn-in-fortnite-engagement/ | 2 (oficial) |
+
+Análise nossa, sem fonte: a "plateia", o passe como venda de hábito, cópia digital quase sem custo, "o preço mudou de lugar". Exemplo fictício: gemas, chapéu e R$ 35.

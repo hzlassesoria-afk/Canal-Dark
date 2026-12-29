@@ -1,0 +1,802 @@
+{
+ "titulo": "O anime fatura bilhões. Por que tantos animadores ganham pouco?",
+ "cenas": [
+  {
+   "chapeu": "Um desenho",
+   "titulo": "200 ienes",
+   "apoio": "cerca de R$ 7",
+   "narracao": "Tem dia que um profissional faz trinta desenhos como este. Tem dia que só consegue fazer um. No Japão, uma tarifa muito citada por cada folha é de duzentos ienes. Dá uns sete reais.",
+   "cena": {
+    "tipo": "mesaluz",
+    "valor": "200 ienes",
+    "rotulo": "por folha, tarifa citada pela imprensa",
+    "quando": [
+     "duzentos ienes"
+    ]
+   }
+  },
+  {
+   "chapeu": "O outro lado",
+   "titulo": "Um recorde",
+   "apoio": "mercado mundial em 2025",
+   "narracao": "Agora olhe pela janela. Em dois mil e vinte e cinco, o mercado de animê movimentou quatro trilhões e quatrocentos bilhões de ienes. Perto de cento e cinquenta e seis bilhões de reais. Nunca tinha sido tão grande.",
+   "cena": {
+    "tipo": "cidade",
+    "texto": "R$ 156 bi",
+    "sub": "4,45 trilhões de ienes",
+    "quando": [
+     "quatro trilhões"
+    ]
+   }
+  },
+  {
+   "chapeu": "A pergunta",
+   "titulo": "Onde o dinheiro fica?",
+   "apoio": "",
+   "narracao": "Como uma indústria desse tamanho paga sete reais por um desenho? A resposta fácil é procurar um vilão. A resposta verdadeira é mais incômoda: quase tudo está escrito em contrato. Para entender, vamos seguir a folha de papel.",
+   "cena": {
+    "tipo": "palavra",
+    "linhas": [
+     "Um vilão?",
+     "Um contrato."
+    ],
+    "quando": [
+     "está escrito em contrato"
+    ]
+   }
+  },
+  {
+   "chapeu": "O truque",
+   "titulo": "O movimento não existe",
+   "apoio": "",
+   "narracao": "Primeiro, o que é esse desenho. Animação é um truque. São imagens paradas, trocadas tão rápido que o seu olho acredita que o pássaro está voando.",
+   "cena": {
+    "tipo": "flip",
+    "quando": []
+   }
+  },
+  {
+   "chapeu": "Quem faz o quê",
+   "titulo": "Os desenhos do meio",
+   "apoio": "",
+   "narracao": "Um animador experiente desenha as poses principais: o começo e o fim do gesto. Depois, outra pessoa preenche o caminho entre elas. É o intervalador. Em japonês, essa etapa se chama dôga, e costuma ser a porta de entrada da profissão.",
+   "cena": {
+    "tipo": "entremeio",
+    "quando": [
+     "as poses principais",
+     "outra pessoa preenche",
+     "essa etapa"
+    ]
+   }
+  },
+  {
+   "chapeu": "Um segundo de anime",
+   "titulo": "24 quadros e 8 desenhos",
+   "apoio": "",
+   "narracao": "O filme roda a vinte e quatro quadros por segundo. Para economizar trabalho, o animê costuma segurar cada desenho por dois ou três quadros. Segurando por três, bastam oito desenhos por segundo.",
+   "cena": {
+    "tipo": "quadros",
+    "quando": [
+     "vinte e quatro",
+     "segurar cada",
+     "bastam oito"
+    ]
+   }
+  },
+  {
+   "chapeu": "Um episódio",
+   "titulo": "Milhares de folhas",
+   "apoio": "",
+   "narracao": "Mesmo assim, é muita folha. Um episódio comum usa de três a cinco mil desenhos, segundo o site Animê Córner. Faça uma conta de exemplo: cinco mil folhas, a duzentos ienes cada, dão um milhão de ienes. Trinta e cinco mil reais, para dividir entre todas essas mãos.",
+   "cena": {
+    "tipo": "pilha",
+    "camadas": 48,
+    "conta": [
+     [
+      "5.000",
+      "desenhos"
+     ],
+     [
+      "× 200 ienes",
+      "por desenho"
+     ],
+     [
+      "1 milhão",
+      "de ienes, ou R$ 35 mil"
+     ]
+    ],
+    "quando": [
+     "cinco mil folhas",
+     "a duzentos ienes",
+     "um milhão"
+    ]
+   }
+  },
+  {
+   "chapeu": "Uma pessoa",
+   "titulo": "E no fim do mês?",
+   "apoio": "",
+   "narracao": "Agora pense em uma pessoa só. Quinhentos desenhos em um mês, mais de vinte por dia útil, dariam cem mil ienes. Três mil e quinhentos reais, antes de qualquer despesa, para viver no Japão.",
+   "cena": {
+    "tipo": "pilha",
+    "camadas": 14,
+    "conta": [
+     [
+      "500",
+      "desenhos no mês"
+     ],
+     [
+      "× 200 ienes",
+      "por desenho"
+     ],
+     [
+      "100 mil",
+      "ienes, ou R$ 3.500"
+     ]
+    ],
+    "quando": [
+     "Quinhentos desenhos",
+     "mais de vinte",
+     "cem mil"
+    ]
+   }
+  },
+  {
+   "chapeu": "O tamanho do bolo",
+   "titulo": "É o que o fã gasta",
+   "apoio": "estimativa da associação japonesa do setor",
+   "narracao": "Voltemos aos quatro trilhões. Esse número não é o caixa dos estúdios. É uma estimativa de tudo o que o público gasta: ingresso de cinema, assinatura de streaming, produto com o personagem, música, evento.",
+   "cena": {
+    "tipo": "storyboard",
+    "itens": [
+     [
+      "ingresso",
+      "Cinema"
+     ],
+     [
+      "tela",
+      "Streaming"
+     ],
+     [
+      "produto",
+      "Produtos"
+     ],
+     [
+      "musica",
+      "Música e eventos"
+     ]
+    ],
+    "quando": [
+     "ingresso",
+     "assinatura",
+     "produto com",
+     "personagem, música"
+    ]
+   }
+  },
+  {
+   "chapeu": "De onde vem",
+   "titulo": "57% vêm de fora do Japão",
+   "apoio": "",
+   "narracao": "E a maior parte já vem de fora. O exterior gastou dois trilhões e meio de ienes. O Japão, um trilhão e novecentos bilhões. Quando você assina um serviço daqui para ver animê, também entra nessa conta.",
+   "cena": {
+    "tipo": "barras",
+    "itens": [
+     {
+      "rotulo": "Exterior",
+      "v": 2.5426,
+      "texto": "2,54 tri",
+      "cor": 1
+     },
+     {
+      "rotulo": "Japão",
+      "v": 1.9065,
+      "texto": "1,91 tri"
+     }
+    ],
+    "nota": "2025, em trilhões de ienes",
+    "quando": [
+     "O exterior",
+     "O Japão, um"
+    ]
+   }
+  },
+  {
+   "chapeu": "De cada 100 ienes",
+   "titulo": "11 chegam aos estúdios",
+   "apoio": "comparação aproximada entre duas estimativas",
+   "narracao": "E quanto disso chega a quem produz? A mesma associação estima a receita dos estúdios: quinhentos e cinco bilhões de ienes. Colocando um número ao lado do outro, de cada cem ienes que o público gasta, uns onze aparecem na conta dos estúdios.",
+   "cena": {
+    "tipo": "cem",
+    "moedas": true,
+    "grupos": [
+     {
+      "v": 11.4,
+      "texto": "11",
+      "rotulo": "de cada 100 ienes|aparecem na receita|dos estúdios"
+     }
+    ],
+    "quando": [
+     "uns onze"
+    ]
+   }
+  },
+  {
+   "chapeu": "O fim da fila",
+   "titulo": "Onze, para todo mundo",
+   "apoio": "",
+   "narracao": "E esses onze não são do desenhista. Eles pagam o estúdio inteiro: direção, cenário, cor, computador, aluguel, estúdio parceiro. O desenho de duzentos ienes está lá no fim da fila.",
+   "cena": {
+    "tipo": "cascata",
+    "niveis": [
+     "Estúdio principal",
+     "Equipe e estrutura",
+     "Estúdio parceiro",
+     "O desenho"
+    ],
+    "quando": [
+     "Eles pagam",
+     "direção",
+     "estúdio parceiro",
+     "O desenho de"
+    ]
+   }
+  },
+  {
+   "chapeu": "A peça central",
+   "titulo": "O comitê de produção",
+   "apoio": "",
+   "narracao": "E o resto do dinheiro? Aqui entra a peça que quase ninguém vê: o comitê de produção. É um grupo de empresas que se junta para bancar um animê. Pode ter emissora, editora, gravadora, fabricante de brinquedo, agência de publicidade.",
+   "cena": {
+    "tipo": "comite",
+    "centro": "COMITÊ",
+    "membros": [
+     "Emissora",
+     "Editora",
+     "Gravadora",
+     "Brinquedos",
+     "Publicidade"
+    ],
+    "quando": [
+     "o comitê de produção",
+     "emissora",
+     "editora",
+     "gravadora",
+     "fabricante",
+     "agência"
+    ]
+   }
+  },
+  {
+   "chapeu": "Por que existe",
+   "titulo": "Dividir o risco",
+   "apoio": "exemplo contado por um profissional do setor",
+   "narracao": "O comitê tem uma razão de existir: animê é aposta. Num exemplo contado por um profissional do setor, uma empresa coloca dez milhões de ienes e recebe só oito milhões de volta. Dividindo a conta, um fracasso não derruba ninguém sozinho.",
+   "cena": {
+    "tipo": "balanca",
+    "a": [
+     "10 mi",
+     "entra"
+    ],
+    "b": [
+     "8 mi",
+     "volta"
+    ],
+    "fim": -0.05,
+    "nota": "em ienes",
+    "quando": [
+     "coloca dez",
+     "recebe só oito"
+    ]
+   }
+  },
+  {
+   "chapeu": "Quando dá certo",
+   "titulo": "Quem divide o lucro",
+   "apoio": "",
+   "narracao": "E quando dá certo? O lucro volta para quem colocou dinheiro, na proporção de cada um, depois das taxas. Já o estúdio, em geral, recebe um valor fixo para produzir. Se ele não investiu, fica fora da divisão.",
+   "cena": {
+    "tipo": "divisao",
+    "quando": [
+     "O lucro volta",
+     "Já o estúdio",
+     "Se ele não"
+    ]
+   }
+  },
+  {
+   "chapeu": "Registro oficial",
+   "titulo": "Os direitos também",
+   "apoio": "relatório da autoridade de concorrência do Japão",
+   "narracao": "Não é segredo. Em dois mil e nove, a autoridade de concorrência do Japão já registrava: quando o estúdio não investe no comitê, os direitos autorais quase nunca ficam com ele. E sem direito, não há parte nas vendas futuras.",
+   "cena": {
+    "tipo": "carimbo",
+    "cabecalho": "RELATÓRIO SOBRE ANIMAÇÃO",
+    "linhas": [
+     "Não investiu no comitê?",
+     "Os direitos autorais",
+     "quase nunca são seus"
+    ],
+    "selo": "2009",
+    "quando": [
+     "quando o estúdio",
+     "os direitos autorais",
+     "quase nunca"
+    ]
+   }
+  },
+  {
+   "chapeu": "O efeito",
+   "titulo": "O sucesso não volta",
+   "apoio": "",
+   "narracao": "Repare no efeito disso. A série explode, vende camiseta, enche cinema. A linha das vendas sobe. Mas o desenho foi pago meses antes, por unidade. Para quem fez, em geral, um sucesso e um fracasso pagam a mesma coisa.",
+   "cena": {
+    "tipo": "parado",
+    "quando": [
+     "A linha das vendas",
+     "o desenho foi pago"
+    ]
+   }
+  },
+  {
+   "chapeu": "Estúdios no aperto",
+   "titulo": "Recorde com prejuízo",
+   "apoio": "304 empresas, dados de 2025",
+   "narracao": "Então o estúdio é o vilão? Também não é tão simples. A consultoria Teicôcu analisou trezentas e quatro empresas de produção. Trinta e quatro vírgula seis por cento tiveram prejuízo. Outras dezoito vírgula nove por cento lucraram menos. Mais da metade piorou, num ano de recorde.",
+   "cena": {
+    "tipo": "cem",
+    "grupos": [
+     {
+      "v": 34.6,
+      "texto": "34,6%",
+      "rotulo": "tiveram prejuízo"
+     },
+     {
+      "v": 18.9,
+      "texto": "18,9%",
+      "rotulo": "lucraram menos"
+     }
+    ],
+    "quando": [
+     "Trinta e quatro",
+     "Outras dezoito"
+    ]
+   }
+  },
+  {
+   "chapeu": "O aperto desce",
+   "titulo": "Quase metade é autônoma",
+   "apoio": "47,3% na pesquisa de 2023",
+   "narracao": "E estúdio apertado passa o aperto adiante. Contrata outro estúdio, que contrata um autônomo. Numa pesquisa de dois mil e vinte e três da Jánica, a associação dos animadores, quarenta e sete por cento trabalhavam por conta própria. Sem salário fixo, cada folha conta.",
+   "cena": {
+    "tipo": "cascata",
+    "niveis": [
+     "Estúdio principal",
+     "Outro estúdio",
+     "Autônomo"
+    ],
+    "quando": [
+     "estúdio apertado",
+     "Contrata outro",
+     "contrata um autônomo"
+    ]
+   }
+  },
+  {
+   "chapeu": "Do outro lado do mar",
+   "titulo": "A folha viaja",
+   "apoio": "estimativa citada pelo site Nippon.com, já antiga",
+   "narracao": "Muitas dessas folhas nem ficam no Japão. Uma estimativa já antiga, citada pelo site Nipón ponto com, fala em oitenta a noventa por cento dos desenhos do meio enviados para fora, principalmente para a China e a Coreia do Sul.",
+   "cena": {
+    "tipo": "viagem",
+    "de": "Japão",
+    "para": [
+     "China",
+     "Coreia do Sul"
+    ],
+    "valor": "80% a 90%",
+    "rotulo": "dos desenhos do meio",
+    "quando": [
+     "nem ficam",
+     "oitenta a noventa"
+    ]
+   }
+  },
+  {
+   "chapeu": "Uma surpresa",
+   "titulo": "Nem todo animador ganha pouco",
+   "apoio": "",
+   "narracao": "Agora, uma parte que costuma ficar de fora dessa história. Nem todo mundo que trabalha com animê ganha pouco. E é justamente aí que o problema aparece melhor.",
+   "cena": {
+    "tipo": "palavra",
+    "linhas": [
+     "Todos ganham",
+     "pouco?"
+    ],
+    "quando": [
+     "ganha pouco"
+    ]
+   }
+  },
+  {
+   "chapeu": "A média",
+   "titulo": "Quase igual ao resto do país",
+   "apoio": "renda anual, em ienes",
+   "narracao": "Na pesquisa publicada em dois mil e vinte e três, a renda média no setor era de quatro milhões e quinhentos e cinquenta mil ienes por ano. A média do setor privado no Japão era de quatro milhões e seiscentos mil. Praticamente empate.",
+   "cena": {
+    "tipo": "barras",
+    "itens": [
+     {
+      "rotulo": "Profissionais de anime",
+      "v": 4.555,
+      "texto": "4,55 mi",
+      "cor": 1
+     },
+     {
+      "rotulo": "Setor privado no Japão",
+      "v": 4.6,
+      "texto": "4,60 mi"
+     }
+    ],
+    "nota": "pesquisa JAniCA 2023 e média nacional, via Nippon.com",
+    "quando": [
+     "a renda média no",
+     "A média do setor"
+    ]
+   }
+  },
+  {
+   "chapeu": "Mas a média esconde",
+   "titulo": "Uma escada",
+   "apoio": "JAniCA, pesquisa de 2023",
+   "narracao": "Só que a média esconde uma escada. Quem faz os desenhos do meio ganhava dois milhões e seiscentos mil. Quem faz as poses principais, quase quatro milhões. Quem dirige a animação, cinco milhões e setecentos mil. O primeiro degrau é pouco mais da metade da média do país.",
+   "cena": {
+    "tipo": "escada",
+    "degraus": [
+     {
+      "v": 2.632,
+      "texto": "2,63 mi",
+      "nome": "Desenhos do meio",
+      "sub": "≈ R$ 92 mil"
+     },
+     {
+      "v": 3.998,
+      "texto": "4,00 mi",
+      "nome": "Poses principais",
+      "sub": "≈ R$ 140 mil"
+     },
+     {
+      "v": 5.749,
+      "texto": "5,75 mi",
+      "nome": "Direção de animação",
+      "sub": "≈ R$ 201 mil"
+     }
+    ],
+    "quando": [
+     "Quem faz os desenhos",
+     "Quem faz as poses",
+     "Quem dirige"
+    ]
+   }
+  },
+  {
+   "chapeu": "Quem está começando",
+   "titulo": "A idade pesa",
+   "apoio": "renda anual, pesquisa de 2019",
+   "narracao": "Por idade, a distância era ainda maior. Em dois mil e dezenove, quem tinha de vinte a vinte e quatro anos ganhava em média um milhão e meio de ienes por ano. Entre trinta e cinco e trinta e nove anos, passava de cinco milhões.",
+   "cena": {
+    "tipo": "barras",
+    "itens": [
+     {
+      "rotulo": "20 a 24 anos",
+      "v": 1.546,
+      "texto": "1,55 mi",
+      "cor": 1
+     },
+     {
+      "rotulo": "35 a 39 anos",
+      "v": 5.111,
+      "texto": "5,11 mi"
+     }
+    ],
+    "nota": "em ienes por ano, JAniCA 2019",
+    "quando": [
+     "quem tinha de vinte",
+     "Entre trinta e cinco"
+    ]
+   }
+  },
+  {
+   "chapeu": "O vazamento",
+   "titulo": "Quem desiste não vira mestre",
+   "apoio": "",
+   "narracao": "Esse é o ponto. O problema maior não está no topo, está na entrada. Quem não consegue se sustentar no primeiro degrau vai embora. E quem vai embora nunca chega ao terceiro.",
+   "cena": {
+    "tipo": "desistir",
+    "degraus": [
+     "Início",
+     "Meio",
+     "Topo"
+    ],
+    "quando": [
+     "vai embora. E",
+     "nunca chega"
+    ]
+   }
+  },
+  {
+   "chapeu": "A jornada",
+   "titulo": "225 horas por mês",
+   "apoio": "pesquisa da NAFCA, publicada em 2024",
+   "narracao": "E tem o tempo. Outra entidade, a Náfca, ouviu trezentos e vinte e três profissionais. Metade trabalhava duzentas e vinte e cinco horas por mês, ou mais. A média nacional de todos os trabalhadores era de cento e sessenta e duas.",
+   "cena": {
+    "tipo": "horas",
+    "itens": [
+     {
+      "v": 225,
+      "texto": "225",
+      "rotulo": "anime|(mediana)"
+     },
+     {
+      "v": 162.3,
+      "texto": "162",
+      "rotulo": "Japão|(média)"
+     }
+    ],
+    "quando": [
+     "duzentas e vinte",
+     "A média nacional"
+    ]
+   }
+  },
+  {
+   "chapeu": "A renda do mês",
+   "titulo": "Até 200 mil ienes",
+   "apoio": "cerca de R$ 7 mil, para viver no Japão",
+   "narracao": "Na mesma pesquisa, quase trinta e oito por cento disseram receber até duzentos mil ienes por mês com animê. Dá uns sete mil reais. Parece bom daqui, mas a conta de aluguel e mercado chega em ienes.",
+   "cena": {
+    "tipo": "cem",
+    "grupos": [
+     {
+      "v": 37.7,
+      "texto": "37,7%",
+      "rotulo": "recebem até|200 mil ienes|por mês"
+     }
+    ],
+    "quando": [
+     "quase trinta e oito"
+    ]
+   }
+  },
+  {
+   "chapeu": "O que mudou",
+   "titulo": "Melhorou. Mas parou?",
+   "apoio": "grupos pequenos, e o cálculo mudou em 2026",
+   "narracao": "Está mudando? Em parte. Nas pesquisas da Jánica, a renda média de quem faz os desenhos do meio era de um milhão e cem mil ienes na de dois mil e quinze. Foi a um milhão e duzentos e cinquenta mil em dois mil e dezenove. E a dois milhões e seiscentos mil em dois mil e vinte e três. Só que a de dois mil e vinte e seis mostra pouco mais de dois milhões e duzentos mil. A forma de calcular mudou, então não dá para cravar uma queda. Mas também não dá para dizer que o problema ficou para trás.",
+   "cena": {
+    "tipo": "barras",
+    "itens": [
+     {
+      "rotulo": "Pesquisa de 2015",
+      "v": 1.113,
+      "texto": "1,11 mi"
+     },
+     {
+      "rotulo": "Pesquisa de 2019",
+      "v": 1.25,
+      "texto": "1,25 mi"
+     },
+     {
+      "rotulo": "Pesquisa de 2023",
+      "v": 2.632,
+      "texto": "2,63 mi"
+     },
+     {
+      "rotulo": "Pesquisa de 2026 (cálculo diferente)",
+      "v": 2.25,
+      "texto": "≈ 2,2 mi",
+      "cor": 1
+     }
+    ],
+    "nota": "ienes por ano, desenhos do meio",
+    "quando": [
+     "era de um milhão",
+     "Foi a um",
+     "E a dois milhões",
+     "mostra pouco mais"
+    ]
+   }
+  },
+  {
+   "chapeu": "Quem faz diferente",
+   "titulo": "Salário, não etiqueta",
+   "apoio": "Kyoto Animation",
+   "narracao": "Uma saída é trocar a etiqueta de preço por um crachá. O caso mais conhecido é o do estúdio Quioto Animêichon. Segundo a imprensa japonesa, ele forma gente dentro de casa e paga salário, em vez de pagar por desenho.",
+   "cena": {
+    "tipo": "cracha",
+    "de": "por desenho",
+    "para": "FUNCIONÁRIO",
+    "itens": [
+     "formação interna",
+     "salário mensal"
+    ],
+    "quando": [
+     "O caso mais",
+     "forma gente",
+     "paga salário"
+    ]
+   }
+  },
+  {
+   "chapeu": "Outro caminho",
+   "titulo": "Apostar sozinho",
+   "apoio": "MAPPA e a série Chainsaw Man",
+   "narracao": "Outro caminho é assumir o risco. O estúdio Mapa bancou sozinho a série Tchêinsó Mén, sem comitê. Se desse errado, o prejuízo era dele. Em dois mil e vinte e três, o presidente disse que a série devolveu todo o investimento. Quem põe o dinheiro, decide a divisão.",
+   "cena": {
+    "tipo": "balanca",
+    "a": [
+     "100%",
+     "do risco"
+    ],
+    "b": [
+     "100%",
+     "de volta"
+    ],
+    "fim": 0,
+    "quando": [
+     "bancou sozinho",
+     "devolveu todo"
+    ]
+   }
+  },
+  {
+   "chapeu": "Salário de entrada",
+   "titulo": "Contratar virou disputa",
+   "apoio": "valores anunciados em 2023, por mês",
+   "narracao": "E falta gente, então contratar virou disputa. Em dois mil e vinte e três, a tê ême ésse anunciou duzentos e sessenta mil ienes por mês para novatos. No Mapa, uma vaga falava em duzentos e quarenta mil, com horas extras incluídas. Lembra dos nossos quinhentos desenhos? Davam cem mil.",
+   "cena": {
+    "tipo": "barras",
+    "itens": [
+     {
+      "rotulo": "TMS, novos funcionários",
+      "v": 260,
+      "texto": "260 mil"
+     },
+     {
+      "rotulo": "MAPPA, com horas extras fixas",
+      "v": 240,
+      "texto": "240 mil"
+     },
+     {
+      "rotulo": "500 desenhos a 200 ienes",
+      "v": 100,
+      "texto": "100 mil",
+      "cor": 1
+     }
+    ],
+    "nota": "em ienes por mês",
+    "quando": [
+     "duzentos e sessenta",
+     "duzentos e quarenta",
+     "Lembra dos"
+    ]
+   }
+  },
+  {
+   "chapeu": "Abril de 2026",
+   "titulo": "Um estúdio para aprender",
+   "apoio": "KADOKAWA Creators",
+   "narracao": "Em abril de dois mil e vinte e seis, o grupo Cadocáua abriu um estúdio feito para formar iniciantes. Eles entram como funcionários, aprendem com veteranos e praticam em projetos de verdade.",
+   "cena": {
+    "tipo": "storyboard",
+    "itens": [
+     [
+      "lapis",
+      "Iniciantes"
+     ],
+     [
+      "cracha",
+      "Funcionários"
+     ],
+     [
+      "mestre",
+      "Veteranos ensinam"
+     ],
+     [
+      "tela",
+      "Projetos reais"
+     ]
+    ],
+    "quando": [
+     "formar iniciantes",
+     "entram como",
+     "aprendem com",
+     "praticam em"
+    ]
+   }
+  },
+  {
+   "chapeu": "Ainda falta",
+   "titulo": "Mais da metade insatisfeita",
+   "apoio": "dezembro de 2025",
+   "narracao": "Mas não dá para comemorar cedo. Em dezembro de dois mil e vinte e cinco, a autoridade de concorrência publicou uma nova investigação sobre o setor. Entre os animadores que responderam, cinquenta e dois por cento não estavam satisfeitos com o pagamento.",
+   "cena": {
+    "tipo": "cem",
+    "grupos": [
+     {
+      "v": 52.1,
+      "texto": "52,1%",
+      "rotulo": "dos animadores|insatisfeitos com|o pagamento"
+     }
+    ],
+    "quando": [
+     "cinquenta e dois"
+    ]
+   }
+  },
+  {
+   "chapeu": "22 de junho de 2026",
+   "titulo": "As regras no papel",
+   "apoio": "",
+   "narracao": "Seis meses depois, saíram diretrizes oficiais para o setor. Segundo a imprensa japonesa, elas pedem condições claras no contrato, preço adequado e pagamento pelo trabalho extra. É um passo. Mas regra publicada ainda não é regra cumprida.",
+   "cena": {
+    "tipo": "carimbo",
+    "cabecalho": "DIRETRIZES PARA O ANIME",
+    "linhas": [
+     "Condições claras",
+     "Preço adequado",
+     "Trabalho extra pago"
+    ],
+    "selo": "2026",
+    "quando": [
+     "condições claras",
+     "preço adequado",
+     "pagamento pelo"
+    ]
+   }
+  },
+  {
+   "chapeu": "A conta chega",
+   "titulo": "Sem gente, sem anime",
+   "apoio": "previsão da Teikoku Databank",
+   "narracao": "E a pressa não é só por justiça. A mesma consultoria Teicôcu avisa que a produção de animê pode encolher em dois mil e vinte e seis, pela primeira vez em cinco anos. Um dos motivos é a falta de animadores. As luzes podem se apagar por falta de quem desenhe.",
+   "cena": {
+    "tipo": "cidade",
+    "apaga": true,
+    "quando": [
+     "As luzes podem"
+    ]
+   }
+  },
+  {
+   "chapeu": "Faça o teste",
+   "titulo": "Tire os desenhos do meio",
+   "apoio": "",
+   "narracao": "Agora faça um teste. Olhe o pássaro voando. E tire os desenhos do meio, aqueles que ninguém nota. Ele não voa mais. Só pula de uma pose para a outra.",
+   "cena": {
+    "tipo": "flip",
+    "sem": true,
+    "quando": [
+     "tire os desenhos"
+    ]
+   }
+  },
+  {
+   "chapeu": "A porta",
+   "titulo": "Quem está na sala?",
+   "apoio": "",
+   "narracao": "O desenho mais barato é o que faz tudo se mover. Por isso, a pergunta nunca foi se o animê tem dinheiro. É quem está na sala na hora de dividir. Da próxima vez que uma cena te arrepiar, lembre: alguém desenhou o meio.",
+   "cena": {
+    "tipo": "porta",
+    "texto": [
+     "Alguém",
+     "desenhou o meio."
+    ],
+    "quando": [
+     "É quem está na sala",
+     "te arrepiar"
+    ]
+   }
+  }
+ ]
+}

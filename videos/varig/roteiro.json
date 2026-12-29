@@ -1,0 +1,945 @@
+{
+  "titulo": "Varig: os funcionários tentaram comprar a empresa que já era deles",
+  "cenas": [
+    {
+      "chapeu": "Rio de Janeiro, junho de 2006",
+      "titulo": "Um único lance",
+      "apoio": "no leilão de uma companhia aérea",
+      "narracao": "Junho de dois mil e seis. Num hangar no Rio de Janeiro, uma das companhias aéreas mais famosas do Brasil vai a leilão. Aparece um único lance. E quem faz a oferta são os próprios trabalhadores da empresa.",
+      "cena": {
+        "tipo": "leilao",
+        "espera": "aguardando lances",
+        "valor": "1 proposta",
+        "rotulo": "dos trabalhadores do grupo",
+        "quando": [
+          "Aparece um único",
+          "E quem faz"
+        ]
+      }
+    },
+    {
+      "chapeu": "O detalhe",
+      "titulo": "Eles já eram donos?",
+      "apoio": "mais ou menos",
+      "narracao": "Agora, o detalhe que torna essa cena estranha. No papel, oitenta e sete por cento da empresa já pertenciam a uma fundação criada para os funcionários. Eles tentavam comprar uma companhia que, de certa forma, já era deles.",
+      "cena": {
+        "tipo": "proporcao",
+        "total": 40,
+        "colunas": 8,
+        "acesos": 35,
+        "legendaTotal": "ações da empresa",
+        "legendaAceso": "87% da fundação",
+        "nota": "cada quadrado vale 2,5%",
+        "quando": [
+          "oitenta e sete"
+        ]
+      }
+    },
+    {
+      "chapeu": "A história de hoje",
+      "titulo": "A empresa de todos",
+      "apoio": "",
+      "narracao": "Esta é a história da Várigue, e ela deixa três perguntas. Como uma empresa sem dono vira símbolo do país? Por que a decisão difícil demorou tanto? E quem ficou com a conta?",
+      "cena": {
+        "tipo": "perguntas",
+        "itens": [
+          "Como cresce uma empresa sem dono?",
+          "Por que a decisão demorou?",
+          "Quem ficou com a conta?"
+        ],
+        "quando": [
+          "Como uma empresa",
+          "Por que a decisão",
+          "E quem ficou"
+        ]
+      }
+    },
+    {
+      "chapeu": "De volta ao hangar",
+      "titulo": "Metade do preço",
+      "apoio": "",
+      "narracao": "De volta ao hangar. O preço mínimo da operação completa era de oitocentos e sessenta milhões de dólares. O lance dos trabalhadores equivalia a quatrocentos e quarenta e nove milhões. Pouco mais da metade.",
+      "cena": {
+        "tipo": "comparar",
+        "itens": [
+          {
+            "rotulo": "preço mínimo",
+            "v": 860,
+            "texto": "US$ 860 mi"
+          },
+          {
+            "rotulo": "lance dos trabalhadores",
+            "v": 449,
+            "texto": "US$ 449 mi",
+            "alerta": true
+          }
+        ],
+        "quando": [
+          "O preço mínimo",
+          "O lance dos"
+        ]
+      }
+    },
+    {
+      "chapeu": "Do que era feito o lance",
+      "titulo": "R$ 1,01 bilhão",
+      "apoio": "só uma parte em dinheiro",
+      "narracao": "E pouco disso era dinheiro vivo: duzentos e oitenta e cinco milhões de reais. Outros duzentos e vinte e cinco milhões eram créditos, principalmente o que a empresa devia aos empregados. E quinhentos milhões viriam de debêntures, que são títulos de dívida, e de participação em lucros futuros.",
+      "cena": {
+        "tipo": "engrenagens",
+        "pecas": [
+          [
+            "285",
+            "milhões",
+            "em dinheiro"
+          ],
+          [
+            "225",
+            "milhões",
+            "em créditos"
+          ],
+          [
+            "500",
+            "milhões",
+            "em títulos e lucros"
+          ]
+        ],
+        "quando": [
+          "duzentos e oitenta",
+          "Outros duzentos",
+          "E quinhentos"
+        ]
+      }
+    },
+    {
+      "chapeu": "23 de junho de 2006",
+      "titulo": "O dinheiro não veio",
+      "apoio": "faltou o depósito de US$ 75 milhões",
+      "narracao": "O juiz aceitou a proposta, com uma condição: um depósito inicial de setenta e cinco milhões de dólares, em poucos dias. O prazo passou e o dinheiro não apareceu. A venda foi cancelada.",
+      "cena": {
+        "tipo": "risca",
+        "de": "Vendida",
+        "para": "Cancelada",
+        "quando": [
+          "O prazo passou",
+          "A venda foi"
+        ]
+      }
+    },
+    {
+      "chapeu": "Sessenta anos antes",
+      "titulo": "Uma ideia generosa",
+      "apoio": "Varig, 1945",
+      "narracao": "Para entender como se chega a esse ponto, é preciso voltar a mil novecentos e quarenta e cinco. O presidente da Várigue, Rubem Berta, propõe criar uma fundação dos funcionários. Os acionistas aprovam, e ela fica com metade das ações da companhia.",
+      "cena": {
+        "tipo": "documento",
+        "cabecalho": "Fundação dos Funcionários, 1945",
+        "grifo": "50% das ações",
+        "quando": [
+          "metade das ações"
+        ]
+      }
+    },
+    {
+      "chapeu": "A intenção",
+      "titulo": "Cuidar e controlar",
+      "apoio": "",
+      "narracao": "A ideia tinha dois lados. Dar assistência a quem trabalhava ali, em saúde e apoio financeiro. E manter o controle perto de quem fazia a empresa funcionar. Com o tempo, a fundação passou muito da metade: chegou a mais de oitenta por cento.",
+      "cena": {
+        "tipo": "pessoas",
+        "total": 50,
+        "nota": "ilustração",
+        "quando": [
+          "E manter o controle"
+        ]
+      }
+    },
+    {
+      "chapeu": "Quem mandava",
+      "titulo": "Uma empresa que vota",
+      "apoio": "o caminho do poder, de baixo para cima",
+      "narracao": "Mas uma fundação não tem dono. Então, quem manda? Funcionava assim. Os funcionários elegiam um colégio de duzentas e vinte pessoas. Esse colégio escolhia um conselho de sete. E o conselho controlava a companhia.",
+      "cena": {
+        "tipo": "colegio",
+        "niveis": [
+          "Funcionários",
+          "Colégio: 220",
+          "Conselho: 7",
+          "Companhia"
+        ],
+        "quando": [
+          "Os funcionários elegiam",
+          "um colégio de duzentas",
+          "um conselho de sete",
+          "E o conselho"
+        ]
+      }
+    },
+    {
+      "chapeu": "Repare no desenho",
+      "titulo": "Um círculo",
+      "apoio": "",
+      "narracao": "Repare no desenho. A direção comandava os funcionários. Os funcionários elegiam quem formava o conselho. E o conselho tinha poder sobre a direção. Cada decisão dolorosa voltava para quem ia sentir a dor.",
+      "cena": {
+        "tipo": "fluxo",
+        "juntos": true,
+        "nos": [
+          "Funcionários",
+          "Conselho",
+          "Direção"
+        ],
+        "passos": [
+          {
+            "de": 2,
+            "para": 0,
+            "texto": "comanda",
+            "tx": 960,
+            "ty": 530
+          },
+          {
+            "de": 0,
+            "para": 1,
+            "texto": "elegem, via colégio",
+            "tx": 440,
+            "ty": 290
+          },
+          {
+            "de": 1,
+            "para": 2,
+            "texto": "controla",
+            "tx": 1450,
+            "ty": 290,
+            "alerta": true
+          }
+        ],
+        "quando": [
+          "A direção comandava",
+          "Os funcionários elegiam",
+          "E o conselho tinha"
+        ]
+      }
+    },
+    {
+      "chapeu": "1965",
+      "titulo": "O mundo inteiro",
+      "apoio": "as rotas de outra companhia",
+      "narracao": "Por décadas, isso não pareceu problema. Em mil novecentos e sessenta e cinco, o governo militar tirou do ar a Panair do Brasil. A Várigue foi chamada a assumir as rotas internacionais dela.",
+      "cena": {
+        "tipo": "rotas",
+        "origem": "Brasil",
+        "destinos": [
+          [
+            "Nova York",
+            470,
+            190
+          ],
+          [
+            "Londres",
+            1130,
+            160
+          ],
+          [
+            "Paris",
+            1130,
+            415
+          ],
+          [
+            "Frankfurt",
+            1450,
+            290
+          ],
+          [
+            "Tóquio",
+            1600,
+            440
+          ]
+        ],
+        "quando": [
+          "A Várigue foi"
+        ]
+      }
+    },
+    {
+      "chapeu": "1975",
+      "titulo": "Quase sozinha no céu",
+      "apoio": "",
+      "narracao": "Dez anos depois, o grupo assumiu também a Cruzeiro. Juntas, elas reuniam todos os voos internacionais de companhias brasileiras, e mais da metade das rotas dentro do país.",
+      "cena": {
+        "tipo": "aneis",
+        "centro": "Varig",
+        "dentro": [
+          "Rotas da Panair",
+          "Cruzeiro",
+          "Voos ao exterior",
+          "Voos no país"
+        ],
+        "quando": [
+          "Juntas, elas"
+        ]
+      }
+    },
+    {
+      "chapeu": "De 1965 a 1990",
+      "titulo": "Vinte e cinco anos",
+      "apoio": "de mercado protegido",
+      "narracao": "De mil novecentos e sessenta e cinco a mil novecentos e noventa, ela foi praticamente a única brasileira a voar para fora. Virou cartão de visita do país. Só que mercado protegido tem prazo de validade, e dois golpes estavam a caminho.",
+      "cena": {
+        "tipo": "marcos",
+        "pontos": [
+          {
+            "dia": 1965,
+            "data": "1965",
+            "texto": "rotas da Panair"
+          },
+          {
+            "dia": 1975,
+            "data": "1975",
+            "texto": "Cruzeiro"
+          },
+          {
+            "dia": 1990,
+            "data": "1990",
+            "texto": "abertura"
+          }
+        ],
+        "quando": [
+          "Só que mercado"
+        ]
+      }
+    },
+    {
+      "chapeu": "Primeiro golpe",
+      "titulo": "A tarifa congelada",
+      "apoio": "de outubro de 1985 a janeiro de 1992",
+      "narracao": "O primeiro veio do governo. Para segurar a inflação, o preço das passagens ficou controlado de outubro de oitenta e cinco a janeiro de noventa e dois. O custo subia, e a tarifa não acompanhava. Guarde esse ponto, porque ele volta no fim da história.",
+      "cena": {
+        "tipo": "divergencia",
+        "a": "custo de voar",
+        "b": "tarifa real",
+        "quando": [
+          "O custo subia"
+        ]
+      }
+    },
+    {
+      "chapeu": "Segundo golpe",
+      "titulo": "A concorrência chega",
+      "apoio": "anos 1990",
+      "narracao": "O segundo foi a abertura do mercado. Vásp e Transbrasil passaram a disputar as rotas para o exterior. E gigantes estrangeiras, como Américan e Lufitansa, entraram com força.",
+      "cena": {
+        "tipo": "rede",
+        "alerta": true,
+        "centro": "Varig",
+        "irmas": [
+          [
+            "Vasp",
+            "brasileira"
+          ],
+          [
+            "Transbrasil",
+            "brasileira"
+          ],
+          [
+            "American",
+            "Estados Unidos"
+          ],
+          [
+            "Lufthansa",
+            "Alemanha"
+          ]
+        ],
+        "quando": [
+          "Vásp e Transbrasil",
+          "E gigantes"
+        ]
+      }
+    },
+    {
+      "chapeu": "1990 a 1993",
+      "titulo": "O tamanho do tombo",
+      "apoio": "",
+      "narracao": "O resultado apareceu rápido. Em quatro anos, de mil novecentos e noventa a mil novecentos e noventa e três, o prejuízo somou setecentos e cinquenta e nove milhões de dólares.",
+      "cena": {
+        "tipo": "contador",
+        "valor": 759,
+        "rotulo": "milhões de dólares de prejuízo",
+        "quando": [
+          "o prejuízo somou"
+        ]
+      }
+    },
+    {
+      "chapeu": "1994",
+      "titulo": "A empresa reage",
+      "apoio": "",
+      "narracao": "A companhia não ficou parada. Começou o ano de mil novecentos e noventa e quatro com cerca de vinte e quatro mil e setecentos funcionários. Terminou com vinte e um mil e cem. Economizou, voltou a dar lucro naquele ano, mas a dívida antiga continuava lá.",
+      "cena": {
+        "tipo": "comparar",
+        "itens": [
+          {
+            "rotulo": "funcionários no começo de 1994",
+            "v": 24700,
+            "texto": "24.700"
+          },
+          {
+            "rotulo": "no fim de 1994",
+            "v": 21100,
+            "texto": "21.100",
+            "alerta": true
+          }
+        ],
+        "quando": [
+          "Começou o ano",
+          "Terminou com"
+        ]
+      }
+    },
+    {
+      "chapeu": "A armadilha do câmbio",
+      "titulo": "Ganha em real, deve em dólar",
+      "apoio": "",
+      "narracao": "E havia uma armadilha. Boa parte da receita entrava em real. Mas avião e combustível seguem o dólar. Quando o real perdeu valor, a conta cresceu sem que a empresa comprasse um parafuso a mais.",
+      "cena": {
+        "tipo": "troca",
+        "rotulo": "a moeda de cada lado da conta",
+        "de": "Receita em real",
+        "para": "Custo em dólar",
+        "extra": "real cai, conta sobe",
+        "quando": [
+          "Mas avião",
+          "Quando o real"
+        ]
+      }
+    },
+    {
+      "chapeu": "Fevereiro de 2003",
+      "titulo": "A decisão difícil",
+      "apoio": "juntar-se à rival",
+      "narracao": "Chega então a hora da decisão difícil. Fevereiro de dois mil e três. Várigue e Tam assinam uma carta de intenções para se unir. Juntas, tinham cerca de setenta por cento do mercado brasileiro.",
+      "cena": {
+        "tipo": "documento",
+        "cabecalho": "Carta de intenções, 2003",
+        "grifo": "Varig + TAM",
+        "quando": [
+          "Várigue e Tam"
+        ]
+      }
+    },
+    {
+      "chapeu": "A nova divisão",
+      "titulo": "Quem teria o quê",
+      "apoio": "proposta discutida em 2003",
+      "narracao": "O problema estava na divisão. Num dos desenhos discutidos, os acionistas da Tam ficariam com trinta e cinco por cento da nova empresa. A fundação, com cinco. O resto iria para o governo e outros credores, que trocariam dívida por ações.",
+      "cena": {
+        "tipo": "comparar",
+        "itens": [
+          {
+            "rotulo": "acionistas da TAM",
+            "v": 35,
+            "texto": "35%"
+          },
+          {
+            "rotulo": "fundação dos funcionários",
+            "v": 5,
+            "texto": "5%",
+            "alerta": true
+          }
+        ],
+        "quando": [
+          "os acionistas da Tam",
+          "A fundação, com"
+        ]
+      }
+    },
+    {
+      "chapeu": "O preço do resgate",
+      "titulo": "Abrir mão do controle",
+      "apoio": "",
+      "narracao": "De oitenta e sete por cento para cinco. Para salvar a empresa, a fundação teria que deixar de mandar nela. É aqui que quase todo mundo espera um não.",
+      "cena": {
+        "tipo": "risca",
+        "de": "87%",
+        "para": "5%",
+        "quando": [
+          "para cinco",
+          "Para salvar"
+        ]
+      }
+    },
+    {
+      "chapeu": "A votação",
+      "titulo": "Eles disseram sim",
+      "apoio": "",
+      "narracao": "Mas a história surpreende. Levada ao colégio dos funcionários, a união foi aprovada por quase noventa e seis por cento dos votos. A base topou perder o controle.",
+      "cena": {
+        "tipo": "colegio",
+        "total": 220,
+        "votos": 207,
+        "valor": "95,8%",
+        "rotulo": "a favor da união",
+        "nota": "216 votaram, de 220",
+        "quando": [
+          "a união foi aprovada"
+        ]
+      }
+    },
+    {
+      "chapeu": "A resistência",
+      "titulo": "A briga foi em cima",
+      "apoio": "disputa na fundação, em 2003",
+      "narracao": "A resistência estava na cúpula. O presidente do conselho, contrário à fusão, foi destituído. Voltou por decisão da justiça. Depois, outra decisão derrubou a volta dele. A disputa interna virou processo.",
+      "cena": {
+        "tipo": "esteira",
+        "etapas": [
+          "Destituído",
+          "Volta",
+          "Cai de novo"
+        ],
+        "nota": "presidente do conselho da fundação",
+        "quando": [
+          "foi destituído",
+          "Voltou por",
+          "Depois, outra"
+        ]
+      }
+    },
+    {
+      "chapeu": "O tempo passa",
+      "titulo": "A fusão que encolheu",
+      "apoio": "",
+      "narracao": "Enquanto isso, o relógio andava. As empresas assinaram contrato, depois reduziram o plano. E, em janeiro de dois mil e cinco, um conselheiro do Cáde, o órgão que cuida da concorrência, dizia que a fusão não ia mais acontecer.",
+      "cena": {
+        "tipo": "marcos",
+        "pontos": [
+          {
+            "dia": 2003.1,
+            "data": "fev 2003",
+            "texto": "intenção"
+          },
+          {
+            "dia": 2003.7,
+            "data": "set 2003",
+            "texto": "contrato"
+          },
+          {
+            "dia": 2005.05,
+            "data": "jan 2005",
+            "texto": "sem fusão"
+          }
+        ],
+        "quando": [
+          "em janeiro de dois"
+        ]
+      }
+    },
+    {
+      "chapeu": "O nó",
+      "titulo": "Quem decide aqui?",
+      "apoio": "",
+      "narracao": "Ninguém pode garantir que a união salvaria a Várigue. Mas críticos da época apontaram ali o centro da crise: a governança. É o nome difícil para uma coisa simples: as regras de quem decide, e como.",
+      "cena": {
+        "tipo": "lupa",
+        "revela": "governança",
+        "quando": [
+          "a governança"
+        ]
+      }
+    },
+    {
+      "chapeu": "Junho de 2005",
+      "titulo": "Um pedido inédito",
+      "apoio": "o primeiro grande caso da nova lei",
+      "narracao": "Junho de dois mil e cinco. Com dívida perto de oito bilhões de reais, a Várigue pede recuperação judicial. A justiça segura as cobranças enquanto a empresa negocia com os credores. A lei tinha acabado de nascer, e aquele foi o primeiro grande teste.",
+      "cena": {
+        "tipo": "troca",
+        "rotulo": "o que mudou para as companhias aéreas",
+        "de": "Sem concordata",
+        "para": "Recuperação judicial",
+        "extra": "lei de fevereiro de 2005",
+        "quando": [
+          "a Várigue pede",
+          "A lei tinha"
+        ]
+      }
+    },
+    {
+      "chapeu": "Dezembro de 2005",
+      "titulo": "A fundação sai",
+      "apoio": "por ordem da Justiça",
+      "narracao": "Em dezembro, a justiça afastou a fundação do comando. Sessenta anos depois daquela ideia generosa, o destino da companhia passava para as mãos do juiz e dos credores. A fundação ainda tinha as ações. Só não mandava mais.",
+      "cena": {
+        "tipo": "aneis",
+        "centro": "Varig",
+        "dentro": [
+          "Juiz",
+          "Credores",
+          "Gestores",
+          "Plano"
+        ],
+        "fora": [
+          "Fundação"
+        ],
+        "sai": true,
+        "quando": [
+          "o destino da companhia",
+          "Em dezembro",
+          "Só não mandava"
+        ]
+      }
+    },
+    {
+      "chapeu": "Abril de 2006",
+      "titulo": "A aposentadoria",
+      "apoio": "o fundo de pensão Aerus",
+      "narracao": "Em abril de dois mil e seis, outro baque. O Aérus era o fundo de pensão que complementava a aposentadoria. O governo liquidou os planos da Várigue, ou seja, mandou encerrar. Eram cerca de quinze mil pessoas, entre aposentados e quem ainda contribuía.",
+      "cena": {
+        "tipo": "pessoas",
+        "total": 50,
+        "nota": "cada boneco representa cerca de 300 participantes",
+        "quando": [
+          "O governo liquidou"
+        ]
+      }
+    },
+    {
+      "chapeu": "O plano do leilão",
+      "titulo": "Cortar em duas",
+      "apoio": "",
+      "narracao": "E assim voltamos ao leilão. A ideia era partir a empresa. A parte que voa iria para o comprador, com a marca e as rotas, e sem as dívidas. A empresa antiga ficaria com o peso: quase oito bilhões de reais.",
+      "cena": {
+        "tipo": "cisao",
+        "divida": "R$ 7,9 bi",
+        "rotuloDivida": "ficam na empresa antiga",
+        "leva": "Varig que voa",
+        "rotuloLeva": "marca, rotas e operação",
+        "quando": [
+          "A parte que voa",
+          "A empresa antiga"
+        ]
+      }
+    },
+    {
+      "chapeu": "20 de julho de 2006",
+      "titulo": "Outro lance único",
+      "apoio": "a antiga filial compra a mãe",
+      "narracao": "O lance dos trabalhadores caiu, e veio um segundo leilão. De novo, um só interessado: a empresa de cargas que a própria Várigue tinha vendido meses antes. Desta vez, o martelo valeu.",
+      "cena": {
+        "tipo": "leilao",
+        "espera": "segundo leilão",
+        "valor": "VarigLog",
+        "rotulo": "a ex-filial de cargas",
+        "quando": [
+          "De novo, um só",
+          "o martelo valeu"
+        ]
+      }
+    },
+    {
+      "chapeu": "Os preços",
+      "titulo": "A filha custou mais",
+      "apoio": "mas compare com cuidado",
+      "narracao": "A empresa de cargas tinha saído por quarenta e oito milhões de dólares. A companhia inteira saiu por um lance de vinte e quatro milhões. Só que a comparação pede cuidado, porque a compradora também prometeu investir centenas de milhões.",
+      "cena": {
+        "tipo": "comparar",
+        "itens": [
+          {
+            "rotulo": "venda da VarigLog",
+            "v": 48.2,
+            "texto": "US$ 48,2 mi"
+          },
+          {
+            "rotulo": "lance pela Varig, fora o investimento prometido",
+            "v": 24,
+            "texto": "US$ 24 mi",
+            "alerta": true
+          }
+        ],
+        "quando": [
+          "A empresa de cargas",
+          "A companhia inteira"
+        ]
+      }
+    },
+    {
+      "chapeu": "28 de julho de 2006",
+      "titulo": "5.500 demissões",
+      "apoio": "anunciadas de uma vez",
+      "narracao": "Oito dias depois, veio o corte. Cinco mil e quinhentas demissões, num quadro de quase nove mil e quinhentas pessoas. Segundo o sindicato, os salários estavam atrasados havia quase quatro meses.",
+      "cena": {
+        "tipo": "proporcao",
+        "total": 19,
+        "colunas": 7,
+        "acesos": 11,
+        "aviso": true,
+        "legendaTotal": "9.485 funcionários",
+        "legendaAceso": "5.500 demitidos",
+        "nota": "cada quadrado vale 500 pessoas",
+        "quando": [
+          "Cinco mil e quinhentas"
+        ]
+      }
+    },
+    {
+      "chapeu": "O mercado foi embora",
+      "titulo": "De 24% para 3,5%",
+      "apoio": "fatia dos voos dentro do país",
+      "narracao": "A fatia de mercado também tinha derretido. Em outubro de dois mil e cinco, a Várigue tinha vinte e quatro por cento do mercado doméstico. Em julho de dois mil e seis, três e meio.",
+      "cena": {
+        "tipo": "comparar",
+        "itens": [
+          {
+            "rotulo": "outubro de 2005",
+            "v": 24.25,
+            "texto": "24,25%"
+          },
+          {
+            "rotulo": "julho de 2006",
+            "v": 3.54,
+            "texto": "3,54%",
+            "alerta": true
+          }
+        ],
+        "quando": [
+          "Em outubro",
+          "Em julho"
+        ]
+      }
+    },
+    {
+      "chapeu": "Março de 2007",
+      "titulo": "A Gol entra",
+      "apoio": "",
+      "narracao": "Em março de dois mil e sete, a nova Várigue mudou de mãos outra vez. A Gol fechou a compra por cerca de trezentos e vinte milhões de dólares. Mas só noventa e oito milhões eram em dinheiro. O resto era em ações e dívida assumida.",
+      "cena": {
+        "tipo": "fluxo",
+        "juntos": true,
+        "nos": [
+          "Varig antiga",
+          "VarigLog",
+          "Gol"
+        ],
+        "passos": [
+          {
+            "de": 0,
+            "para": 1,
+            "texto": "leilão, 2006",
+            "tx": 450,
+            "ty": 290
+          },
+          {
+            "de": 1,
+            "para": 2,
+            "texto": "US$ 320 mi, 2007",
+            "tx": 1490,
+            "ty": 290,
+            "alerta": true
+          }
+        ],
+        "quando": [
+          "a nova Várigue",
+          "A Gol fechou"
+        ]
+      }
+    },
+    {
+      "chapeu": "Agosto de 2010",
+      "titulo": "A falência",
+      "apoio": "da empresa que ficou com as dívidas",
+      "narracao": "Aos poucos, a marca sumiu dos aeroportos. E a empresa antiga, aquela que ficou com o peso, não conseguiu pagar. Em agosto de dois mil e dez, a justiça decretou a falência.",
+      "cena": {
+        "tipo": "marcos",
+        "pontos": [
+          {
+            "dia": 2005,
+            "data": "2005",
+            "texto": "recuperação"
+          },
+          {
+            "dia": 2006.5,
+            "data": "2006",
+            "texto": "leilão"
+          },
+          {
+            "dia": 2007.8,
+            "data": "2007",
+            "texto": "Gol"
+          },
+          {
+            "dia": 2010.6,
+            "data": "2010",
+            "texto": "falência"
+          }
+        ],
+        "quando": [
+          "Em agosto"
+        ]
+      }
+    },
+    {
+      "chapeu": "Março de 2014",
+      "titulo": "A conta do governo",
+      "apoio": "decisão do Supremo Tribunal Federal",
+      "narracao": "Lembra da tarifa congelada? A Várigue foi à justiça, e o processo atravessou décadas. Em dois mil e catorze, o Supremo decidiu, por cinco votos a dois: a União tinha que indenizar.",
+      "cena": {
+        "tipo": "proporcao",
+        "total": 7,
+        "colunas": 7,
+        "acesos": 5,
+        "legendaTotal": "7 ministros votaram",
+        "legendaAceso": "5 pela indenização",
+        "nota": "a União é o governo federal",
+        "quando": [
+          "por cinco votos"
+        ]
+      }
+    },
+    {
+      "chapeu": "Julho de 2025",
+      "titulo": "O dinheiro sai",
+      "apoio": "quase vinte anos depois do leilão",
+      "narracao": "O acordo só veio dez anos depois: quatro vírgula sete bilhões de reais. O pagamento saiu em julho de dois mil e vinte e cinco. Parte foi destinada a dívidas trabalhistas e ao fundo de garantia de mais de quinze mil antigos funcionários.",
+      "cena": {
+        "tipo": "contador",
+        "valor": 4700,
+        "rotulo": "milhões de reais, para a massa falida",
+        "quando": [
+          "quatro vírgula sete"
+        ]
+      }
+    },
+    {
+      "chapeu": "O que falta",
+      "titulo": "R$ 3 bilhões em disputa",
+      "apoio": "situação em outubro de 2025",
+      "narracao": "Mas a novela não acabou. Cerca de três bilhões viraram outra briga. O Aérus e um fundo ligado a um banco querem receber. A Fazenda diz que é preciso descontar impostos antes. Nas últimas notícias que encontramos, do fim de dois mil e vinte e cinco, o dinheiro seguia travado.",
+      "cena": {
+        "tipo": "rede",
+        "centro": "R$ 3 bi",
+        "irmas": [
+          [
+            "Aerus",
+            "fundo de pensão"
+          ],
+          [
+            "Fundo do BTG",
+            "comprou créditos"
+          ],
+          [
+            "Fazenda",
+            "cobra impostos"
+          ],
+          [
+            "Massa falida",
+            "tem o dinheiro"
+          ]
+        ],
+        "quando": [
+          "O Aérus e um fundo",
+          "A Fazenda diz"
+        ]
+      }
+    },
+    {
+      "chapeu": "Os aposentados",
+      "titulo": "Outro caminho",
+      "apoio": "pagamentos seguiam em outubro de 2026",
+      "narracao": "Já os aposentados do Aérus recebem por outro caminho. A justiça mandou a União bancar os planos. O repasse é mensal, passa pelo fundo, e chega a quem trabalhou a vida inteira ali. Em outubro de dois mil e vinte e seis, ele continuava.",
+      "cena": {
+        "tipo": "esteira",
+        "etapas": [
+          "União",
+          "Aerus",
+          "Aposentado"
+        ],
+        "nota": "repasse mensal, por ordem judicial",
+        "quando": [
+          "A justiça mandou",
+          "passa pelo fundo",
+          "chega a quem"
+        ]
+      }
+    },
+    {
+      "chapeu": "O veredito",
+      "titulo": "Não foi uma coisa só",
+      "apoio": "",
+      "narracao": "Então, de quem foi a culpa? A história não cabe numa resposta só. A tarifa ficou presa. O mercado abriu. O dólar pesou. E a decisão não saiu a tempo. Cada peça empurrou a outra.",
+      "cena": {
+        "tipo": "domino",
+        "pecas": [
+          [
+            "Tarifa",
+            "congelada"
+          ],
+          [
+            "Mercado",
+            "aberto"
+          ],
+          [
+            "Dólar",
+            "mais caro"
+          ],
+          [
+            "Decisão",
+            "que não sai"
+          ]
+        ],
+        "quando": [
+          "A tarifa ficou",
+          "O mercado abriu",
+          "O dólar pesou",
+          "E a decisão"
+        ]
+      }
+    },
+    {
+      "chapeu": "A lição",
+      "titulo": "Dividir não é decidir",
+      "apoio": "",
+      "narracao": "Fica a lição daquela ideia de mil novecentos e quarenta e cinco. Dividir a propriedade foi generoso. O que faltou foi combinar quem decide quando todo mundo tem algo a perder. Sem isso, o que é de todos, na hora do aperto, parece não ser de ninguém.",
+      "cena": {
+        "tipo": "risca",
+        "de": "De todos",
+        "para": "De ninguém",
+        "quando": [
+          "Sem isso",
+          "não ser de ninguém"
+        ]
+      }
+    },
+    {
+      "chapeu": "Para o seu negócio",
+      "titulo": "Responda antes da crise",
+      "apoio": "",
+      "narracao": "Se você tem sócio, empresa de família ou cooperativa, responda enquanto está tudo bem. Quem dá a palavra final? Em quanto tempo? E qual sinal obriga a gente a vender, cortar ou se juntar a alguém?",
+      "cena": {
+        "tipo": "perguntas",
+        "itens": [
+          "Quem dá a palavra final?",
+          "Em quanto tempo?",
+          "Qual sinal obriga a agir?"
+        ],
+        "quando": [
+          "Quem dá",
+          "Em quanto tempo",
+          "E qual sinal"
+        ]
+      }
+    },
+    {
+      "chapeu": "De volta ao hangar",
+      "titulo": "A mão levantada",
+      "apoio": "",
+      "narracao": "Naquele leilão, os trabalhadores levantaram a mão para salvar a própria empresa. Vontade não faltou. Faltou uma regra, escrita muito antes, para o dia em que a vontade sozinha não paga a conta.",
+      "cena": {
+        "tipo": "leilao",
+        "espera": "junho de 2006",
+        "valor": "Vontade",
+        "rotulo": "não faltou",
+        "quando": [
+          "os trabalhadores levantaram"
+        ]
+      }
+    }
+  ]
+}
