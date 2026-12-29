@@ -1,0 +1,11 @@
+{
+  "name": "fabrica-de-videos",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Transforma um roteiro em vídeo: voz, desenho animado, som e legenda",
+  "dependencies": {
+    "@fontsource/alfa-slab-one": "^5.0.0",
+    "@fontsource/zilla-slab": "^5.0.0",
+    "@napi-rs/canvas": "^0.1.80"
+  }
+}

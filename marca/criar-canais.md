@@ -3,7 +3,7 @@
 A extensão roda no **seu** Chrome, com a sua conta. Esta sessão está na nuvem e não alcança o seu navegador, então nenhum canal foi criado ainda.
 
 ## Antes (5 min)
-1. Aprove ou troque os nomes em `marca/identidade.md`.
+1. Os nomes já estão aprovados (`marca/identidade.md`).
 2. Baixe a pasta `marca/arte/` para o computador.
 3. No Chrome, entre na conta Google que será dona dos canais, com verificação em duas etapas ligada.
 
@@ -37,4 +37,4 @@ Depois, em cada canal, vá ao YouTube Studio > Personalização e coloque a desc
 - Cadastrar pagamentos e afiliados.
 
 ## Ordem sugerida
-Crie os cinco agora para garantir os nomes. **Publique em fases:** canal parado não perde nada, mas dividir 5 a 10 horas por cinco canais enfraquece todos.
+Crie os cinco agora para garantir os nomes. Os primeiros a publicar são **Caso Soterrado, O Preço da Queda e Como Nasceu Isso**. **Publique em fases:** canal parado não perde nada, mas dividir 5 a 10 horas por cinco canais enfraquece todos.

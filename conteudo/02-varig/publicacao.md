@@ -6,6 +6,7 @@
 3. Eles tentaram comprar a empresa que os demitiu
 
 ## Miniaturas
+Uma cena só. Testar também a versão 2 **sem texto**.
 1. Bandeja com caviar ao lado de uma carta de demissão. Texto: **QUEM PAGOU?**
 2. Poltrona de primeira classe vazia, saguão escuro atrás. Texto: **5.500 DEMITIDOS**
 3. Avião antigo parado no mato, sem marca visível. Texto: **R$ 4,7 BILHÕES**

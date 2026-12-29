@@ -6,6 +6,7 @@
 3. O erro de Ford na Amazônia começou 50 anos antes
 
 ## Miniaturas
+Uma cena só. Testar também a versão 1 **sem texto**.
 1. Caixa d'água enferrujada saindo da mata, em contraluz. Texto: **CIDADE FANTASMA?**
 2. Relógio de ponto quebrado em primeiro plano, floresta atrás. Texto: **ELES QUEBRARAM TUDO**
 3. Folha de seringueira manchada sobre uma nota de dólar antiga. Texto: **-US$ 20 MILHÕES**

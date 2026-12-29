@@ -1,0 +1,29 @@
+{
+  "id": "oros-abertura",
+  "canal": "caso-soterrado",
+  "titulo": "Orós, 1960",
+  "voz": "pm_alex",
+  "velocidade": 0.9,
+  "blocos": [
+    { "fala": "Março de mil novecentos e sessenta. No sertão do Ceará, está chovendo papel.",
+      "cena": "panfletos", "letreiro": ["VALE DO JAGUARIBE, CEARÁ", "MARÇO DE 1960"], "som": ["vento", "aviao"] },
+    { "fala": "Aviões passam baixo, e o povo corre para pegar as folhas, como se fosse dinheiro.",
+      "cena": "corrida", "som": ["vento", "aviao"] },
+    { "fala": "Mas o papel é um aviso. Fujam para o alto. A barragem vai romper.",
+      "cena": "aviso", "som": ["vento", "tambor"], "pausa": 0.7 },
+    { "fala": "Menos de um mês antes, naquele mesmo vale, uma procissão tinha saído pelas ruas... para pedir chuva.",
+      "cena": "procissao", "letreiro": ["JAGUARUANA", "28 DE FEVEREIRO"], "som": ["vento"], "pausa": 0.5 },
+    { "fala": "A chuva veio. E não parou mais.",
+      "cena": "chuva", "letreiro": ["5 DE MARÇO"], "som": ["chuva", "trovao"], "pausa": 0.5 },
+    { "fala": "Longe dali, rio acima, dois mil homens corriam para erguer uma parede de terra e pedra. A água subia mais rápido do que eles.",
+      "cena": "barragem", "letreiro": ["ORÓS", "A OBRA AINDA NÃO ESTAVA PRONTA"], "som": ["chuva", "tambor"], "pausa": 0.4 },
+    { "fala": "Aos dezessete minutos do dia vinte e seis de março, a parede cedeu.",
+      "cena": "rompimento", "letreiro": ["0H17", "26 DE MARÇO DE 1960"], "som": ["chuva", "estrondo"], "pausa": 1.6 },
+    { "fala": "A água desceu o vale inteiro. Cerca de cem mil pessoas tiveram que sair de casa.",
+      "cena": "mapa", "som": ["agua"], "pausa": 0.4 },
+    { "fala": "E quantas morreram? Uma lista de engenheiros fala em mil. Há quem diga que nenhuma. Número oficial, nunca houve.",
+      "cena": "pergunta", "som": ["agua"], "pausa": 0.7 },
+    { "fala": "Esta é a história da chuva que o sertão pediu em oração. E da parede que não ficou pronta a tempo.",
+      "cena": "titulo", "som": ["vento", "tambor"], "pausa": 2.2 }
+  ]
+}

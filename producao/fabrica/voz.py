@@ -1,0 +1,75 @@
+"""Lê o roteiro e grava a narração, os tempos de cada frase e a legenda .srt."""
+import json, re, sys
+from pathlib import Path
+import numpy as np, soundfile as sf
+from kokoro_onnx import Kokoro
+
+AQUI = Path(__file__).parent
+SR = 24000
+
+
+def vozes():
+    arq = AQUI / "modelo/vozes.npz"
+    if not arq.exists():
+        np.savez(arq, **{p.stem: np.fromfile(p, dtype=np.float32).reshape(-1, 1, 256)
+                         for p in (AQUI / "modelo").glob("p*_*.bin")})
+    return str(arq)
+
+
+def aparar(a, corte=0.004):
+    forte = np.flatnonzero(np.abs(a) > corte)
+    return a if len(forte) == 0 else a[max(0, forte[0] - 400): forte[-1] + 1600]
+
+
+def tempo(s):
+    ms = round(s * 1000)
+    return f"{ms//3600000:02d}:{ms//60000%60:02d}:{ms//1000%60:02d},{ms%1000:03d}"
+
+
+def pedacos(texto, limite=42):
+    """divide a frase em partes de tamanho parecido, sem deixar palavra sozinha no fim"""
+    n = -(-len(texto) // limite); alvo = len(texto) / n; linhas = [""]
+    for p in texto.split():
+        cheia = len(linhas[-1]) + len(p) / 2 > alvo and len(linhas) < n
+        if cheia and linhas[-1]:
+            linhas.append("")
+        linhas[-1] = (linhas[-1] + " " + p).strip()
+    return linhas
+
+
+def main(roteiro, pasta):
+    r = json.loads(Path(roteiro).read_text())
+    pasta = Path(pasta); pasta.mkdir(parents=True, exist_ok=True)
+    k = Kokoro(str(AQUI / "modelo/voz.onnx"), vozes())
+    som, t, blocos, legendas = [], 0.0, [], []
+
+    def junta(a):
+        nonlocal t
+        som.append(a.astype(np.float32)); t += len(a) / SR
+
+    junta(np.zeros(int(0.35 * SR)))
+    for b in r["blocos"]:
+        ini, frases = t, []
+        for f in re.split(r"(?<=[.?!])\s+", b["fala"].strip()):
+            a, _ = k.create(b.get("dizer", {}).get(f, f), voice=r["voz"], speed=r["velocidade"], lang="pt-br")
+            a = aparar(np.asarray(a).ravel()); f0 = t
+            junta(a); frases.append({"texto": f, "ini": f0, "fim": t})
+            ps = pedacos(f); total = sum(map(len, ps)); x = f0
+            for p in ps:
+                d = (t - f0) * len(p) / total
+                legendas.append({"texto": p, "ini": x, "fim": x + d}); x += d
+            junta(np.zeros(int(0.32 * SR)))
+        junta(np.zeros(int(b.get("pausa", 0.15) * SR)))
+        blocos.append({"ini": ini, "fim": t, "frases": frases})
+    blocos[0]["ini"] = 0.0
+    voz = np.concatenate(som)
+    sf.write(pasta / "voz.wav", voz / max(1e-6, np.abs(voz).max()) * 0.85, SR)
+    (pasta / "tempos.json").write_text(json.dumps({"total": t, "blocos": blocos, "legendas": legendas}, ensure_ascii=False, indent=1))
+    (pasta / "legenda.srt").write_text("\n".join(
+        f"{i}\n{tempo(l['ini'])} --> {tempo(l['fim'])}\n{l['texto']}\n" for i, l in enumerate(legendas, 1)))
+    n = sum(len(b["fala"].split()) for b in r["blocos"])
+    print(f"narração: {t:.1f} s, {n} palavras, {n/t*60:.0f} por minuto")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:3])
