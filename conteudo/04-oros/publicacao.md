@@ -1,5 +1,7 @@
 # Publicação: Orós, 1960
 
+**Vídeo aprovado para publicar.** Falta o canal existir e ter o telefone verificado.
+
 ## Títulos (até 60 letras)
 1. ORÓS, 1960: o dia em que choveu papel no sertão
 2. A barragem que não ficou pronta a tempo

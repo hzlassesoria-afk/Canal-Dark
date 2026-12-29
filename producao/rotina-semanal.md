@@ -3,7 +3,7 @@
 O que o Claude faz sozinho toda semana, e onde ele para e espera você. **Ainda não está ligada.**
 
 ## Para ligar, falta
-- [ ] Você aprovar o vídeo de Orós
+- [x] Você aprovar o vídeo de Orós
 - [ ] O canal Caso Soterrado existir, com telefone verificado
 - [ ] A fábrica estar na versão principal do repositório (`main`). A tarefa semanal parte dela, e hoje tudo está em uma versão separada
 - [ ] Você escolher o dia
