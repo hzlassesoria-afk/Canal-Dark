@@ -26,7 +26,7 @@ Oito dias depois, veio o anúncio. De 9.485 funcionários, sairiam 5.500. Quase 
 
 > Pátio vazio, dez aviões pequenos.
 
-Naquele momento, a companhia operava só dez aviões. No auge, ela tinha dez só do modelo jumbo.
+Naquele momento, a companhia operava só dez aviões. No auge, o grupo passou de cem.
 
 ## 0:38 · Virada
 > Dois números surgem: "devia" e "tinha a receber".

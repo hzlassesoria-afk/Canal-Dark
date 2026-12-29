@@ -16,19 +16,19 @@ Em 1945, a família Ford vendeu ao Brasil uma cidade inteira na beira do rio Tap
 
 Onde as fontes não combinam (preço da venda, tamanho da área, data da mudança), isso é dito no vídeo.
 
-**Capítulos** (tempos estimados a 145 palavras por minuto; ajustar depois da narração)
+**Capítulos** (tempos estimados a 142 palavras por minuto, ritmo medido em Orós; ajustar depois da narração)
 
 0:00 Um pedaço de Michigan na Amazônia  
-0:36 A pergunta  
-1:11 1945: a venda  
+0:37 A pergunta  
+1:13 1945: a venda  
 2:22 A mudança rio abaixo  
-3:24 1933: as folhas caem  
-4:38 1930: o relógio quebrado  
-6:34 A cidade perfeita  
-8:41 1927: o medo de Ford  
-9:40 1876: a resposta  
-11:45 A conta refeita  
-12:18 A cidade que ficou
+3:38 1933: as folhas caem  
+5:13 1930: o relógio quebrado  
+7:11 A cidade perfeita  
+9:36 1927: o medo de Ford  
+10:40 1876: a resposta  
+13:09 A conta refeita  
+13:43 A cidade que ficou
 
 **Fontes:** copiar os links de `fontes.md`.
 

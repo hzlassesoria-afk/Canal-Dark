@@ -16,22 +16,22 @@ A Varig servia caviar na primeira classe e era controlada por uma fundação dos
 
 Os valores mudam conforme a data e a fonte. Quando isso acontece, o vídeo avisa.
 
-**Capítulos** (tempos estimados a 145 palavras por minuto; ajustar depois da narração)
+**Capítulos** (tempos estimados a 142 palavras por minuto, ritmo medido em Orós; ajustar depois da narração)
 
 0:00 Caviar a dez mil metros  
-0:33 A pergunta  
-1:15 1927: o primeiro funcionário  
-1:51 1945: os donos usam crachá  
-2:35 1965: a noite da Panair  
-3:27 O auge  
-4:19 Anos 80: a tesoura  
-5:07 Anos 90: a reunião que não acaba  
-6:55 2005: a UTI  
-8:05 O lance dos funcionários  
-9:21 Oito dias em julho  
-10:33 Os dois números  
-11:40 A conta que não acabou  
-12:24 Quem pagou o caviar
+0:34 A pergunta  
+1:17 1927: o primeiro funcionário  
+2:01 1945: os donos usam crachá  
+2:46 1965: a noite da Panair  
+3:51 O auge  
+4:44 Anos 80: a tesoura  
+5:34 Anos 90: a reunião que não acaba  
+7:46 2005: a UTI  
+9:14 O lance dos funcionários  
+10:39 Oito dias em julho  
+11:49 Os dois números  
+12:57 A conta que não acabou  
+13:42 Quem pagou o caviar
 
 **Fontes:** copiar os links de `fontes.md`.
 

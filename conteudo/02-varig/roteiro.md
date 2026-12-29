@@ -13,7 +13,7 @@ O texto normal é a narração. As linhas com `>` são indicação de imagem e n
 
 Um passageiro come caviar a dez mil metros de altura.
 
-O avião é brasileiro. O caviar é iraniano. E quem serve usa uma estrela no uniforme.
+O avião é brasileiro. O vinho é francês. E quem serve usa uma estrela no uniforme.
 
 Agora avança a fita. É 28 de julho de 2006. A mesma empresa anuncia a demissão de 5.500 pessoas, de uma vez só.
 
@@ -24,7 +24,7 @@ A empresa se chamava Varig. Por décadas, ela foi a cara do Brasil lá fora.
 
 Naquele dia de julho, ela tinha 9.485 funcionários. Ficaram 3.985. De cada dez pessoas, quase seis foram embora.
 
-## 0:33 · A pergunta central
+## 0:34 · A pergunta central
 > Organograma animado: funcionários no topo, setas para a fundação, setas para a empresa.
 
 Só que essa história tem um detalhe que quase ninguém lembra.
@@ -37,7 +37,7 @@ Tem quem culpe o governo. Tem quem culpe a gestão. E tem quem culpe a concorrê
 
 Para chegar lá, vamos acompanhar um lugar só: o assento 1A, a primeira poltrona do avião.
 
-## 1:15 · 1927: o primeiro funcionário
+## 1:17 · 1927: o primeiro funcionário
 > Hidroavião sobre o Guaíba, tom de foto antiga. Mesa pequena, livro de registro.
 
 O primeiro assento da Varig mal era um assento.
@@ -48,18 +48,18 @@ O primeiro funcionário era um rapaz chamado Ruben Berta.
 
 Guarde esse nome. Ele começou no balcão e virou o homem mais importante da empresa.
 
-Em 1941, com a guerra na Europa, um presidente alemão virou problema. Meyer saiu. Berta assumiu.
+Com a guerra na Europa, um presidente alemão virou problema. Segundo o historiador Alexandre Fortes, Meyer chegou a ficar três dias preso, em 1939, numa investigação sobre espionagem. Em 1941, ele saiu. Berta assumiu.
 
 E aí ele teve uma ideia que parecia vinda do futuro.
 
-## 1:51 · 1945: os donos usam crachá
+## 2:01 · 1945: os donos usam crachá
 > Crachás se empilhando até formar um avião.
 
 Em 1945, Berta criou uma fundação para os funcionários. E passou para ela o controle da empresa.
 
 Pensa no tamanho disso. O mecânico, a comissária e o atendente estavam, pela fundação, no topo da companhia.
 
-A fundação cuidava de saúde, alimentação, moradia. E um conselho formado por gente da casa escolhia a direção.
+A fundação cuidava de médico, alimentação, assistência social. E um conselho formado por gente da casa escolhia a direção.
 
 Você trabalharia diferente se a empresa também fosse sua? Provavelmente sim. E durante muito tempo isso funcionou.
 
@@ -67,39 +67,41 @@ Quem voa numa empresa assim percebe no serviço. O assento 1A começou a ficar f
 
 Mas nenhuma empresa cresce só com simpatia. O próximo salto da Varig veio numa noite só, e até hoje ele incomoda.
 
-## 2:35 · 1965: a noite da Panair
+## 2:46 · 1965: a noite da Panair
 > Papel com carimbo, telex, mapa com rotas para a Europa mudando de cor.
 
 Dez de fevereiro de 1965. O Brasil vive sob a ditadura militar.
 
-Um decreto cassa as linhas da Panair do Brasil, a grande concorrente nas rotas internacionais. De um dia para o outro, ela não pode mais voar.
+O governo suspende, sem aviso, as linhas da Panair do Brasil, a maior companhia aérea do país. De um dia para o outro, ela não pode mais voar.
 
-As rotas para a Europa vão para a Varig. Segundo um relato da época, já havia avião da Varig pronto naquela mesma noite.
+As rotas para a Europa vão para a Varig. Segundo o escritor Daniel Sasaki, já havia avião da Varig pronto no Galeão naquela mesma noite.
 
-Foi favorecimento? A suspeita acompanha essa história há sessenta anos. Existem acusações, mas eu não encontrei prova que feche a questão. Então fica assim: suspeita, não sentença.
+A desculpa oficial era crise financeira. Quase sessenta anos depois, em novembro de 2024, a Comissão de Anistia considerou o fechamento arbitrário. E o Estado brasileiro pediu desculpas.
+
+A Varig participou disso ou só aproveitou? Aí eu não encontrei prova que feche a questão. Então fica assim: suspeita, não sentença.
 
 O que dá para afirmar é o resultado. A Varig virou a dona do céu internacional brasileiro.
 
 Repare no que aconteceu ali. A empresa ganhou muito com uma decisão do governo. Essa porta abre para os dois lados.
 
-## 3:27 · O auge: caviar no 1A
+## 3:51 · O auge: caviar no 1A
 > Carrinho de serviço, taças, cardápio. Mapa-múndi com rotas acendendo.
 
 Quatro anos antes, em 1961, ela já tinha comprado a Real, outra gigante da época. Somando tudo, sobrou pouca gente para competir.
 
 Agora, sim, senta no 1A.
 
-Toalha de pano, talher de metal, taça de vidro. E caviar iraniano, servido no meio do oceano.
+Toalha de pano, talher de metal, taça de vidro. Vinho francês, churrasco e caviar, servidos no meio do oceano.
 
-Em 1979, uma revista americana do setor deu à Varig o prêmio de melhor serviço de bordo do mundo. Ela também levava a Seleção Brasileira nas viagens.
+Vários relatos citam um prêmio de 1979, dado por uma revista americana, de melhor serviço de bordo do mundo. Eu não achei a edição original. Mas ela também levava a Seleção Brasileira nas viagens.
 
-Em 1992, a frota do grupo tinha dez jumbos, além de dezenas de outros aviões. Em 1994, eram 24 mil funcionários.
+O grupo passou de cem aviões. Em 1994, eram 24 mil funcionários.
 
 Para muito brasileiro no exterior, a loja da Varig era quase uma embaixada. Você entrava para ouvir português.
 
 Só que o caviar escondia uma coisa. A conta daquela mesa era paga em duas moedas diferentes.
 
-## 4:19 · Os anos 80: a tesoura
+## 4:44 · Os anos 80: a tesoura
 > Tesoura abrindo: uma lâmina escrito "custos em dólar", a outra "tarifa em cruzado".
 
 Avião se paga em dólar. Peça se paga em dólar. Combustível segue o dólar.
@@ -110,24 +112,26 @@ Nos anos 80, para segurar a inflação, o governo congelou as tarifas. O custo s
 
 Imagina ter uma padaria. O trigo dobra de preço, e a lei proíbe você de mexer no preço do pão. Quantos meses você aguenta?
 
-A Varig foi à Justiça cobrar esse prejuízo. Lembra da porta que abre para os dois lados? O governo que ajudou em 1965 agora sangrava a empresa.
+Em 1993, a Varig estava na Justiça cobrando esse prejuízo. Lembra da porta que abre para os dois lados? O governo que ajudou em 1965 agora sangrava a empresa.
 
-Esse processo vai atravessar o vídeo inteiro. Deixa ele guardado, porque vai levar mais de vinte anos para andar.
+Esse processo vai atravessar o vídeo inteiro. Deixa ele guardado, porque vai levar mais de trinta anos para acabar.
 
-## 5:07 · Os anos 90: a reunião que não acaba
+## 5:34 · Os anos 90: a reunião que não acaba
 > Relógio de parede em sala de reunião. Do lado de fora, aviões coloridos decolando.
 
 Nos anos 90, o mercado abriu. Chegaram concorrentes mais leves. Primeiro cresceu a TAM. Depois, em 2001, nasceu a Gol.
 
 A Varig precisava cortar. Vender avião, fechar rota, demitir.
 
-E o relógio corria em dólar. Em janeiro de 1999, o real perdeu valor de repente. A Varig alugava boa parte dos aviões lá fora. De um mês para o outro, o aluguel ficou muito mais caro, sem ninguém assinar contrato novo.
+E o relógio corria em dólar. Em janeiro de 1999, o real perdeu valor de repente. A Varig alugava quase tudo lá fora. Segundo a Band, 83 dos 87 aviões eram alugados. De um mês para o outro, o aluguel ficou muito mais caro, sem ninguém assinar contrato novo.
+
+E isso logo depois de uma compra enorme. Segundo a revista da FAPESP, foram 39 aviões novos entre 1997 e 1998.
 
 Mas quem tomava essa decisão? A fundação. E quem escolhia o comando da fundação? Os funcionários.
 
 Percebe o nó? Para salvar a empresa, a direção teria que contrariar justamente quem a colocava lá.
 
-Segundo uma reportagem da Band, a estrutura levava meses para aprovar o que as rivais faziam em dias.
+Segundo uma reportagem da Band, a estrutura levava meses para aprovar o que as rivais faziam em dias. Um pesquisador da USP disse à FAPESP que, para comprar uma caneta ou uma turbina, era preciso o aval de um sem-número de pessoas.
 
 E houve saídas na mesa. Em 2003, a Varig e a TAM ensaiaram uma fusão. O caso foi parar na Justiça, com o comando da fundação dividido, e nunca aconteceu.
 
@@ -139,7 +143,7 @@ Se você já trabalhou num lugar em que todo mundo sabia do problema, mas ningu�
 
 E se inscreve no canal, porque agora a queda acelera. E o número que explica tudo está logo ali.
 
-## 6:55 · 2005: a UTI
+## 7:46 · 2005: a UTI
 > Balança: de um lado, pilha de contas; do outro, um avião pequeno.
 
 Junho de 2005. A Varig pede recuperação judicial. É como dizer ao juiz: eu não consigo pagar, me dê um tempo.
@@ -150,15 +154,17 @@ O golpe seguinte veio de onde ninguém esperava. Em abril de 2006, o governo int
 
 E quem pediu a intervenção? Segundo a imprensa da época, os próprios aposentados. Eles tinham medo de que o dinheiro do fundo fosse usado para tentar salvar a empresa.
 
-Olha a situação. O aposentado precisava proteger o fundo contra a companhia. E a companhia, no papel, era controlada por gente igual a ele.
+E quem defendia usar esse dinheiro na empresa? Os funcionários da ativa. Eles topavam até cortar o próprio salário em 30 por cento.
 
-Pessoas que contribuíram por trinta anos viram o benefício encolher. Nos anos seguintes, o corte chegou a 92 por cento, segundo a imprensa.
+Olha a situação. De um lado, quem precisava da aposentadoria. Do outro, quem precisava do emprego. Gente que tinha dividido o mesmo corredor, brigando pelo mesmo dinheiro.
+
+Pessoas que contribuíram por trinta anos viram o benefício encolher. Nos anos seguintes, o corte chegou a 92 por cento, segundo a imprensa. Só em 2014, por ordem da Justiça, a União passou a completar o pagamento.
 
 Faça essa conta com uma aposentadoria de três mil reais. Sobrariam 240.
 
 Os donos de crachá estavam perdendo duas coisas ao mesmo tempo: a empresa e a velhice.
 
-## 8:05 · Junho de 2006: o lance dos funcionários
+## 9:14 · Junho de 2006: o lance dos funcionários
 > Sala de leilão. Uma única plaquinha levantada.
 
 Agora vem a parte que quase ninguém conta quando fala da Varig. E é a que mais dói.
@@ -167,34 +173,34 @@ Oito de junho de 2006. A Varig vai a leilão. O preço mínimo é de 860 milhõe
 
 Ninguém, menos um grupo. Os trabalhadores da própria Varig.
 
-Eles oferecem 449 milhões de dólares, parte em salários e direitos que a empresa devia a eles. Pensa nisso: eles tentaram comprar a empresa com o dinheiro que ela não tinha pagado.
+Eles oferecem 449 milhões de dólares. Mais de um quinto disso era o que a própria empresa devia a eles. Pensa nisso: uma parte do lance era dinheiro que a Varig não tinha pagado.
 
 O juiz aceitou, com uma condição. Eles teriam que depositar 75 milhões de dólares em poucos dias.
 
 > Relógio correndo. Telefone fora do gancho. Extrato em branco.
 
-Enquanto isso, os voos caíam aos montes. Era época de Copa do Mundo. A imprensa calculava 11 mil passageiros na Alemanha, contando com a Varig para voltar para casa.
+Enquanto isso, os voos caíam aos montes. Era época de Copa do Mundo. A imprensa calculava 28 mil pessoas no exterior com passagem da Varig. Treze mil estavam na Europa, muitas na Alemanha, atrás da Seleção.
 
-O prazo venceu. Os investidores que dariam o dinheiro não deram. No dia 23 de junho, o juiz informou que o depósito não tinha sido feito.
+O prazo venceu. O dinheiro não apareceu. No dia 23 de junho, o juiz informou que o depósito não tinha sido feito.
 
-A venda foi anulada, e tudo voltou à estaca zero. Os funcionários foram donos da Varig, no papel, por alguns dias.
+A venda foi anulada, e tudo voltou à estaca zero. Por alguns dias, os funcionários chegaram a ganhar a Varig.
 
 Se você tivesse trinta anos de casa, colocaria o que tinha para receber nesse lance?
 
-## 9:26 · Julho de 2006: oito dias
+## 10:39 · Julho de 2006: oito dias
 > Calendário: 20, 21, 22... até 28. A cada dia, um avião some da tela.
 
 Vinte de julho de 2006. A parte boa da Varig vai a leilão outra vez.
 
 Quem compra é a VarigLog, que antes era a empresa de carga do próprio grupo. A criatura comprou o criador.
 
-O preço também varia conforme a fonte. A Band fala em 28 milhões de dólares, com promessa de investir bem mais depois.
+O preço varia conforme a fonte. Fica entre 24 e 28 milhões de dólares.
 
 Oito dias mais tarde, sai o anúncio: 5.500 demissões. Havia só dez aviões operando.
 
 Imagina o corredor da empresa naquela semana. Você passa vinte anos usando o mesmo uniforme. Oito dias depois do leilão, descobre se o seu nome fica ou sai.
 
-Dez aviões. Lembra dos jumbos de 1992? Só de jumbo, eram dez.
+Dez aviões. Lembra que o grupo tinha passado de cem?
 
 > Poltrona 1A vazia, cinto afivelado sobre o assento.
 
@@ -206,7 +212,7 @@ E a Varig antiga, a que ficou com as dívidas e os demitidos? Faliu em 20 de ago
 
 Parece o fim. Só que o processo contra o governo continuava andando.
 
-## 10:39 · A resposta: os dois números
+## 11:49 · A resposta: os dois números
 > Tela dividida. Esquerda: "devia". Direita: "tinha a receber". Os números entram um de cada vez.
 
 Em 2014, o Supremo decidiu: a União devia indenizar a Varig pelo congelamento das tarifas.
@@ -225,12 +231,12 @@ Então, quem derrubou a Varig? Um governo que congelou o preço. E uma empresa q
 
 Na nossa leitura, uma coisa sozinha talvez não derrubasse. As duas juntas, sim.
 
-## 11:45 · A conta que não acabou
+## 12:57 · A conta que não acabou
 > Fila de cadeiras vazias. Carimbo "em análise".
 
 E os 5.500?
 
-O governo disse que o acordo garantiria o pagamento de pelo menos 15 mil ex-funcionários. Parte do dinheiro foi para o FGTS atrasado.
+O governo disse que o acordo garantiria o pagamento de pelo menos 15 mil ex-funcionários. Só para o FGTS atrasado foram 575 milhões.
 
 Mas, segundo uma reportagem de outubro de 2025, cerca de três bilhões de reais ainda estavam em disputa na Justiça.
 
@@ -238,7 +244,7 @@ Conta comigo. Entre a demissão e o pagamento do governo, passaram-se dezenove a
 
 Não encontrei um número oficial de quantos morreram esperando. Se você é da família Varig, ou conhece alguém que é, o comentário é seu.
 
-## 12:30 · Final
+## 13:42 · Final
 > Poltrona 1A de novo. A colher pequena sobre o guardanapo.
 
 Um passageiro come caviar a dez mil metros de altura.

@@ -20,11 +20,11 @@ Ele ficava em Fordlândia, a cidade que Henry Ford montou na Amazônia para prod
 
 Ford levou o jeito dele junto. Horário de fábrica americana, no calor do Pará. Bebida proibida. E um cardápio com aveia, arroz integral e fruta em lata.
 
-Os trabalhadores aguentaram. Até alguém resolver cortar mais um custo.
+Os trabalhadores aguentaram. Até alguém resolver mexer na hora do almoço.
 
 > Bandejas vazias em fila. Corte para o refeitório.
 
-Antes, garçons serviam a comida na mesa. Em dezembro de 1930, trocaram por uma fila com bandeja.
+Antes, a comida era servida na mesa. Em dezembro de 1930, trocaram por uma fila com bandeja.
 
 Foi a gota d'água. O refeitório veio abaixo. E os relógios de ponto também.
 

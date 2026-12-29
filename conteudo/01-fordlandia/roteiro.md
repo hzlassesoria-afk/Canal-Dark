@@ -17,14 +17,14 @@ Tem galpão de fábrica, casa com varanda americana e uma caixa d'água vinda do
 
 Em 1945, a família mais famosa da indústria mundial vendeu tudo aquilo ao governo brasileiro. O prejuízo passou de 20 milhões de dólares.
 
-## 0:21 · O mínimo de contexto
+## 0:22 · O mínimo de contexto
 > Mapa: Estados Unidos, Pará, rio Tapajós. Foto de arquivo de Henry Ford.
 
 O dono era Henry Ford, o homem que colocou o mundo sobre rodas.
 
 A cidade levava o nome dele: Fordlândia, na beira do rio Tapajós, no Pará. Ela nasceu para produzir borracha, a borracha dos pneus.
 
-## 0:36 · A pergunta central
+## 0:37 · A pergunta central
 > Lista na tela, item por item: aço, vidro, motor, carro. Depois, uma muda de seringueira.
 
 Ford fazia aço. Fazia vidro. Fazia carro em ritmo que ninguém acreditava ser possível.
@@ -35,16 +35,16 @@ Então, por que o homem que sabia fabricar tudo não conseguiu fazer uma árvore
 
 Para responder, vamos fazer o caminho ao contrário. Vamos começar pelo dia da venda e andar para trás. A cada passo, uma explicação parece resolver o caso. E a cada passo, ela não basta.
 
-## 1:11 · 1945: a venda
-> Recibo na tela: "gasto: US$ 20 milhões". Abaixo: "recebido: US$ 250 mil (valor citado por parte das fontes)".
+## 1:13 · 1945: a venda
+> Recibo na tela: "gasto: US$ 20 milhões". Abaixo: "recebido: de US$ 250 mil a US$ 500 mil, conforme a fonte".
 
 Primeira parada: 1945.
 
 Quem assina a venda não é Henry Ford. É o neto, Henry Ford II, que tinha acabado de assumir uma empresa cheia de problemas.
 
-Quanto o Brasil pagou? Aqui as fontes não combinam. Algumas falam em 250 mil dólares. O museu da própria família Ford diz só que foi uma fração do valor estimado.
+Quanto o Brasil pagou? Aqui as fontes não combinam. O museu Henry Ford fala em 250 mil dólares. A revista da FAPESP fala em 500 mil.
 
-Se os 250 mil estiverem certos, a conta é cruel. De cada cem dólares gastos, voltou pouco mais de um.
+Fique com o maior número, para ser generoso. De cada cem dólares gastos, voltaram dois e meio.
 
 Corrigindo pela inflação americana, aqueles 20 milhões passam de 300 milhões de dólares hoje. Essa conta é nossa, e é aproximada.
 
@@ -65,20 +65,22 @@ Segunda parada: meados dos anos 30.
 
 A Ford já tinha desistido de Fordlândia como plantação principal. O esforço desceu o rio, para um terreno mais plano, chamado Belterra.
 
-Sobre a data, cada fonte diz uma coisa: 1931, 1934, 1936. O mais seguro é dizer que a troca foi acontecendo ao longo desses anos.
+O museu diz que o lugar foi escolhido em 1931. Um documento da Embrapa põe os primeiros seringais de lá em 1934. A troca foi acontecendo ao longo desses anos.
 
 Belterra funcionou melhor. O museu Henry Ford dá um motivo curioso. Segundo eles, foi em boa parte porque Ford afrouxou o controle sobre a vida das pessoas.
 
 Guarde essa frase, porque ela volta daqui a pouco.
 
-Lá, a empresa também mudou a forma de plantar. Passou a emendar mudas diferentes, para juntar o que cada uma tinha de melhor. Isso ajudou. Mas não a ponto de encher um navio e mudar o rumo da empresa.
+Lá, a empresa também mudou a forma de plantar. Passou a emendar mudas diferentes, para juntar o que cada uma tinha de melhor. Chegou a montar árvores de três partes: raiz de uma, tronco de outra, copa de uma terceira. Funcionava, mas era caro e lento demais. Em 1942, a produção foi de 759 toneladas. No auge da borracha, o Brasil tirava 45 mil.
 
 Só que ninguém abandona uma cidade nova por causa de um terreno mais plano. Alguma coisa tinha acontecido com as árvores.
 
-## 3:24 · 1933: as folhas caem
+## 3:38 · 1933: as folhas caem
 > Macro de folha com manchas escuras. Depois, fileiras de árvores sem copa. Usar ilustração própria.
 
 Terceira parada: 1933.
+
+É o ano em que a empresa, no desespero, chama um especialista em seringueira, James Weir.
 
 Imagine olhar para o seringal e ver as copas ficando peladas. As folhas novas mancham, enrolam e caem. A árvore rebrota, e cai tudo de novo. Até que ela não tem mais força.
 
@@ -90,65 +92,65 @@ Em Fordlândia, plantaram seringueira encostada em seringueira, em fileiras, com
 
 Você plantaria a mesma árvore, lado a lado, sem perguntar a quem entende de planta?
 
-Pois é. Várias fontes contam que a plantação começou sem um botânico no comando. Quem decidia eram os homens da empresa.
+Pois é. Ford desconfiava de especialistas. Um dos primeiros chefes da cidade foi o capitão que tinha levado os navios. Segundo o museu, ele não tinha experiência nenhuma com plantação. Quando chamaram quem entendia de seringueira, já era tarde.
 
-E tem uma parte pior. Um documento da Embrapa afirma que os técnicos da Ford já conheciam essa doença em outras regiões. Mesmo assim, seguiram com o plantio.
+E tem uma parte pior. Um documento da Embrapa afirma que os técnicos da Ford já sabiam que essa doença tinha arrasado plantações no Suriname e em Caiena. Preferiram ignorar, na esperança de controlar o fungo depois.
 
 Então está resolvido? Foi o fungo?
 
-Quase. Porque, quando o fungo chegou, a cidade já tinha explodido por dentro.
+Quase. Porque, três anos antes desse pedido de socorro, a cidade já tinha explodido por dentro.
 
-## 4:38 · Dezembro de 1930: o relógio quebrado
+## 5:13 · Dezembro de 1930: o relógio quebrado
 > Foto do relógio de ponto destruído (acervo The Henry Ford, conferir licença antes de usar).
 
 Quarta parada: 22 de dezembro de 1930.
 
 No museu da família Ford existe a foto de um relógio de ponto destruído. O registro diz que ele foi quebrado na revolta daquele mês.
 
-A revolta começou no refeitório. Até ali, garçons serviam os trabalhadores à mesa. Para cortar custo, a empresa trocou o serviço por fila, com bandeja na mão.
+A revolta começou no refeitório. Até ali, os trabalhadores eram servidos à mesa. Um supervisor recém-chegado dos Estados Unidos trocou o serviço por fila, com bandeja na mão.
 
 A comida era a que Ford achava saudável: aveia, pão integral, arroz integral, fruta em lata. Num lugar cheio de peixe e farinha.
 
-Naquele dia, a fila foi a gota d'água.
+Naquele dia, a fila foi a gota d'água. Alguém gritou: nós não somos cachorros.
 
-O refeitório foi destruído. Outros prédios também. Os relógios de ponto viraram alvo. Segundo um dos relatos, alguém gritava: o Brasil para os brasileiros.
+O refeitório foi destruído. Outros prédios também. Os relógios de ponto viraram alvo. Um dos americanos contou ter ouvido outro grito: o Brasil para os brasileiros.
 
 > Animação: silhuetas de gerentes correndo para os barcos. Sem feridos em cena.
 
 E os gerentes americanos? Correram para os barcos e esperaram no meio do rio.
 
-Soldados chegaram de hidroavião. Encontraram uma comissão de trabalhadores com uma lista de reclamações. Segundo o professor James Scott, ninguém morreu.
+Soldados chegaram de hidroavião. Encontraram uma comissão de trabalhadores com uma lista de reclamações. A maioria tratava de uma coisa só: o direito de ir e vir. Segundo o professor James Scott, ninguém morreu.
 
-A empresa retomou a cidade. A maioria dos envolvidos foi demitida.
+A empresa retomou a cidade. E o feijão voltou para o prato.
 
-Depois, veio o dinheiro de novo. Mais casas, mais melhorias, mais conforto. Era a reação de quem acha que todo problema é falta de investimento. O museu da família Ford resume o que sobrou numa frase dura: a cidade nunca se recuperou por completo.
+Mas o museu Henry Ford resume o que sobrou numa frase dura: a cidade nunca se recuperou por completo.
 
-Três anos depois, quando o fungo apareceu, ele encontrou um lugar que já estava cansado.
+Três anos depois, quando a doença virou emergência, ela encontrou um lugar que já estava cansado.
 
 Agora me diz uma coisa. Se você fosse o Ford, o que mudaria primeiro: a comida, a fila ou o relógio? Escreve aqui embaixo, porque a resposta diz muito sobre que tipo de chefe você seria.
 
 E, se você gosta de descobrir o que derruba quem parecia intocável, se inscreve no canal. O próximo passo para trás é o que mais me surpreendeu.
 
-## 6:34 · 1928 a 1930: a cidade perfeita
+## 7:11 · 1928 a 1930: a cidade perfeita
 > Plantas de casas, régua, salão de dança. Contraste com chuva forte em telhado de metal.
 
 Quinta parada: os primeiros anos.
 
 Por que um relógio de ponto causaria tanta raiva? Porque ele era só a ponta visível de uma ideia.
 
-E aqui é preciso ser justo. Ninguém era levado para lá à força por um vilão de filme. O salário era alto para a região e, segundo a revista da FAPESP, saía em dia. Havia escola para as crianças.
+E aqui é preciso ser justo. Ninguém era levado para lá à força por um vilão de filme. O salário era alto para a região e, segundo a revista da FAPESP, saía em dia. O museu fala em trinta e cinco centavos de dólar por dia, com comida, casa e médico. Havia escola para as crianças.
 
 Para muita família do Tapajós, talvez fosse o melhor emprego que já tinha aparecido. Por isso mesmo a revolta assusta tanto. Aquelas pessoas tinham o que perder, e quebraram tudo assim mesmo.
 
 Que ideia era essa? Que dinheiro compra obediência, até dentro de casa.
 
-Em 1928, dois navios subiram o rio carregados. Levavam da maçaneta à caixa d'água. Ford não estava montando uma fazenda. Estava montando uma cidade do interior americano, peça por peça.
+Em 1928, dois navios saíram dos Estados Unidos carregados. Levavam da maçaneta à caixa d'água. Ford não estava montando uma fazenda. Estava montando uma cidade do interior americano, peça por peça.
 
 E ela vinha com manual de comportamento.
 
 A jornada seguia o horário americano, bem no sol mais forte da Amazônia. A bebida era proibida, embora fosse legal no Brasil. E havia um salão para a dança favorita de Ford, a quadrilha do interior dos Estados Unidos.
 
-O que os trabalhadores fizeram com a proibição? O que qualquer pessoa faria. Numa ilha perto dali, abriu um bar, com um bordel ao lado. O apelido do lugar era Ilha da Inocência.
+O que os trabalhadores fizeram com a proibição? O que qualquer pessoa faria. Foram beber em outro lugar, fora dos portões. O apelido do lugar era Ilha dos Inocentes.
 
 A regra existia. Só tinha mudado de endereço.
 
@@ -156,7 +158,7 @@ Lembra da frase do museu? Belterra foi melhor porque Ford afrouxou o controle. O
 
 E o próprio Ford, o que achou quando viu tudo isso?
 
-Ele não viu. Pelo que as fontes contam, Henry Ford nunca pisou em Fordlândia.
+Ele não viu. Em 1927, ele chegou a anunciar uma viagem para conhecer a plantação, no avião de Charles Lindbergh. A viagem nunca aconteceu. Pelo que as fontes contam, Henry Ford nunca pisou em Fordlândia.
 
 > Cartela em silêncio, 2 segundos: "Visitas de Henry Ford: 0".
 
@@ -164,7 +166,7 @@ O homem mandou no cardápio, no horário e na dança de uma cidade que só conhe
 
 Mas ainda falta o principal. Por que ele quis fazer isso, se podia simplesmente comprar borracha?
 
-## 8:41 · 1927: o medo
+## 9:36 · 1927: o medo
 > Navio carregado, gráfico de preço, pneu. Mapa: Ceilão, Malásia, Londres.
 
 Sexta parada: 1927.
@@ -175,7 +177,7 @@ Nos anos 20, os britânicos criaram um plano para limitar a oferta e segurar o p
 
 Ford decidiu ter a própria borracha. Fechou acordo com o Pará e recebeu uma área gigantesca.
 
-O tamanho exato varia conforme a fonte. O número mais repetido equivale a uns dez mil quilômetros quadrados. É quase dois Distritos Federais.
+O tamanho varia conforme a fonte. O museu fala em um milhão de hectares. A Embrapa, em um milhão e duzentos mil. Nas duas contas, dá perto de dois Distritos Federais.
 
 Repara que, até aqui, a ideia não é burra. O problema era real. A terra existia. A árvore era nativa. O dinheiro sobrava.
 
@@ -183,7 +185,7 @@ Então, onde está o erro?
 
 O erro está cinquenta anos antes. E não foi um erro de Ford. Foi uma pergunta que ele não fez.
 
-## 9:40 · 1876: a resposta
+## 10:40 · 1876: a resposta
 > Cestos de sementes num navio a vapor. Estufa em Londres. Depois, seringais na Ásia.
 
 Última parada: 1876.
@@ -204,11 +206,13 @@ A resposta é ao contrário. É o que a Ásia não tinha.
 
 > Animação: sementes cruzam o oceano; o fungo fica parado no mapa da América do Sul.
 
-As sementes atravessaram o oceano. O fungo ficou. Segundo a Embrapa, o mal-das-folhas continua restrito ao continente americano.
+As sementes atravessaram o oceano. O fungo ficou. Um estudo de 2014 ainda tratava o Sudeste Asiático como zona livre da doença, protegida por quarentena.
 
 Ford olhou para a Ásia e viu árvores em fila dando lucro. Copiou a fila. E levou a fila para o continente onde o inimigo da árvore morava.
 
 A seringueira era nativa. O inimigo dela também.
+
+E tem um detalhe cruel. No fim de 1933, a Ford comprou mudas selecionadas em Sumatra e trouxe para o Tapajós. Eram descendentes das sementes de Wickham, voltando para casa meio século depois. Tinham crescido longe do fungo. E quase não tinham defesa contra ele.
 
 E sabe como o Brasil acabou resolvendo isso? Fazendo o que a Ásia fez sem querer: fugindo do fungo.
 
@@ -220,18 +224,18 @@ Ou seja, a árvore da Amazônia foi dar lucro longe da Amazônia. Mesmo assim, o
 
 Ford tinha dinheiro para comprar terra em qualquer lugar. Escolheu justamente o quintal do inimigo, porque parecia o lugar mais óbvio do mundo.
 
-## 11:45 · A conta refeita
+## 13:09 · A conta refeita
 > O recibo do começo volta, agora preenchido de baixo para cima.
 
 Agora dá para somar.
 
-Em 1876, a árvore escapa do fungo e a Ásia vira potência. Em 1927, Ford tenta trazer o modelo asiático de volta para casa. Em 1930, as regras dele revoltam a cidade. Em 1933, o fungo cobra a conta. Em 1945, o neto vende o que sobrou.
+Em 1876, a árvore escapa do fungo e a Ásia vira potência. Em 1927, Ford tenta trazer o modelo asiático de volta para casa. Em 1930, as regras dele revoltam a cidade. Em 1933, a doença cobra a conta. Em 1945, o neto vende o que sobrou.
 
 A borracha sintética não matou Fordlândia. Ela só assinou o atestado.
 
 O que matou foi uma certeza: a de que o jeito que funcionou num lugar funciona em todos.
 
-## 12:18 · Final
+## 13:43 · Final
 > Volta à caixa d'água na mata. Moradores, escola, barco. Vista aberta do rio.
 
 Mas a cidade não está morta.
