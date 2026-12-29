@@ -23,7 +23,8 @@ Cinco canais sem rosto para YouTube, TikTok e Instagram. Meta: **5x a exigência
 - [x] Plano, planilha, identidade e modelos
 - [ ] Nomes aprovados
 - [ ] Canais criados
-- [ ] Primeiros roteiros
+- [x] Primeiros roteiros: 3 longos e 6 curtos em `conteudo/`
+- [ ] Abrir as fontes marcadas com ★ antes de gravar
 - [ ] Vídeo piloto (pausado: sem gastar créditos no Higgsfield por enquanto)
 
 ## Rotina semanal (fase 1, cerca de 5 h)
