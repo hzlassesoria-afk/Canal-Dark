@@ -1,6 +1,6 @@
 # Identidade dos 5 canais
 
-Nomes **sugeridos**; você decide. Em 29/12/2026, os @ abaixo não existiam no YouTube. Isso não garante que sejam liberados, e não consegui checar TikTok, Instagram nem registro de marca (INPI).
+Nomes **sugeridos**; você decide. Em 29/12/2026, os @ principais abaixo não existiam no YouTube nem no TikTok. Isso não garante que sejam liberados. Não consegui checar o Instagram nem o registro de marca (INPI).
 
 | Canal | Nome | @ | Pergunta que guia o canal | Reserva de @ |
 |---|---|---|---|---|
