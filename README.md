@@ -24,12 +24,12 @@ Cinco canais sem rosto para YouTube, TikTok e Instagram. Meta: **5x a exigência
 - [x] Plano, planilha, identidade e modelos
 - [x] Nomes aprovados
 - [ ] Canais criados
-- [x] Primeiros roteiros: 3 longos e 6 curtos em `conteudo/`
-- [ ] Abrir as fontes marcadas com ★ antes de gravar
+- [x] Primeiros roteiros: 4 longos e 6 curtos em `conteudo/`
+- [x] Fontes de Fordlândia e Varig lidas e roteiros corrigidos
+- [ ] Abrir as fontes marcadas com ★ dos outros roteiros antes de gravar
 - [x] Fábrica de vídeos grátis (voz, desenho, som e legenda), sem gastar créditos no Higgsfield
-- [x] Piloto: abertura de Orós, 68 s, deitado e em pé
-- [ ] Estilo do piloto aprovado
-- [ ] Agendamento automático (depende dos canais criados)
+- [x] Vídeo completo de Orós aprovado: 18min28s, 3 curtos e 3 miniaturas
+- [ ] [Rotina semanal](producao/rotina-semanal.md) ligada (depende do canal criado)
 
 ## Rotina semanal (fase 1, cerca de 5 h)
 | Dia | Tarefa | Tempo |
@@ -38,3 +38,35 @@ Cinco canais sem rosto para YouTube, TikTok e Instagram. Meta: **5x a exigência
 | Quarta | Rever o 1º longo e os curtos, publicar | 1h30 |
 | Sábado | Rever o 2º longo, publicar | 1h15 |
 | Domingo | Responder comentários e anotar números | 40 min |
+
+## Vídeos de negócios brasileiros
+
+Outro projeto do mesmo repositório, na pasta principal. Os temas combinam com o canal O Preço da Queda.
+
+Transforma um roteiro em vídeo com voz e animações próprias. Custo zero: nenhum crédito, banco de imagem ou chave.
+
+```bash
+pip install piper-tts
+python3 montar.py americanas
+```
+
+O resultado vai para `saida/<nome>/`: `video.mp4` e `folha.jpg` (dois quadros por cena, para revisar). Vídeos não entram no git.
+
+### Roteiro (`videos/<nome>/roteiro.json`)
+
+Cada cena tem `chapeu`, `titulo`, `apoio` (opcional), `narracao` e `cena`.
+
+- `narracao`: números sempre por extenso.
+- `cena.tipo`: um dos desenhos de `cenas.js`: documento, dias, queda, lupa, fluxo, troca, barras, anos, proporcao, marcos, risca, saldo, divergencia, poco, anuncios, linha, comparar. Também: pessoas, rede, ranking, funil, domino, perguntas, motor, engrenagens, peixes, aneis, contador, carros, esteira. Exemplos nos roteiros da Americanas, da OGX e da WEG.
+- `cena.quando`: trechos exatos da narração. O desenho reage quando a voz chega neles.
+
+### Regras
+
+1. Todo número e data precisa de fonte conferida. Sem fonte, sai do roteiro.
+2. Gráfico com valores usa a escala real. Sem valores, leva o aviso "ilustração".
+3. Acusação só com atribuição ("segundo a empresa").
+4. Cada vídeo tem um ângulo próprio e uma lição. O YouTube não monetiza conteúdo repetitivo feito em massa.
+5. Nada é publicado sem aprovação do dono do canal.
+6. Olhar a `folha.jpg` antes de entregar.
+
+Voz: Piper `faber` (base CC0). Fonte: Archivo (licença OFL em `fontes/OFL.txt`).

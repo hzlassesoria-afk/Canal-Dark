@@ -2,3 +2,6 @@ producao/fabrica/node_modules/
 producao/fabrica/modelo/
 producao/fabrica/.venv/
 producao/fabrica/saida/
+.cache/
+saida/
+__pycache__/

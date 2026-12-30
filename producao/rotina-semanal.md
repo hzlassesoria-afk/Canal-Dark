@@ -5,7 +5,7 @@ O que o Claude faz sozinho toda semana, e onde ele para e espera você. **Ainda 
 ## Para ligar, falta
 - [x] Você aprovar o vídeo de Orós
 - [ ] O canal Caso Soterrado existir, com telefone verificado
-- [ ] A fábrica estar na versão principal do repositório (`main`). A tarefa semanal parte dela, e hoje tudo está em uma versão separada
+- [x] A fábrica estar na versão principal do repositório (`main`), de onde a tarefa semanal parte
 - [ ] Você escolher o dia
 
 ## A semana
@@ -55,5 +55,6 @@ Para usar na hora de ligar. Dia e horário: a combinar.
 > Pare e espere a aprovação do roteiro antes de gravar, e do vídeo antes de publicar. Não publique, não compre nada e não use créditos do Higgsfield. Termine com um resumo curto em português: o que ficou pronto, o que não foi conferido e a única decisão que falta.
 
 ## Antes de gravar os roteiros que já existem
+- **Varig tem duas versões:** a nossa (`conteudo/02-varig/`) e a de outra sessão, ainda fora da `main` (`videos/varig/`, na versão `claude/loving-wright-5iizq6`). Comparar e ficar com uma só antes de gravar.
 - **Fordlândia e Varig:** fontes conferidas em 29/12/2026. Falta o traço próprio do canal O Preço da Queda.
 - **72 horas e os curtos da garrafa, da supercola, do velcro e do Banco Central:** as fontes ainda foram vistas só em resumo. Conferir as marcadas com ★.
