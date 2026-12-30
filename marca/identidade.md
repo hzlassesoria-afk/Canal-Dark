@@ -5,7 +5,7 @@ Nomes **aprovados em 29/12/2026**. Nesse dia, os @ principais abaixo não existi
 | Canal | Nome | @ | Pergunta que guia o canal | Reserva de @ |
 |---|---|---|---|---|
 | Dinheiro e negócios | **O Preço da Queda** | `@precodaqueda` | Quem perdeu, quem lucrou e onde foi parar o dinheiro? | `@canalprecodaqueda` |
-| Zumbi e pós-apocalipse | **Brasil Depois do Fim** | `@brasildepoisdofim` | E se o mundo acabasse aqui? | sem reserva checada |
+| Zumbi e pós-apocalipse | **Brasil Depois do Fim** | `@brasildepoisdofim` | E se o mundo acabasse aqui? | `@canalbrasildepoisdofim` |
 | Ciência e curiosidades | **Escala do Absurdo** | `@escaladoabsurdobr` | E se fosse possível? Quanto custaria? | `@canalescaladoabsurdo` |
 | Tragédias esquecidas do Brasil | **Caso Soterrado** | `@casosoterrado` | O que ficou enterrado nesta história? | `@canalarquivosoterrado` |
 | Achados e produtos | **Como Nasceu Isso** | `@comonasceuisso` | De onde veio isso que você usa todo dia? | `@achadocomhistoria` |
