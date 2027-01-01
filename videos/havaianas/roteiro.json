@@ -1,0 +1,869 @@
+{
+ "titulo": "Havaianas: do “atestado de pobreza” ao lucro recorde",
+ "cenas": [
+  {
+   "chapeu": "O gesto",
+   "titulo": "Vira a sola",
+   "apoio": "Um jeito caseiro de mudar um chinelo",
+   "narracao": "Pega um chinelo de borracha. Solta a tira, vira a sola do avesso e põe a tira de volta. Ele tinha duas cores. Agora tem uma só. Foi isso que alguns brasileiros começaram a fazer com as Havaianas.",
+   "cena": {
+    "tipo": "chinelo",
+    "antes": [
+     "Duas cores",
+     "como saiu da fábrica"
+    ],
+    "depois": [
+     "Uma cor só",
+     "como o dono queria"
+    ],
+    "quando": [
+     "Solta a tira"
+    ]
+   }
+  },
+  {
+   "chapeu": "O tamanho da virada",
+   "titulo": "De 65 a 260 milhões",
+   "apoio": "pares vendidos por ano",
+   "narracao": "E esse gesto entrou na história da virada de uma marca. Em mil novecentos e noventa e três, ela vendia sessenta e cinco milhões de pares por ano. Em dois mil e vinte e um, duzentos e sessenta milhões.",
+   "cena": {
+    "tipo": "comparar",
+    "itens": [
+     {
+      "rotulo": "1993",
+      "v": 65,
+      "texto": "65 milhões",
+      "alerta": true
+     },
+     {
+      "rotulo": "2021",
+      "v": 260,
+      "texto": "260 milhões"
+     }
+    ],
+    "quando": [
+     "E esse gesto",
+     "Em dois mil"
+    ]
+   }
+  },
+  {
+   "chapeu": "A história",
+   "titulo": "Mudou o olhar",
+   "apoio": "E depois veio o escorregão",
+   "narracao": "No meio do caminho, o que era visto como chinelo de pobre foi parar no pé de artista. Você vai ver como isso aconteceu. E como, décadas depois, a mesma empresa tropeçou justamente quando estava no auge.",
+   "cena": {
+    "tipo": "troca",
+    "rotulo": "o mesmo tipo de chinelo",
+    "de": "chinelo de pobre",
+    "para": "pé de artista",
+    "extra": "e um tropeço no auge",
+    "quando": [
+     "foi parar",
+     "tropeçou justamente"
+    ]
+   }
+  },
+  {
+   "chapeu": "1962",
+   "titulo": "Palha vira borracha",
+   "apoio": "A inspiração veio do Japão",
+   "narracao": "Mil novecentos e sessenta e dois. A Alpargatas, fundada em São Paulo em mil novecentos e sete, lança uma sandália de dedo. A inspiração era a zóri, sandália tradicional japonesa, feita de palha. A versão brasileira trocou a palha por borracha.",
+   "cena": {
+    "tipo": "risca",
+    "de": "palha",
+    "para": "borracha",
+    "quando": [
+     "A versão brasileira",
+     "por borracha"
+    ]
+   }
+  },
+  {
+   "chapeu": "Anos 60",
+   "titulo": "Vendida de Kombi",
+   "apoio": "Segundo a própria marca",
+   "narracao": "O produto era simples e barato. A marca conta que vendedores levavam as sandálias pelo país em Kômbis, e que em dois anos quase todo mundo já tinha um par. É a versão da empresa, então vale um desconto. Mas que pegou, pegou.",
+   "cena": {
+    "tipo": "fluxo",
+    "juntos": true,
+    "nos": [
+     "Fábrica",
+     "Kombi",
+     "Casas"
+    ],
+    "passos": [
+     {
+      "de": 0,
+      "para": 1,
+      "texto": "abastece",
+      "tx": 490,
+      "ty": 290
+     },
+     {
+      "de": 1,
+      "para": 2,
+      "texto": "vende pelo país",
+      "tx": 1470,
+      "ty": 290
+     }
+    ],
+    "quando": [
+     "O produto era",
+     "vendedores levavam"
+    ]
+   }
+  },
+  {
+   "chapeu": "Anos 70",
+   "titulo": "A campanha das “legítimas”",
+   "apoio": "O anúncio defendia o produto",
+   "narracao": "Pegou tanto que apareceram imitações. Nos anos setenta, o humorista Chico Anysio virou o rosto da propaganda, com uma assinatura curta: as legítimas. Repare nos argumentos. Não deforma. Não solta a tira. Não tem cheiro. Era tudo sobre o produto.",
+   "cena": {
+    "tipo": "perguntas",
+    "itens": [
+     "Apareceram imitações",
+     "“As legítimas”",
+     "Não deforma, não solta a tira, não tem cheiro"
+    ],
+    "quando": [
+     "Pegou tanto",
+     "as legítimas",
+     "Não deforma"
+    ]
+   }
+  },
+  {
+   "chapeu": "Cuidado com a lenda",
+   "titulo": "O lote verde",
+   "apoio": "Uma boa história, com versões que não batem",
+   "narracao": "Uma história muito repetida diz que, em mil novecentos e sessenta e nove, um erro na fábrica gerou um lote de tiras verdes, e o erro virou sucesso. A marca conta assim. Só que as versões divergem na data e na causa. Então fica aqui como relato, não como fato.",
+   "cena": {
+    "tipo": "risca",
+    "de": "fato comprovado",
+    "para": "relato",
+    "quando": [
+     "Só que as versões",
+     "como relato"
+    ]
+   }
+  },
+  {
+   "chapeu": "Anos 80",
+   "titulo": "Arroz, feijão e chinelo",
+   "apoio": "Produto de toda casa",
+   "narracao": "Nos anos oitenta, já eram mais de oitenta milhões de pares por ano. Vários relatos dizem que a sandália entrou na lista da cesta básica, ao lado do arroz e do feijão. Não encontramos o documento oficial. Mas dá para entender o lugar que ela ocupava.",
+   "cena": {
+    "tipo": "contador",
+    "valor": 80000000,
+    "rotulo": "mais de 80 milhões de pares por ano",
+    "quando": [
+     "já eram mais"
+    ]
+   }
+  },
+  {
+   "chapeu": "O problema",
+   "titulo": "“Atestado de pobreza”",
+   "apoio": "Paulo Lalli, diretor da marca, em entrevista",
+   "narracao": "E esse lugar tinha um preço. Paulo Lalli, diretor da marca, resumiu numa entrevista: era uma espécie de atestado de pobreza. A tal ponto, disse ele, que até os pobres passaram a rejeitar o produto.",
+   "cena": {
+    "tipo": "documento",
+    "cabecalho": "Como a marca era vista",
+    "grifo": "“atestado de pobreza”",
+    "quando": [
+     "atestado de pobreza"
+    ]
+   }
+  },
+  {
+   "chapeu": "A armadilha",
+   "titulo": "Útil, mas com vergonha",
+   "apoio": "",
+   "narracao": "Olha que armadilha. O chinelo continuava servindo. Continuava barato. E mesmo assim tinha cliente indo embora, porque aquilo dizia algo que ele não queria dizer sobre si mesmo.",
+   "cena": {
+    "tipo": "divergencia",
+    "a": "utilidade",
+    "b": "vontade de usar",
+    "quando": []
+   }
+  },
+  {
+   "chapeu": "O tombo",
+   "titulo": "65 milhões de pares",
+   "apoio": "O ponto de partida varia conforme o estudo",
+   "narracao": "Em mil novecentos e oitenta e oito, segundo estudos acadêmicos, eram oitenta e oito milhões de pares. Em noventa e três, sessenta e cinco milhões. Outro estudo de caso, de uma escola de negócios de Londres, calcula uma queda ainda maior. O ponto de partida muda. O fundo do poço, não.",
+   "cena": {
+    "tipo": "colunas",
+    "itens": [
+     {
+      "rotulo": "1988",
+      "v": 88,
+      "texto": "88 milhões"
+     },
+     {
+      "rotulo": "1993",
+      "v": 65,
+      "texto": "65 milhões",
+      "alerta": true
+     }
+    ],
+    "nota": "pares vendidos por ano, escala a partir do zero",
+    "quando": [
+     "Em mil novecentos",
+     "Em noventa e três"
+    ]
+   }
+  },
+  {
+   "chapeu": "A saída",
+   "titulo": "Desconto não resolve",
+   "apoio": "",
+   "narracao": "A saída óbvia seria baixar o preço. Só que o problema não era estar caro. O que precisava mudar era o que aquele chinelo significava. E a pista já estava na rua.",
+   "cena": {
+    "tipo": "troca",
+    "rotulo": "o que mexer?",
+    "de": "o preço",
+    "para": "o significado",
+    "extra": "a pista estava na rua",
+    "quando": [
+     "O que precisava",
+     "E a pista"
+    ]
+   }
+  },
+  {
+   "chapeu": "A pista",
+   "titulo": "O cliente virou a sola",
+   "apoio": "A marca fala em surfistas. Uma revista, em jovens.",
+   "narracao": "Lembra da sola virada? A sandália comum era branca por cima, com a tira colorida. Virando a sola, ela ficava inteira de uma cor. A marca diz que foram surfistas. Uma revista de moda fala em jovens. De todo jeito, era o cliente montando em casa o produto que não achava na loja.",
+   "cena": {
+    "tipo": "chinelo",
+    "antes": [
+     "Branca por cima",
+     "tira colorida"
+    ],
+    "depois": [
+     "Inteira de uma cor",
+     "feita em casa"
+    ],
+    "quando": [
+     "Virando a sola"
+    ]
+   }
+  },
+  {
+   "chapeu": "1994",
+   "titulo": "Nasce a Top",
+   "apoio": "O improviso vira produto",
+   "narracao": "Em mil novecentos e noventa e quatro, a empresa passou a vender isso pronto. Nasceu a linha Top. Uma cor só. Tons da moda. Embalagem própria. Parece pouco, mas era um recado: esse aqui não é aquele chinelo de sempre.",
+   "cena": {
+    "tipo": "esteira",
+    "etapas": [
+     "uma cor",
+     "tons da moda",
+     "embalagem",
+     "Top"
+    ],
+    "quando": [
+     "Uma cor só",
+     "Tons da moda",
+     "Embalagem própria",
+     "esse aqui"
+    ]
+   }
+  },
+  {
+   "chapeu": "O preço",
+   "titulo": "Até 6 vezes mais",
+   "apoio": "Modelos mais caros da linha, segundo estudo de caso",
+   "narracao": "E o preço subiu junto. Um estudo de caso conta que modelos da linha chegaram a custar até seis vezes o valor da tradicional. E continuava sendo um chinelo de borracha. Com mais acabamento, sim. Mas a diferença maior estava na cabeça de quem comprava.",
+   "cena": {
+    "tipo": "comparar",
+    "itens": [
+     {
+      "rotulo": "Tradicional",
+      "v": 1,
+      "texto": "1x"
+     },
+     {
+      "rotulo": "Modelos mais caros da Top",
+      "v": 6,
+      "texto": "até 6x",
+      "alerta": true
+     }
+    ],
+    "quando": [
+     "E o preço",
+     "até seis vezes"
+    ]
+   }
+  },
+  {
+   "chapeu": "A loja",
+   "titulo": "Saiu do monte",
+   "apoio": "Ganhou expositor próprio",
+   "narracao": "Mudou também a cena na loja. Produto barato costuma ficar num canto, empilhado. A linha nova ganhou embalagem e expositor, para aparecer em destaque. Antes de falar qualquer coisa, a prateleira já estava contando outra história.",
+   "cena": {
+    "tipo": "vitrine",
+    "antes": "empilhado",
+    "depois": "em destaque",
+    "quando": [
+     "Produto barato",
+     "A linha nova"
+    ]
+   }
+  },
+  {
+   "chapeu": "A propaganda",
+   "titulo": "Sai a borracha, entra a pessoa",
+   "apoio": "",
+   "narracao": "E mudou o anúncio. Antes, ele falava do chinelo. Agora, mostrava quem estava de chinelo. Em mil novecentos e noventa e quatro, o ator Luís Fernando Guimarães apareceu usando as sandálias na casa do Maurício Mattar. No ano seguinte, foi a Malu Máder, de roupão.",
+   "cena": {
+    "tipo": "troca",
+    "rotulo": "o assunto do comercial",
+    "de": "como é o chinelo",
+    "para": "quem está de chinelo",
+    "extra": "1994 e 1995: artistas em casa",
+    "quando": [
+     "Agora, mostrava",
+     "Em mil novecentos"
+    ]
+   }
+  },
+  {
+   "chapeu": "O recado",
+   "titulo": "Todo mundo usa",
+   "apoio": "",
+   "narracao": "Repare no cenário. Não era festa de gala. Era o artista em casa, à vontade. O recado da campanha cabia em três palavras: todo mundo usa. Se o famoso usa em casa, ninguém precisa esconder o seu.",
+   "cena": {
+    "tipo": "pessoas",
+    "total": 50,
+    "nota": "ilustração",
+    "quando": [
+     "todo mundo usa"
+    ]
+   }
+  },
+  {
+   "chapeu": "A linha barata",
+   "titulo": "A tradicional ficou",
+   "apoio": "E voltou a vender",
+   "narracao": "Agora, um detalhe que quase ninguém conta. A empresa não matou a sandália barata. Segundo o diretor da marca, a Top ainda faturava pouco perto dela. Mas ganhava atenção na imprensa, e a tradicional recuperou volume. A novidade trouxe o desejo. A antiga trouxe a quantidade.",
+   "cena": {
+    "tipo": "fluxo",
+    "juntos": true,
+    "nos": [
+     "Top",
+     "A marca",
+     "Tradicional"
+    ],
+    "passos": [
+     {
+      "de": 0,
+      "para": 1,
+      "texto": "traz desejo",
+      "tx": 470,
+      "ty": 290
+     },
+     {
+      "de": 1,
+      "para": 2,
+      "texto": "recupera volume",
+      "tx": 1470,
+      "ty": 290
+     }
+    ],
+    "quando": [
+     "a Top ainda",
+     "e a tradicional"
+    ]
+   }
+  },
+  {
+   "chapeu": "O resultado",
+   "titulo": "105 milhões em 1999",
+   "apoio": "Alta de 61% em seis anos",
+   "narracao": "O resultado aparece nos pares. Eram sessenta e cinco milhões em noventa e três. Em noventa e nove, cento e cinco milhões. Uma alta de sessenta e um por cento em seis anos.",
+   "cena": {
+    "tipo": "colunas",
+    "itens": [
+     {
+      "rotulo": "1993",
+      "v": 65,
+      "texto": "65 milhões",
+      "alerta": true
+     },
+     {
+      "rotulo": "1999",
+      "v": 105,
+      "texto": "105 milhões",
+      "bom": true
+     }
+    ],
+    "nota": "pares vendidos por ano, escala a partir do zero",
+    "quando": [
+     "Eram sessenta",
+     "Em noventa e nove"
+    ]
+   }
+  },
+  {
+   "chapeu": "O caminho",
+   "titulo": "Da rua para o mundo",
+   "apoio": "",
+   "narracao": "Dali, a caminhada acelera. A sandália de sessenta e dois. A Top de noventa e quatro. Em noventa e oito, ano de Copa, um modelo com uma bandeirinha do Brasil na tira. E, a partir de dois mil e um, a exportação vira prioridade.",
+   "cena": {
+    "tipo": "passos",
+    "pontos": [
+     [
+      "1962",
+      "a sandália"
+     ],
+     [
+      "1994",
+      "linha Top"
+     ],
+     [
+      "1998",
+      "modelo da Copa"
+     ],
+     [
+      "2001",
+      "foco na exportação"
+     ]
+    ],
+    "quando": [
+     "A sandália de",
+     "A Top de",
+     "Em noventa e oito",
+     "a partir de dois mil"
+    ]
+   }
+  },
+  {
+   "chapeu": "Um número que surpreende",
+   "titulo": "9 em cada 10",
+   "apoio": "pares vendidos em 2025 ficaram no Brasil",
+   "narracao": "Hoje a marca é conhecida no mundo inteiro. Mas olha esse número. Em dois mil e vinte e cinco, de cada dez pares vendidos, cerca de nove ficaram no Brasil. A fama é global. O chão é daqui.",
+   "cena": {
+    "tipo": "proporcao",
+    "total": 50,
+    "colunas": 10,
+    "acesos": 5,
+    "aviso": true,
+    "legendaTotal": "Brasil: 90%",
+    "legendaAceso": "exterior: 10%",
+    "nota": "cada quadrado vale 2% dos pares",
+    "quando": [
+     "cerca de nove"
+    ]
+   }
+  },
+  {
+   "chapeu": "2017",
+   "titulo": "R$ 3,5 bilhões",
+   "apoio": "pelo controle da Alpargatas",
+   "narracao": "Chinelo virou coisa de gente grande. Em dois mil e dezessete, o controle da Alpargatas foi vendido por três bilhões e meio de reais. Entre os compradores estava a Itaúsa, holding que também participa do controle do Itaú.",
+   "cena": {
+    "tipo": "documento",
+    "cabecalho": "Venda do controle, 2017",
+    "grifo": "R$ 3,5 bilhões",
+    "quando": [
+     "três bilhões e meio"
+    ]
+   }
+  },
+  {
+   "chapeu": "2021",
+   "titulo": "O auge do chinelo",
+   "apoio": "260 milhões de pares, recorde da marca",
+   "narracao": "E chega dois mil e vinte e um. Recorde: duzentos e sessenta milhões de pares. Em agosto, a ação da empresa bateu sessenta e um reais, o ponto mais alto da história até ali. Parecia que nada segurava.",
+   "cena": {
+    "tipo": "contador",
+    "valor": 260000000,
+    "rotulo": "pares vendidos em 2021",
+    "quando": [
+     "duzentos e sessenta"
+    ]
+   }
+  },
+  {
+   "chapeu": "O escorregão",
+   "titulo": "Marca em tudo",
+   "apoio": "O catálogo cresceu demais",
+   "narracao": "É aqui que o pé escorrega. Se a marca é tão querida, por que não colocar em tudo? Vieram mais modelos, mais países, tênis e até roupa. Só que cada novidade pede fábrica, estoque e entrega. A operação ficou complicada.",
+   "cena": {
+    "tipo": "rede",
+    "alerta": true,
+    "centro": "Chinelo",
+    "irmas": [
+     [
+      "Mais modelos",
+      "catálogo maior"
+     ],
+     [
+      "Mais países",
+      "expansão"
+     ],
+     [
+      "Tênis",
+      "outra categoria"
+     ],
+     [
+      "Roupa",
+      "outra categoria"
+     ]
+    ],
+    "quando": [
+     "Vieram mais",
+     "Só que cada"
+    ]
+   }
+  },
+  {
+   "chapeu": "Dezembro de 2021",
+   "titulo": "A aposta americana",
+   "apoio": "Quase metade da marca Rothy's",
+   "narracao": "Em dezembro daquele ano veio a aposta maior. A Alpargatas anunciou a compra de quase metade da Róssis, uma marca americana de calçados laváveis. O valor: até quatrocentos e setenta e cinco milhões de dólares.",
+   "cena": {
+    "tipo": "documento",
+    "cabecalho": "Compra de 49,9% da Rothy's",
+    "grifo": "até US$ 475 milhões",
+    "quando": [
+     "até quatrocentos"
+    ]
+   }
+  },
+  {
+   "chapeu": "Por dentro",
+   "titulo": "O básico falhou",
+   "apoio": "Problemas citados depois pelo presidente da Itaúsa",
+   "narracao": "Enquanto isso, o básico falhava. Alfredo Setúbal, presidente da Itaúsa, listou os problemas depois. Entrega atrasada. Pedido cancelado. Estoque errado. E dificuldade nos Estados Unidos.",
+   "cena": {
+    "tipo": "domino",
+    "pecas": [
+     [
+      "Entrega",
+      "atrasada"
+     ],
+     [
+      "Pedido",
+      "cancelado"
+     ],
+     [
+      "Estoque",
+      "errado"
+     ],
+     [
+      "EUA",
+      "com dificuldade"
+     ]
+    ],
+    "quando": [
+     "Entrega atrasada",
+     "Pedido cancelado",
+     "Estoque errado",
+     "E dificuldade"
+    ]
+   }
+  },
+  {
+   "chapeu": "Estados Unidos",
+   "titulo": "62% a menos",
+   "apoio": "pares vendidos no terceiro trimestre de 2022",
+   "narracao": "E a dificuldade foi grande. No terceiro trimestre de dois mil e vinte e dois, no meio de uma mudança na estratégia de vendas, a empresa vendeu por lá sessenta e dois por cento menos pares do que um ano antes.",
+   "cena": {
+    "tipo": "proporcao",
+    "total": 50,
+    "colunas": 10,
+    "acesos": 31,
+    "aviso": true,
+    "legendaTotal": "vendas mantidas",
+    "legendaAceso": "62% perdidos",
+    "nota": "cada quadrado vale 2% dos pares",
+    "quando": [
+     "sessenta e dois"
+    ]
+   }
+  },
+  {
+   "chapeu": "A bolsa",
+   "titulo": "De R$ 61 a R$ 7,04",
+   "apoio": "Queda de 88% em menos de dois anos",
+   "narracao": "O mercado cobrou. Daqueles sessenta e um reais, a ação caiu para sete reais e quatro centavos em abril de dois mil e vinte e três. Oitenta e oito por cento a menos. Naquele mês, o presidente da empresa deixou o cargo.",
+   "cena": {
+    "tipo": "queda",
+    "de": 61,
+    "para": 7.04,
+    "rotuloDe": "agosto de 2021",
+    "textoDe": "R$ 61",
+    "rotuloPara": "abril de 2023",
+    "textoPara": "R$ 7,04",
+    "quando": [
+     "a ação caiu"
+    ]
+   }
+  },
+  {
+   "chapeu": "2023",
+   "titulo": "Prejuízo bilionário",
+   "apoio": "",
+   "narracao": "O ano fechou com prejuízo de cerca de um bilhão e oitocentos e setenta milhões de reais. Boa parte não era dinheiro saindo do caixa naquele momento. Era baixa contábil. Ou seja, a empresa admitiu no balanço que um investimento valia menos do que tinha pagado. O principal era a Róssis.",
+   "cena": {
+    "tipo": "saldo",
+    "antes": 183.7,
+    "depois": -1870,
+    "textoAntes": "+ R$ 184 milhões",
+    "rotuloAntes": "2022",
+    "textoDepois": "− R$ 1,87 bilhão",
+    "rotuloDepois": "2023",
+    "quando": [
+     "O ano fechou",
+     "cerca de um bilhão"
+    ]
+   }
+  },
+  {
+   "chapeu": "A admissão",
+   "titulo": "“Em um momento errado”",
+   "apoio": "Alfredo Setubal, presidente da Itaúsa",
+   "narracao": "O próprio Setúbal reconheceu, falando da Róssis: a compra foi feita em um momento errado. No fim de dois mil e vinte e cinco, a Alpargatas decidiu não usar a opção de comprar o resto e assumir o controle. Ficou como sócia.",
+   "cena": {
+    "tipo": "risca",
+    "de": "assumir o controle",
+    "para": "só sócia",
+    "quando": [
+     "decidiu não usar",
+     "Ficou como"
+    ]
+   }
+  },
+  {
+   "chapeu": "O conserto",
+   "titulo": "Metade do catálogo",
+   "apoio": "Nas coleções novas",
+   "narracao": "O conserto começou tirando. Em fevereiro de dois mil e vinte e quatro entrou um novo presidente, Liel Miranda. O número de itens nas coleções novas caiu pela metade. E o foco voltou para o calçado aberto. Em português claro: chinelo.",
+   "cena": {
+    "tipo": "funil",
+    "niveis": [
+     [
+      "Marca em tudo",
+      "tênis, roupa, muitos modelos"
+     ],
+     [
+      "Metade dos itens",
+      "nas coleções novas"
+     ],
+     [
+      "Chinelo",
+      "calçado aberto"
+     ]
+    ],
+    "quando": [
+     "O conserto",
+     "O número de itens",
+     "E o foco"
+    ]
+   }
+  },
+  {
+   "chapeu": "Estados Unidos",
+   "titulo": "Cada um no seu papel",
+   "apoio": "A temporada de 2026 estreou o modelo",
+   "narracao": "Lá fora, a empresa também parou de fazer tudo sozinha. Nos Estados Unidos, a venda e a entrega passaram para um distribuidor exclusivo, com dois mil e vinte e seis como primeira temporada. A Alpargatas ficou com a parte que sabe fazer melhor: cuidar da marca.",
+   "cena": {
+    "tipo": "fluxo",
+    "juntos": true,
+    "nos": [
+     "Alpargatas",
+     "Distribuidor",
+     "Lojas"
+    ],
+    "passos": [
+     {
+      "de": 0,
+      "para": 1,
+      "texto": "marca e produto",
+      "tx": 450,
+      "ty": 290
+     },
+     {
+      "de": 1,
+      "para": 2,
+      "texto": "venda e entrega",
+      "tx": 1470,
+      "ty": 290
+     }
+    ],
+    "quando": [
+     "a venda e a entrega",
+     "com dois mil"
+    ]
+   }
+  },
+  {
+   "chapeu": "A volta",
+   "titulo": "Lucro recorde em 2025",
+   "apoio": "O maior resultado anual da empresa",
+   "narracao": "O lucro voltou. Em dois mil e vinte e quatro, cento e sete milhões de reais. Em dois mil e vinte e cinco, quinhentos e sessenta e oito milhões, o maior da história da companhia.",
+   "cena": {
+    "tipo": "comparar",
+    "itens": [
+     {
+      "rotulo": "2024",
+      "v": 107.4,
+      "texto": "R$ 107 mi"
+     },
+     {
+      "rotulo": "2025",
+      "v": 567.9,
+      "texto": "R$ 568 mi"
+     }
+    ],
+    "quando": [
+     "O lucro voltou",
+     "Em dois mil e vinte e cinco"
+    ]
+   }
+  },
+  {
+   "chapeu": "3º trimestre de 2025",
+   "titulo": "O mais desejado",
+   "apoio": "Lyst Index, ranking de moda baseado em buscas e vendas",
+   "narracao": "E teve um momento simbólico. No terceiro trimestre de dois mil e vinte e cinco, o List Índex, um ranking internacional de moda, colocou uma Havaianas como o produto mais desejado do período. Justamente a Top. Aquela da sola virada.",
+   "cena": {
+    "tipo": "ranking",
+    "total": 7,
+    "posicao": 1,
+    "nome": "Havaianas Top",
+    "valor": "3º tri 2025",
+    "quando": [
+     "como o produto"
+    ]
+   }
+  },
+  {
+   "chapeu": "Os pares",
+   "titulo": "Menos pares, mais lucro",
+   "apoio": "Os anos não são seguidos",
+   "narracao": "Agora repara nos pares. Duzentos e sessenta milhões em dois mil e vinte e um. Duzentos e oito milhões em dois mil e vinte e três. Duzentos e vinte e nove milhões em dois mil e vinte e cinco. Ou seja: o lucro recorde veio vendendo menos do que no auge.",
+   "cena": {
+    "tipo": "colunas",
+    "itens": [
+     {
+      "rotulo": "2021",
+      "v": 260,
+      "texto": "260 mi"
+     },
+     {
+      "rotulo": "2023",
+      "v": 208,
+      "texto": "208 mi",
+      "alerta": true
+     },
+     {
+      "rotulo": "2025",
+      "v": 228.7,
+      "texto": "229 mi",
+      "bom": true
+     }
+    ],
+    "nota": "pares vendidos por ano, escala a partir do zero",
+    "quando": [
+     "Duzentos e sessenta",
+     "Duzentos e oito",
+     "Duzentos e vinte"
+    ]
+   }
+  },
+  {
+   "chapeu": "3º trimestre de 2026",
+   "titulo": "Cresce, com ressalva",
+   "apoio": "Variação sobre o mesmo trimestre de 2025",
+   "narracao": "E em dois mil e vinte e seis? No terceiro trimestre, a receita subiu onze por cento. Os pares, oito. Mas o lucro cresceu só dois vírgula quatro. Lá fora, a operação deu resultado positivo num terceiro trimestre pela primeira vez desde dois mil e vinte e um, antes de juros, impostos e depreciação.",
+   "cena": {
+    "tipo": "comparar",
+    "itens": [
+     {
+      "rotulo": "Receita",
+      "v": 11.1,
+      "texto": "+11,1%"
+     },
+     {
+      "rotulo": "Lucro",
+      "v": 2.4,
+      "texto": "+2,4%",
+      "alerta": true
+     }
+    ],
+    "quando": [
+     "E em dois mil",
+     "Mas o lucro"
+    ]
+   }
+  },
+  {
+   "chapeu": "Ainda em aberto",
+   "titulo": "Cedo para comemorar",
+   "apoio": "EUA, 1º semestre de 2026: pares +40%, receita −33%",
+   "narracao": "E os Estados Unidos ainda são uma pergunta. No primeiro semestre, com a troca para o distribuidor, a empresa disse que os pares cresceram quarenta por cento. Já a receita caiu, segundo um portal do setor, quase trinta e três por cento. É cedo para dizer se funcionou.",
+   "cena": {
+    "tipo": "divergencia",
+    "a": "pares",
+    "b": "receita",
+    "quando": []
+   }
+  },
+  {
+   "chapeu": "A lição",
+   "titulo": "O que isso diz de mim?",
+   "apoio": "",
+   "narracao": "O que dá para levar disso tudo? Cliente não compra só o que o produto faz. Compra também o que ele diz sobre quem usa. Quando essa mensagem azeda, desconto não conserta.",
+   "cena": {
+    "tipo": "troca",
+    "rotulo": "a pergunta do cliente",
+    "de": "quanto custa?",
+    "para": "o que diz de mim?",
+    "extra": "desconto não conserta mensagem",
+    "quando": [
+     "Compra também",
+     "desconto não"
+    ]
+   }
+  },
+  {
+   "chapeu": "O aviso",
+   "titulo": "Olhe o improviso",
+   "apoio": "",
+   "narracao": "E tem outra coisa. O cliente avisa antes, mas nem sempre com palavras. Ele adapta, recorta, vira do avesso. Se alguém está mexendo no que você vende, não corrija. Olha de perto. Ali pode estar o seu próximo produto.",
+   "cena": {
+    "tipo": "lupa",
+    "revela": "próximo produto",
+    "quando": [
+     "Olha de perto"
+    ]
+   }
+  },
+  {
+   "chapeu": "Vira a sola",
+   "titulo": "Quem está virando a sua?",
+   "apoio": "",
+   "narracao": "Então, essa semana, procura um cliente que usa o que você vende de um jeito que você nunca planejou. E me conta nos comentários o que ele inventou. A Havaianas passou anos defendendo a borracha. A virada estava do outro lado da sola.",
+   "cena": {
+    "tipo": "chinelo",
+    "antes": [
+     "O que você vende",
+     "de um lado"
+    ],
+    "depois": [
+     "O que ele quer",
+     "do outro lado"
+    ],
+    "quando": [
+     "A Havaianas passou"
+    ]
+   }
+  }
+ ]
+}

@@ -41,6 +41,17 @@ function aviao(px, py, e, cor, rot = 0, a = 1) {
   x.restore();
 }
 
+// Sandalia de dedo generica vista de cima, sem marca. "solta" (0 a 1) afasta a tira; "larg" achata a sola para o giro.
+function sandalia(px, py, e, { sola = CREME, tira = VERM, borda = VERM, solta = 0, larg = 1, rot = 0, a = 1 } = {}) {
+  x.save(); x.globalAlpha *= a; x.translate(px, py); x.rotate(rot); x.scale(e, e);
+  const forma = (k) => { x.beginPath(); x.moveTo(0, -262 * k); x.bezierCurveTo(115 * k, -262 * k, 128 * k, -130 * k, 104 * k, -20); x.bezierCurveTo(84 * k, 70, 104 * k, 130, 92 * k, 190 * k); x.bezierCurveTo(78 * k, 275 * k, -78 * k, 275 * k, -92 * k, 190 * k); x.bezierCurveTo(-104 * k, 130, -84 * k, 70, -104 * k, -20); x.bezierCurveTo(-128 * k, -130 * k, -115 * k, -262 * k, 0, -262 * k); x.fill(); };
+  x.save(); x.scale(Math.max(0.04, larg), 1); x.fillStyle = borda; forma(1); x.fillStyle = sola; forma(0.92);
+  x.fillStyle = '#0d101755'; [[0, -165], [-72, 40], [72, 40]].forEach(([u, v]) => { x.beginPath(); x.arc(u, v, 9, 0, 7); x.fill(); }); x.restore();
+  x.translate(0, -70 * solta); x.globalAlpha *= 1 - 0.25 * solta; x.lineCap = 'round'; x.lineJoin = 'round';
+  [['#0d1017aa', 38, 6], [tira, 26, 0]].forEach(([cor, lw, dy]) => { x.strokeStyle = cor; x.lineWidth = lw; x.beginPath(); x.moveTo(-84, 44 + dy); x.quadraticCurveTo(-62, -80 + dy, 0, -160 + dy); x.quadraticCurveTo(62, -80 + dy, 84, 44 + dy); x.stroke(); });
+  x.restore();
+}
+
 const TIPOS = {
   // Comunicado: o papel sobe, as linhas aparecem e o trecho importante e grifado.
   documento(c, t, m) {
@@ -410,6 +421,45 @@ const TIPOS = {
     caixa(bx, by, 560, 258, { cor: d > 0.5 ? VERM : '#3a4152', r: 8, a: vai(t, 0.1) });
     texto(c.divida, bx + 280, by + 130, { tam: 88, al: 'center', a: d }); texto(c.rotuloDivida, bx + 280, by + 195, { tam: 38, peso: 500, al: 'center', a: d });
     aviao(px, py, mix(1.05, 1.3, s), CREME, -0.13 * s, vai(t, 0.2)); texto(c.leva, 1330, 490, { tam: 48, al: 'center', a: vai(t, m[0] + 0.9, 0.6) }); texto(c.rotuloLeva, 1330, 545, { tam: 38, peso: 500, cor: CREME, al: 'center', a: vai(t, m[0] + 0.9, 0.6) });
+  },
+  // Par de sandalias: a tira solta, a sola vira do avesso e o par fica de uma cor so. Com "virado", ja comeca virado.
+  chinelo(c, t, m) {
+    const q = c.virado ? 1 : lim((t - m[0]) / 2.6), solta = Math.sin(Math.PI * lim(q * 1.0)), g = lim((q - 0.25) / 0.5), larg = Math.abs(Math.cos(Math.PI * g)), v = g > 0.5, a = vai(t, 0, 0.6);
+    [[420, -0.07], [720, 0.07]].forEach(([px, rot], i) => sandalia(px, 372 + (1 - a) * 60 + Math.sin(t * 1.3 + i) * 4, 1.04, { sola: v ? VERM : CREME, borda: v ? CREME : VERM, tira: VERM, solta, larg, rot, a }));
+    const d = c.virado ? vai(t, m[0], 0.6) : vai(t, m[0] + 1.9, 0.6), n = c.virado ? 0 : vai(t, 0.4, 0.6) * (1 - vai(t, m[0] + 1.2, 0.5));
+    if (c.antes) { texto(c.antes[0], 980, 360, { tam: 84, a: n }); texto(c.antes[1], 980, 430, { tam: 42, peso: 500, cor: CREME, a: n }); }
+    texto(c.depois[0], 980, 360, { tam: 84, cor: VERM, a: d }); texto(c.depois[1], 980, 430, { tam: 42, peso: 500, cor: CREME, a: d });
+  },
+  // O mesmo tipo de produto no cestao e no expositor, com luz em cima.
+  vitrine(c, t, m) {
+    const a = vai(t, m[0], 0.7), b = vai(t, m[1], 0.9), cores = [CREME, '#8fa6bd', '#4a5162', '#c9803f'];
+    for (let i = 0; i < 11; i++) { const k = vai(t, m[0] + i * 0.07, 0.5); sandalia(215 + (i % 6) * 88 + (i > 5 ? 40 : 0), (i > 5 ? 270 : 345) - 90 * (1 - k), 0.36, { sola: cores[i % 4], borda: '#343a48', tira: cores[(i + 2) % 4], rot: ((i * 47) % 100) / 32 - 1.5, a: k }); }
+    x.save(); x.globalAlpha *= a; x.fillStyle = '#3a4152'; x.beginPath(); x.moveTo(130, 370); x.lineTo(770, 370); x.lineTo(700, 560); x.lineTo(200, 560); x.fill(); for (let i = 1; i < 8; i++) risco(130 + i * 80, 378, 200 + i * 62.5, 552, '#0d1017', 5); x.restore();
+    texto(c.antes, 450, 630, { tam: 44, al: 'center', a, cor: CREME });
+    x.save(); x.globalAlpha *= b * 0.16; x.fillStyle = CREME; x.beginPath(); x.moveTo(1330, 90); x.lineTo(1450, 90); x.lineTo(1690, 560); x.lineTo(1090, 560); x.fill(); x.restore();
+    caixa(1180, 470, 420, 90, { cor: '#e6e2d8', r: 6, a: b }); caixa(1180, 470, 420, 16, { cor: VERM, r: 4, a: b });
+    [[1310, -0.08], [1470, 0.08]].forEach(([px, rot]) => sandalia(px, 300 - 40 * (1 - b), 0.58, { sola: VERM, borda: CREME, tira: VERM, rot, a: b }));
+    texto(c.depois, 1390, 630, { tam: 44, al: 'center', a: b }); texto('ilustração', 1810, 630, { tam: 28, peso: 500, cor: APAG, al: 'right' });
+  },
+  // Colunas em escala real a partir do zero, uma por "quando" (ou todas em sequencia se faltar).
+  colunas(c, t, m) {
+    const n = c.itens.length, mx = Math.max(...c.itens.map((i) => i.v)), base = 560, alt = 385, w = Math.min(210, 1500 / n * 0.7), passo = 1700 / n;
+    risco(110, base, 1810, base, LINHA, 5);
+    c.itens.forEach((q, i) => {
+      const px = 110 + passo * (i + 0.5), on = vai(t, m[i] === undefined ? m[m.length - 1] + (i - m.length + 1) * 0.5 : m[i], 0.9), h = Math.max(4, alt * q.v / mx), cor = q.alerta ? VERM : q.bom ? VERDE : CREME;
+      if (on > 0) caixa(px - w / 2, base - h * on, w, h * on, { cor, r: 4 });
+      texto(q.texto, px, base - h * on - 22, { tam: 52, al: 'center', cor, a: on }); texto(q.rotulo, px, base + 50, { tam: 38, peso: 500, al: 'center', cor: CREME, a: vai(t, 0.1 + i * 0.08, 0.5) });
+    });
+    texto(c.nota, 1810, 662, { tam: 28, peso: 500, cor: APAG, al: 'right', a: vai(t, 0.6) });
+  },
+  // Pegadas que caminham pelos marcos da historia, um por "quando".
+  passos(c, t, m) {
+    const n = c.pontos.length, passo = 1500 / (n - 1), total = (n - 1) * 5 + 1, curva = (u) => 375 + 34 * Math.sin(u * Math.PI * 2);
+    for (let k = 0; k < total; k++) {
+      const i = Math.min(n - 2, Math.floor(k / 5)), fr = (k - i * 5) / 5, quando = mix(m[i], m[i + 1], fr), a = vai(t, quando, 0.35), u = k / (total - 1), marco = k % 5 === 0;
+      if (a) sandalia(210 + 1500 * u, curva(u) + (k % 2 ? 26 : -26), 0.17, { sola: marco ? VERM : '#4a5162', borda: marco ? VERM : '#4a5162', tira: '#0d1017', rot: Math.PI / 2, a });
+    }
+    c.pontos.forEach((q, i) => { const a = vai(t, m[i], 0.6), al = i === 0 ? 'left' : i === n - 1 ? 'right' : 'center', px = 210 + passo * i + (i === 0 ? -60 : i === n - 1 ? 60 : 0), y = i % 2 ? 560 : 190; texto(q[0], px, y, { tam: 64, al, a }); texto(q[1], px, y + 52, { tam: 36, peso: 500, cor: CREME, al, a }); });
   },
 };
 
